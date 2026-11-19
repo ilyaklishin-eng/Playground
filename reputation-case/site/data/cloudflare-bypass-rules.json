@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-07T10:34:48.223Z",
+  "generated_at": "2026-11-19T11:59:26.413Z",
   "notes": [
     "Place bypass rules above any Managed Challenge or JS Challenge rules.",
     "Use Super Bot Fight Mode if you need rule-level exemptions; Bot Fight Mode cannot be skipped by custom rules.",
@@ -23,7 +23,7 @@
     },
     "perplexitybot_ips": {
       "name": "perplexitybot_ips",
-      "count": 13,
+      "count": 21,
       "source": "https://www.perplexity.ai/perplexitybot.json"
     },
     "perplexity_user_ips": {
