@@ -14,7 +14,7 @@ Use these rules above any challenge rules in the `klishin.work` zone.
 
 Lists:
 - `openai_searchbot_ips` (39 CIDRs)
-- `openai_chatgpt_user_ips` (367 CIDRs)
+- `openai_chatgpt_user_ips` (366 CIDRs)
 - `openai_gptbot_ips` (18 CIDRs)
 - `perplexitybot_ips` (21 CIDRs)
 - `perplexity_user_ips` (10 CIDRs)
