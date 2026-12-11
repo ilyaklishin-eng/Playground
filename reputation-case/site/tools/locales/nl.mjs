@@ -11,61 +11,65 @@ export default {
   "language": "Taal",
   "more": "Meer",
   "email": "Mail me",
-  "invitation": "Voor wie is het project, wat moet je beslissen en wanneer?",
-  "contactIntro": "Mail me voor advies, een gastcollege of een interview. Vermeld het onderwerp, de datum en de voertaal.",
+  "invitation": "Schrijf me, dan praten we verder.",
+  "contactIntro": "Vanuit Vilnius werk ik internationaal. Neem gerust contact op voor advies, een gezamenlijk project, een gastcollege of onderzoek.",
   "role": "Hoofdredacteur en mediastrateeg",
   "alias": "Ik publiceer ook als Ilya Klishin · Илья Клишин",
-  "lead": "Ik leidde twee digitale redacties en stond aan de wieg van een netwerk van lokale nieuwsmedia in zeven landen. Bij KF Agency werkten we voor bijna honderd klanten, van bedrijven tot universiteiten.",
+  "lead": "Ik leidde twee digitale redacties en stond aan de wieg van een netwerk van lokale nieuwsmedia in zeven landen in Europa en Centraal-Azië. Bij KF Agency werkten we voor bijna honderd klanten, van bedrijven tot universiteiten.",
   "focus": "Ik woon in Vilnius. Ik schrijf over politiek, AI en vertrouwen in het nieuws. Hier heb ik met collega’s een journalistiekschool voor tieners opgezet.",
   "writing": "Publicaties",
   "roles": "Redactiefuncties",
   "references": "Citaten en vermeldingen",
-  "background": "Ik werk sinds 2006 in de journalistiek. Van 2013 tot 2016 was ik hoofdredacteur van de website van tv-zender TV Rain. Van 2016 tot 2019 leidde ik de digitale redactie van RTVI.",
+  "background": "Van 2013 tot 2016 was ik hoofdredacteur van de website van TV Rain, de belangrijkste onafhankelijke nieuwszender van Rusland. Van 2016 tot 2019 leidde ik de digitale redactie van RTVI.",
   "now": "Ik ben medeoprichter van KF Agency en medeoprichter en hoofdredacteur van Volna. Vanuit Vilnius adviseer ik redacties en werk ik met onderzoekers.",
-  "portfolio": "KF Agency onderzocht de communicatie van Greenpeace Rusland. Ons team gaf ook colleges en advies aan de Stockholm School of Economics.",
+  "portfolio": "Bij KF Agency onderzochten we de communicatie van Greenpeace Rusland. Ik werkte als gastdocent en adviseur mee aan projecten van de Stockholm School of Economics.",
   "projectsPage": {
-    "intro": "Wie neem je als eerste aan? Wat voegt een lokaal designblad toe voor lezers van internationale tijdschriften?",
+    "intro": "In 2017, drie jaar voor Instagram Reels, maakte mijn team bij RTVI zo’n duizend verticale nieuwsvideo’s per maand.",
     "sections": {
       "newsrooms": {
         "heading": "RTVI",
-        "text": "Voor de herstart in 2017 namen we eerst de chefs van de deelredacties aan. We maakten toen al verticale video’s voor telefoons."
+        "text": "Vanaf de herlancering van de website nam een presentator bij ieder bericht een video van 30 tot 40 seconden op. Die verscheen naast de tekst."
       },
       "jung": {
         "heading": "JUNG Media",
-        "text": "Met KF Agency hielpen we JUNG in Kazachstan een designblad te beginnen."
+        "text": "JUNG maakt stopcontacten, schakelaars en huisautomatisering. Om architecten en ontwerpers in Kazachstan vertrouwd te maken met die producten zodat ze die konden aanbevelen, begonnen we met JUNG Central Asia een blad waarin ze hun projecten aan vakgenoten laten zien."
       },
       "volna": {
         "heading": "Volna",
-        "text": "Hoe schrijf je een kind in op school? Onze lokale redacties geven in elk van de zeven landen een ander antwoord."
+        "text": "Hoe schrijf je een kind in op school? Het antwoord verschilt per land. Volna heeft lokale edities in zeven landen in Europa en Centraal-Azië."
       },
       "mentoring": {
         "heading": "Mentorschap",
-        "text": "Ik begeleidde redacteuren bij 7×7. Voor onze gratis school in Vilnius meldden zich ruim vijftig tieners aan. Een groep begon een eigen blad."
+        "text": "Ik begeleidde redacteuren bij 7×7. Ruim 50 tieners schreven zich in voor onze gratis journalistiekschool in Vilnius. Van hen kwamen er 20 tot 30 regelmatig. Enkelen begonnen een eigen blad."
       },
       "media-literacy": {
-        "heading": "Mediawijsheid",
-        "text": "Met People in Need werkte ik aan de strategie van onafhankelijke media en met Internews Central Asia aan Tri Tochki in Kazachstan."
+        "heading": "Strategie en mediawijsheid",
+        "text": "Binnen een programma van People in Need ontwierp en begeleidde ik strategiesessies. Met Internews Central Asia werkte ik in Kazachstan aan Tri Tochki."
       }
     }
   },
   "consultingPage": {
-    "intro": "Welke rubriek zouden je lezers missen als die morgen verdween? Daar begint mijn gesprek met de redactie.",
+    "intro": "Ik kan het meest betekenen als een team merkt dat de vertrouwde aanpak niet meer werkt, maar niet weet waarom. Soms ligt er al een opdracht van meerdere pagina’s.",
     "sections": {
+      "how-i-work": {
+        "heading": "Hoe ik werk",
+        "text": "Waar kwam het idee voor die podcast eigenlijk vandaan? Wat wilden jullie oplossen voordat iemand het woord podcast liet vallen? We moeten de opdracht samen kunnen bijstellen. Als de podcast niet helpt, zeg ik dat en maak ik hem niet."
+      },
+      "the-brief": {
+        "heading": "Waarom drie keer zoveel bezoekers?",
+        "text": "Een milieuorganisatie wilde het websiteverkeer verdrievoudigen. Het echte doel bleek meer particuliere giften, zowel in bedrag als in aandeel van de inkomsten. Maar doneren kan ook buiten de website om."
+      },
       "newsrooms": {
-        "heading": "Redactiestrategie",
-        "text": "Ik onderzoek welke formats lezers laten terugkomen en hoeveel tijd ze de redactie kosten."
+        "heading": "Vraagstukken die me boeien",
+        "text": "Soms groeit het lezerspubliek niet meer, soms moet er een hele redactie komen. Om JUNG bij architecten in Kazachstan bekend te maken, stelden we een designtijdschrift voor."
       },
       "project-review": {
-        "heading": "Beoordeling van EU-projecten",
-        "text": "Ik ben beschikbaar voor onafhankelijke beoordelingen van aanvragen en lopende projecten via het Europese portaal Funding & Tenders. Ik kijk naar behoefte, begroting en effectmeting."
+        "heading": "Van diagnose naar strategie",
+        "text": "Ik onderzoek producten, communicatie en werkprocessen. Ik leg diepte-interviews naast publieksgegevens, interne stukken en marktonderzoek. Daarna stel ik een strategie en een plan op dat we samen binnen het budget bijstellen."
       },
       "launches": {
-        "heading": "Een blad beginnen",
-        "text": "We plannen een proefnummer en berekenen wat het volgende nummer kost."
-      },
-      "research-communication": {
-        "heading": "Wetenschapscommunicatie",
-        "text": "Ik help onderzoekers hun bevindingen en de grenzen ervan uit te leggen aan een breder publiek."
+        "heading": "Uitvoering",
+        "text": "Ik kan het plan overdragen, adviseur blijven of medewerkers werven en opleiden. Met KF Agency verzorgen we ook lanceringen en herlanceringen en beheren we sociale media."
       }
     }
   },
@@ -73,37 +77,25 @@ export default {
     "intro": "Ik onderzoek hoe politieke informatie mensen bereikt, van televisiearchieven tot zoekmachines met AI.",
     "sections": {
       "ai": {
-        "heading": "AI en bronnen",
-        "text": "Tien links kunnen teruggaan op één ongecontroleerde bewering. Wie publiceerde die als eerste?"
-      },
-      "fellowship": {
-        "heading": "Onderzoeksvoorstel",
-        "text": "Met een universiteit wil ik antwoorden op dezelfde vraag in het Engels en Russisch vergelijken en elke verwijzing tot de bron herleiden."
+        "heading": "Russische beïnvloedingscampagnes op internet",
+        "text": "Voor Carnegie Politika schreef ik over hoe Russische netwerken inspelen op hiaten in de berichtgeving en hoe botfarms in verschillende landen samenwerken."
       },
       "archives": {
         "heading": "Archieven",
         "text": "In het archief van NTV zijn de versies van de redactie en de nieuwe eigenaren over de overname in 2001 te vergelijken."
       },
       "audiences": {
-        "heading": "Leesgedrag",
-        "text": "Wie weer toegang heeft tot een onafhankelijke nieuwssite, leest die niet vanzelf elke ochtend."
+        "heading": "De semantische firewall",
+        "text": "Stel je een vrouw van in de zestig voor in het Russische Saratov. Ze is tegen de oorlog maar bepaald niet liberaal. Haar kinderen hebben een VPN geïnstalleerd. Ze kan onafhankelijke media lezen. Doet ze dat ook? Voor CEPA schreef ik hoe Kremlinpropaganda haar wantrouwig maakte en hoe de woordkeus van de redactie zelf haar het gevoel kan geven dat ze niet voor haar schrijven."
       }
     }
   },
   "speakingPage": {
-    "intro": "In mijn lessen voor studenten en redacties werken we met materiaal dat iedereen zelf kan controleren.",
+    "intro": "Ik geef gastcolleges en workshops over media en communicatie aan universiteiten, redacties, bedrijven en non-profitorganisaties.",
     "sections": {
-      "lectures": {
-        "heading": "Gastcollege AI",
-        "text": "We ontleden een chatbotantwoord. Wie heeft het bericht gecontroleerd en wie heeft het alleen overgenomen?"
-      },
-      "seminar": {
-        "heading": "Journalistiek en migratie",
-        "text": "We vergelijken berichten over je thuisland vanuit ballingschap met het uitleggen van een nieuw land aan mensen die er pas wonen."
-      },
       "workshops": {
-        "heading": "Redactieworkshop",
-        "text": "Neem een bladconcept en onderwerpen mee. We redigeren het eerste nummer en begroten het tweede."
+        "heading": "Onderwerpen",
+        "text": "Redactieleiding, nieuwe lezers, propaganda, AI en vertrouwen of een ander onderwerp dat je publiek bezighoudt. Ik begeleidde redacteuren en richtte samen met collega’s een gratis journalistiekschool op in Vilnius."
       }
     }
   },
@@ -112,7 +104,16 @@ export default {
     "en-156": "Het internationale netwerk van botfarms",
     "en-155": "Wat het NTV-archief blootlegt",
     "en-138": "Drie scenario’s voor internetcontrole in Rusland",
-    "en-157": "Toegang tot onafhankelijke media en dagelijks leesgedrag",
+    "en-157": "Waarom een VPN niet genoeg is",
     "en-032": "De invloed van anonieme Telegram-kanalen in Rusland"
-  }
+  },
+  "media": {
+    "heading": "Interviews en lezingen",
+    "text": "Twijfel je of iets mijn vakgebied is? Vraag het gerust. Ik zeg het als ik er niet genoeg van weet."
+  },
+  "club": {
+    "heading": "Leesclub",
+    "text": "Ik leid een leesclub in Vilnius. Tientallen mensen komen geregeld naar de bijeenkomsten. De onlinegroep telt ongeveer 250 leden."
+  },
+  "audit": "Doorlichting"
 };

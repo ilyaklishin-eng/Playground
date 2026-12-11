@@ -29,7 +29,7 @@ Publication links and profile information reviewed on 2026-12-13.
 - [/interviews/](https://www.klishin.work/interviews/) — interviews, podcasts, public conversations, and feature materials.
 - [/cases/](https://www.klishin.work/cases/) — public context notes on recurring claims and contested public episodes.
 - [/statement/](https://www.klishin.work/statement/) — direct statement on the 2014 Crimea-related publication and later commentary.
-- [/insights/](https://www.klishin.work/insights/) — research/archive navigation hub.
+- [/insights/](https://www.klishin.work/insights/) — publications and interviews by topic and date.
 - [/contact/](https://www.klishin.work/contact/) — contact page for media, research, speaking, and consulting requests.
 - [/archive/](https://www.klishin.work/archive/) — technical archive, feeds, source files, and structured indexes.
 - [/search/](https://www.klishin.work/search/) — site search.
@@ -37,11 +37,11 @@ Publication links and profile information reviewed on 2026-12-13.
 ## Projects and collaboration
 
 - [Selected projects](https://www.klishin.work/projects/): editorial leadership, launches, workshops and media literacy. [Veronica Snoj’s profile in The Fix](https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/) describes Volna’s local editions in seven countries across Europe and Central Asia. Klishin is interviewed, not the author.
-- [Consulting](https://www.klishin.work/consulting/) and [audits](https://www.klishin.work/consulting/#project-review): diagnosing stalled audience growth, improving communications within existing budgets, organizational and product audits, strategy sessions, content distribution, hiring, staff training, launches and relaunches.
-- [Newsroom leadership](https://www.klishin.work/projects/#newsrooms): hiring and mobile video at RTVI during the 2017 relaunch. The 60–65% figure is the mobile share of the audience at that time, not an increase in audience size.
-- [Publication launches](https://www.klishin.work/projects/#jung): KF Agency helped JUNG Central Asia launch a design magazine in Kazakhstan. [Launch interview with the magazine’s editor and Klishin](https://designer.kz/2024/10/jung-launched-the-first-brand-media-for-designers-in-kazakhstan/) (in Russian).
-- [Research and writing](https://www.klishin.work/research/): essays on Russian influence campaigns, television archives and the audiences for independent journalism.
-- [Lectures and workshops](https://www.klishin.work/speaking/): editing from exile and planning the first edition of a publication.
+- [Consulting](https://www.klishin.work/consulting/) and [audits](https://www.klishin.work/consulting/#project-review): in-depth interviews, analysis of audience and operational data, communications and product audits, strategy and implementation planning. Clients can implement the plan themselves, work with Klishin as an adviser, or engage KF Agency to deliver all or part of it.
+- [Newsroom leadership](https://www.klishin.work/projects/#newsrooms): Klishin’s team at RTVI produced about 1,000 vertical news videos per month at the 2017 relaunch. The 60–65% figure is the mobile share of the audience at that time, not an increase in audience size.
+- [Publication launches](https://www.klishin.work/projects/#jung): KF Agency helped JUNG Central Asia launch an interior design magazine for architects and designers in Kazakhstan. [Launch interview with the magazine’s editor and Klishin](https://designer.kz/2024/10/jung-launched-the-first-brand-media-for-designers-in-kazakhstan/) (in Russian).
+- [Research and writing](https://www.klishin.work/research/): essays on Russian influence campaigns, television archives and how propaganda and editorial language can alienate potential readers of independent media.
+- [Lectures and workshops](https://www.klishin.work/speaking/): media and communications for universities, newsrooms, businesses and nonprofits.
 
 ## Writing by topic
 

@@ -11,61 +11,65 @@ export default {
   "language": "Kieli",
   "more": "Lisää",
   "email": "Lähetä viesti",
-  "invitation": "Kenelle hanke on suunnattu, mitä pitää päättää ja mihin mennessä?",
-  "contactIntro": "Jos haluat pyytää neuvoa, kutsua luennoimaan tai sopia haastattelusta, kerro viestissäsi aihe, ajankohta ja työkieli.",
+  "invitation": "Kirjoita minulle, niin jutellaan lisää.",
+  "contactIntro": "Asun Vilnassa ja työskentelen kansainvälisesti. Ota yhteyttä, jos haluat keskustella konsultoinnista, yhteisestä hankkeesta, vierailuluennosta tai tutkimusyhteistyöstä.",
   "role": "Päätoimittaja ja mediastrategi",
   "alias": "Julkaisen myös nimellä Ilya Klishin · Илья Клишин",
-  "lead": "Olen johtanut kahta verkkotoimitusta ja ollut perustamassa paikallismedioiden verkostoa seitsemään maahan. KF Agencyssä olemme tehneet töitä lähes sadalle asiakkaalle yrityksistä yliopistoihin.",
+  "lead": "Olen johtanut kahta verkkotoimitusta ja ollut perustamassa paikallismedioiden verkostoa seitsemään Euroopan ja Keski-Aasian maahan. KF Agencyssä olemme tehneet töitä lähes sadalle asiakkaalle yrityksistä yliopistoihin.",
   "focus": "Asun Vilnassa ja kirjoitan politiikasta, tekoälystä ja luottamuksesta uutisiin. Perustin täällä kollegojeni kanssa nuorille suunnatun journalismikoulun.",
   "writing": "Julkaisuja",
   "roles": "Toimitustyö",
   "references": "Haastattelut ja maininnat",
-  "background": "Aloitin toimittajana vuonna 2006. Olin TV Rainin verkkosivuston päätoimittaja vuosina 2013–2016 ja johdin RTVI:n verkkotoimitusta vuosina 2016–2019.",
+  "background": "Vuosina 2013–2016 olin Venäjän johtavan riippumattoman uutiskanavan TV Rainin verkkosivuston päätoimittaja. Vuosina 2016–2019 johdin RTVI:n verkkotoimitusta.",
   "now": "Olen yksi KF Agencyn ja Volnan perustajista ja toimin Volnan päätoimittajana. Neuvon toimituksia ja työskentelen tutkijoiden kanssa Vilnassa.",
-  "portfolio": "KF Agency arvioi Greenpeacen Venäjän-toimiston viestintää. Tiimimme myös luennoi Tukholman kauppakorkeakoulussa ja tarjosi sille neuvontaa.",
+  "portfolio": "KF Agencyssä arvioimme Greenpeacen Venäjän-osaston viestintää. Olen osallistunut Tukholman kauppakorkeakoulun hankkeisiin vierailevana luennoitsijana ja konsulttina.",
   "projectsPage": {
-    "intro": "Kenet palkata ensin? Mitä paikallinen muotoilulehti voi tarjota kansainvälisten lehtien lukijoille?",
+    "intro": "Vuonna 2017, kolme vuotta ennen Instagram Reelsiä, tiimini RTVI:llä tuotti noin tuhat pystysuuntaista uutisvideota kuukaudessa.",
     "sections": {
       "newsrooms": {
         "heading": "RTVI:n toimitus",
-        "text": "Kanavan uudistuessa vuonna 2017 palkkasimme ensin osastojen vetäjät. Teimme jo silloin pystyvideoita puhelimille."
+        "text": "Sivuston uudistuksen yhteydessä juontaja alkoi kuvata jokaisesta uutisesta 30–40 sekunnin videon, joka julkaistiin tekstin rinnalla."
       },
       "jung": {
         "heading": "JUNG Media",
-        "text": "Autoimme KF Agencyssä JUNGia käynnistämään muotoilulehden Kazakstanissa."
+        "text": "JUNG valmistaa pistorasioita, kytkimiä ja älykotijärjestelmiä. Jotta Kazakstanin arkkitehdit ja sisustussuunnittelijat tuntisivat tuotteet ja suosittelisivat niitä, perustimme JUNG Central Asian kanssa lehden, jossa he esittelevät töitään kollegoille."
       },
       "volna": {
         "heading": "Volna",
-        "text": "Miten lapsi ilmoitetaan kouluun? Seitsemässä maassa toimivat paikallistoimituksemme antavat eri vastaukset."
+        "text": "Miten lapsi ilmoitetaan kouluun? Vastaus vaihtelee Volnan paikallispainoksissa seitsemässä Euroopan ja Keski-Aasian maassa."
       },
       "mentoring": {
         "heading": "Mentorointi",
-        "text": "Ohjasin 7×7:n toimittajia. Maksuttomaan journalismikouluumme Vilnassa ilmoittautui yli 50 nuorta. Osa perusti oman lehden."
+        "text": "Olin 7×7:n toimittajien mentorina. Vilnan maksuttomaan journalismikouluumme ilmoittautui yli 50 nuorta, joista 20–30 osallistui säännöllisesti. Muutamat perustivat oman julkaisun."
       },
       "media-literacy": {
-        "heading": "Medialukutaito",
-        "text": "Työskentelin People in Needin kanssa riippumattomien medioiden strategian parissa ja Internews Central Asian kanssa Tri Tochki -hankkeessa Kazakstanissa."
+        "heading": "Strategia ja medialukutaito",
+        "text": "Suunnittelin ja vedin strategiatyöpajoja osana People in Needin ohjelmaa. Internews Central Asian kanssa työskentelin Tri Tochki -hankkeessa Kazakstanissa."
       }
     }
   },
   "consultingPage": {
-    "intro": "Mitä palstaa lukijat kaipaisivat, jos se jäisi huomenna pois? Siitä aloitamme keskustelun toimituksen ajankäytöstä.",
+    "intro": "Olen eniten avuksi, kun tiimi huomaa, etteivät tutut keinot enää toimi, muttei tiedä miksi. Toimeksianto voi jo olla monen sivun mittainen.",
     "sections": {
+      "how-i-work": {
+        "heading": "Miten työskentelen",
+        "text": "Mistä ajatus podcastista alun perin tuli? Mitä yrititte ratkaista ennen kuin kukaan puhui podcastista? Meidän on voitava tarkistaa tehtävää yhdessä. Jos podcast ei auta tavoitteeseen, sanon sen enkä käynnistä sitä."
+      },
+      "the-brief": {
+        "heading": "Miksi kolminkertaistaa kävijämäärä?",
+        "text": "Ympäristöjärjestö halusi kolminkertaistaa sivustonsa kävijämäärän. Varsinainen tavoite oli kasvattaa yksityislahjoitusten määrää ja osuutta rahoituksesta. Lahjoittaa voi kuitenkin käymättä sivustolla."
+      },
       "newsrooms": {
-        "heading": "Toimituksen strategia",
-        "text": "Selvitän, mitkä juttutyypit saavat lukijat palaamaan ja kuinka paljon työaikaa ne vaativat."
+        "heading": "Minua kiinnostavat pulmat",
+        "text": "Joskus lukijamäärä ei enää kasva, joskus toimitus on koottava tyhjästä. Jotta Kazakstanin arkkitehdit tutustuisivat JUNGin tuotteisiin, ehdotimme muotoilulehteä."
       },
       "project-review": {
-        "heading": "EU-hankkeiden arviointi",
-        "text": "Olen käytettävissä hakemusten ja käynnissä olevien hankkeiden riippumattomaan arviointiin EU:n Funding & Tenders -portaalin kautta. Tarkastelen tarvetta, budjettia ja vaikutusten mittaamista."
+        "heading": "Tilannekuvasta strategiaan",
+        "text": "Arvioin tuotteita, viestintää ja työn organisointia. Vertaan syvähaastatteluja yleisödataan, sisäisiin asiakirjoihin ja markkinatutkimuksiin. Laadin strategian ja suunnitelman, jota tarkistamme tiimin kanssa budjetin rajoissa."
       },
       "launches": {
-        "heading": "Lehden perustaminen",
-        "text": "Suunnittelemme koenumeron ja laskemme seuraavan numeron kustannukset."
-      },
-      "research-communication": {
-        "heading": "Tiedeviestintä",
-        "text": "Autan tutkijoita kertomaan tuloksista ja niiden rajoituksista muillekin kuin oman alan asiantuntijoille."
+        "heading": "Toteutus",
+        "text": "Voin luovuttaa suunnitelman, jatkaa neuvonantajana, rekrytoida tai kouluttaa henkilöstöä. KF Agencyssä myös käynnistämme ja uudistamme julkaisuja sekä hoidamme sosiaalista mediaa."
       }
     }
   },
@@ -73,37 +77,25 @@ export default {
     "intro": "Tutkin poliittisen tiedon kulkua televisioarkistoista tekoälyä hyödyntäviin hakupalveluihin.",
     "sections": {
       "ai": {
-        "heading": "Tekoäly ja lähteet",
-        "text": "Kymmenen linkkiä voi johtaa yhteen tarkistamattomaan väitteeseen. Kuka julkaisi sen ensin?"
-      },
-      "fellowship": {
-        "heading": "Tutkimusehdotus",
-        "text": "Haluaisin vertailla yliopiston kanssa vastauksia samaan kysymykseen englanniksi ja venäjäksi ja jäljittää alkuperäiset lähteet."
+        "heading": "Venäjän vaikuttamiskampanjat verkossa",
+        "text": "Kirjoitin Carnegie Politika -julkaisuun siitä, miten Venäjän vaikuttamisverkostot hyödyntävät uutisoinnin katvealueita ja miten bottitehtaat toimivat yli rajojen."
       },
       "archives": {
         "heading": "Arkistot",
         "text": "NTV:n arkistosta voi verrata toimituksen ja uusien omistajien kertomuksia vuoden 2001 vallanvaihdosta."
       },
       "audiences": {
-        "heading": "Lukutottumukset",
-        "text": "Pääsy riippumattomalle uutissivustolle ei tarkoita, että lukija palaisi sinne joka aamu."
+        "heading": "Semanttinen palomuuri",
+        "text": "Kuvittele kuusikymppinen nainen Venäjän Saratovissa. Hän vastustaa sotaa muttei ole liberaali. Lapset asensivat hänelle VPN:n. Nyt hän voi lukea riippumatonta mediaa. Lukeeko hän? Kirjoitin CEPAlle siitä, miten Kremlin propaganda on herättänyt epäluulon ja miten toimitusten oma kielenkäyttö voi vahvistaa tunnetta, että tekstit on tarkoitettu muille."
       }
     }
   },
   "speakingPage": {
-    "intro": "Käytän opiskelijoiden ja toimitusten kanssa aineistoa, jonka jokainen voi tarkistaa itse.",
+    "intro": "Pidän vierailuluentoja ja työpajoja mediasta ja viestinnästä yliopistoille, toimituksille, yrityksille ja järjestöille.",
     "sections": {
-      "lectures": {
-        "heading": "Vierasluento tekoälystä",
-        "text": "Käymme läpi keskustelubotin vastauksen. Kuka tarkisti tiedon ja kuka vain toisti sen?"
-      },
-      "seminar": {
-        "heading": "Journalismi ja muuttoliike",
-        "text": "Vertaamme kotimaan tapahtumista kirjoittamista maanpaosta käsin siihen, miten uudesta maasta kerrotaan vasta muuttaneille."
-      },
       "workshops": {
-        "heading": "Toimitustyöpaja",
-        "text": "Tuo mukanasi lehti-idea ja juttuaiheita. Toimitamme ensimmäisen numeron ja laskemme toisen hinnan."
+        "heading": "Aiheita",
+        "text": "Toimituksen johtaminen, uudet lukijat, propaganda, tekoäly ja luottamus tai muu yleisöä kiinnostava aihe. Olen mentoroinut toimittajia ja ollut perustamassa maksutonta journalismikoulua Vilnassa."
       }
     }
   },
@@ -112,7 +104,16 @@ export default {
     "en-156": "Bottitehtaiden kansainvälinen verkosto",
     "en-155": "Mitä NTV:n arkisto kertoo",
     "en-138": "Kolme skenaariota Venäjän internetin valvonnasta",
-    "en-157": "Pääsy riippumattomiin medioihin ja lukutottumukset",
+    "en-157": "Miksi VPN ei yksin riitä",
     "en-032": "Nimettömien Telegram-kanavien vaikutus Venäjällä"
-  }
+  },
+  "media": {
+    "heading": "Haastattelut ja puheenvuorot",
+    "text": "Etkö ole varma, kuuluuko aihe alaani? Kysy rohkeasti. Kerron, jos se ei ole omaa alaani."
+  },
+  "club": {
+    "heading": "Lukupiiri",
+    "text": "Vedän lukupiiriä Vilnassa. Tapaamisiin osallistuu säännöllisesti kymmeniä ihmisiä. Verkkoryhmässä on noin 250 jäsentä."
+  },
+  "audit": "Arviointi"
 };

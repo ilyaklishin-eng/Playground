@@ -29,7 +29,7 @@ const NAV_LABELS = Object.freeze({
   contact: { en: "Contact", fr: "Contact (EN)", de: "Kontakt (EN)", es: "Contacto (EN)" },
   search: { en: "Search", fr: "Recherche", de: "Suche", es: "Búsqueda" },
   archive: { en: "Archive", fr: "Archives", de: "Archiv", es: "Archivo" },
-  insights: { en: "Research archive", fr: "Archives de recherche", de: "Recherchearchiv", es: "Archivo de investigación" },
+  insights: { en: "Publications and interviews", fr: "Publications et entretiens", de: "Publikationen und Interviews", es: "Publicaciones y entrevistas" },
   about: { en: "About", fr: "À propos", de: "Über", es: "Acerca de" },
   posts: { en: "Posts", fr: "Publications", de: "Beiträge", es: "Publicaciones" },
   cases: {
@@ -339,12 +339,14 @@ export const renderArchiveHeader = ({ locale = "en", currentKey = "" } = {}) => 
     </header>`;
 };
 
-export const renderArchiveFooter = ({ locale = "en", labelContext = "" } = {}) => {
+export const renderArchiveFooter = ({ locale = "en", labelContext = "", showResources = false } = {}) => {
   const lang = normalizeLocale(locale);
   const ui = UI_LABELS[lang] || UI_LABELS.en;
   return `<footer class="archive-footer">
       <nav class="archive-footer-nav" aria-label="${escapeHtml(ui.archiveFooter)}">
-        ${renderNavLinks(NAV_LAYOUTS.archive.footer, lang, "", "", { labelContext })}
+        ${renderNavLinks(NAV_LAYOUTS.archive.footer, lang, "", "", { labelContext })}${showResources ? `
+        <a href="/rss.xml">RSS</a>
+        <a href="/archive/">${escapeHtml(NAV_LABELS.archive[lang])}</a>` : ""}
       </nav>
     </footer>`;
 };

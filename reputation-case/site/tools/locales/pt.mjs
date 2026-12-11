@@ -11,61 +11,65 @@ export default {
   "language": "Idioma",
   "more": "Mais",
   "email": "Escreva para mim",
-  "invitation": "Qual é o público, que decisão é preciso tomar e qual é o prazo?",
-  "contactIntro": "Para falar sobre consultoria, aulas ou entrevistas, envie uma mensagem com o tema, a data e o idioma de trabalho.",
+  "invitation": "Escreva para mim e conversamos.",
+  "contactIntro": "Moro em Vilnius e trabalho com equipes de vários países. Entre em contato para conversar sobre consultoria, um projeto conjunto, uma palestra ou uma parceria de pesquisa.",
   "role": "Editor-chefe e estrategista de mídia",
   "alias": "Também assino como Ilya Klishin · Илья Клишин",
-  "lead": "Liderei duas redações digitais e ajudei a fundar uma rede de veículos locais em sete países. Na KF Agency, minha equipe e eu trabalhamos com quase cem clientes, de empresas a universidades.",
+  "lead": "Liderei duas redações digitais e ajudei a fundar uma rede de veículos locais em sete países da Europa e da Ásia Central. Na KF Agency, minha equipe e eu trabalhamos com quase cem clientes, de empresas a universidades.",
   "focus": "Moro em Vilnius. Escrevo sobre política, inteligência artificial e confiança no jornalismo. Aqui ajudei a criar uma escola de jornalismo para adolescentes.",
   "writing": "Onde publico",
   "roles": "Trabalho em redações",
   "references": "Citações e perfis",
-  "background": "Comecei no jornalismo em 2006. Fui editor-chefe do site do canal TV Rain de 2013 a 2016 e dirigi a redação digital da RTVI de 2016 a 2019.",
+  "background": "De 2013 a 2016 fui editor-chefe do site da TV Rain, o principal canal independente de notícias da Rússia. De 2016 a 2019, dirigi a redação digital da RTVI.",
   "now": "Sou cofundador da KF Agency e cofundador e editor-chefe da Volna. Em Vilnius, presto consultoria a redações e trabalho com pesquisadores.",
-  "portfolio": "A KF Agency fez uma auditoria da comunicação do Greenpeace na Rússia. A equipe também deu aulas e prestou consultoria à Stockholm School of Economics.",
+  "portfolio": "Na KF Agency avaliamos a comunicação do Greenpeace na Rússia. Participei de projetos da Stockholm School of Economics como professor convidado e consultor.",
   "projectsPage": {
-    "intro": "Quem contratar primeiro? O que uma revista de design de Almaty pode oferecer a quem já lê revistas internacionais?",
+    "intro": "Em 2017, três anos antes do Instagram Reels, minha equipe na RTVI produzia cerca de mil vídeos verticais por mês.",
     "sections": {
       "newsrooms": {
         "heading": "Redação da RTVI",
-        "text": "Para o relançamento do canal em 2017, contratamos primeiro os chefes de seção. Já produzíamos vídeos verticais para celular."
+        "text": "Quando relançamos o site, um apresentador gravava um vídeo de 30 a 40 segundos para cada notícia. Publicávamos o vídeo junto com o texto."
       },
       "jung": {
         "heading": "JUNG Media",
-        "text": "Na KF Agency ajudamos a JUNG a lançar uma revista de design no Cazaquistão."
+        "text": "A JUNG fabrica tomadas, interruptores e sistemas de automação residencial. Para que arquitetos e designers do Cazaquistão conhecessem e recomendassem os produtos, criamos com a JUNG Central Asia uma revista em que apresentam seus projetos aos colegas."
       },
       "volna": {
         "heading": "Volna",
-        "text": "Como matricular uma criança na escola? Nossas redações locais respondem de forma diferente em cada um dos sete países."
+        "text": "Como matricular uma criança na escola? A resposta muda nas edições da Volna em sete países da Europa e da Ásia Central."
       },
       "mentoring": {
         "heading": "Mentoria",
-        "text": "Orientei editores do 7×7. Mais de 50 adolescentes se inscreveram na nossa escola gratuita em Vilnius. Alguns criaram sua própria publicação."
+        "text": "Orientei editores do 7×7. Mais de 50 adolescentes se inscreveram na nossa escola gratuita de jornalismo em Vilnius e de 20 a 30 frequentavam as aulas regularmente. Alguns lançaram uma publicação própria."
       },
       "media-literacy": {
-        "heading": "Educação midiática",
-        "text": "Trabalhei com a People in Need em oficinas de estratégia e com a Internews Central Asia no projeto Tri Tochki no Cazaquistão."
+        "heading": "Estratégia e educação midiática",
+        "text": "Preparei e conduzi sessões de estratégia no âmbito de um programa da People in Need. Com a Internews Central Asia trabalhei no projeto Tri Tochki no Cazaquistão."
       }
     }
   },
   "consultingPage": {
-    "intro": "De qual seção seus leitores sentiriam falta se ela acabasse amanhã? É uma forma de decidir onde investir o tempo da equipe.",
+    "intro": "Posso ajudar sobretudo quando a equipe percebe que os métodos de sempre não funcionam mais, mas não sabe por quê. Às vezes a proposta já tem várias páginas.",
     "sections": {
+      "how-i-work": {
+        "heading": "Como trabalho",
+        "text": "De onde veio a ideia de fazer um podcast? Que problema vocês queriam resolver antes de alguém falar em podcast? Preciso poder rever o pedido com a equipe. Se o formato não ajudar, vou dizer isso e não vou lançar o programa."
+      },
+      "the-brief": {
+        "heading": "Por que triplicar os acessos?",
+        "text": "Uma organização ambiental queria triplicar as visitas ao site. Descobrimos que o objetivo era aumentar tanto o valor das doações individuais quanto a participação delas no orçamento. É possível doar sem visitar o site."
+      },
       "newsrooms": {
-        "heading": "Estratégia editorial",
-        "text": "Analiso quais formatos fazem os leitores voltar e quanto trabalho exigem da redação."
+        "heading": "Os desafios que me interessam",
+        "text": "Às vezes a audiência parou de crescer, às vezes é preciso montar uma redação do zero. Para apresentar a JUNG aos arquitetos do Cazaquistão, propusemos uma revista de design."
       },
       "project-review": {
-        "heading": "Avaliação de projetos da UE",
-        "text": "Estou disponível para avaliar propostas e projetos em andamento de forma independente pelo portal Funding & Tenders da UE. Examino as necessidades do público, o orçamento e a medição do impacto."
+        "heading": "Do diagnóstico à estratégia",
+        "text": "Avalio produtos, comunicação e organização do trabalho. Comparo entrevistas em profundidade, dados de audiência, documentos internos e pesquisas de mercado. Depois elaboro a estratégia e um plano que ajustamos em equipe sem aumentar o orçamento."
       },
       "launches": {
-        "heading": "Lançamentos",
-        "text": "Preparamos uma edição piloto e calculamos o custo da próxima."
-      },
-      "research-communication": {
-        "heading": "Divulgação científica",
-        "text": "Ajudo pesquisadores a explicar ao público os resultados de um estudo e os limites das conclusões."
+        "heading": "Execução",
+        "text": "Posso entregar o plano, continuar como consultor, contratar ou treinar profissionais. Na KF Agency também lançamos e relançamos publicações e cuidamos das redes sociais no dia a dia."
       }
     }
   },
@@ -73,37 +77,25 @@ export default {
     "intro": "Estudo como circulam as informações políticas, dos arquivos de televisão às buscas com inteligência artificial.",
     "sections": {
       "ai": {
-        "heading": "IA e fontes",
-        "text": "Dez links podem remeter à mesma afirmação sem comprovação. Quem a publicou primeiro?"
-      },
-      "fellowship": {
-        "heading": "Proposta de pesquisa",
-        "text": "Quero comparar, com uma equipe universitária, respostas à mesma pergunta em inglês e russo e rastrear as fontes de cada citação."
+        "heading": "Campanhas russas de influência na internet",
+        "text": "Escrevi para a Carnegie Politika sobre como as redes de influência russas exploram lacunas na cobertura jornalística e como as fazendas de bots operam em vários países."
       },
       "archives": {
         "heading": "Arquivos",
         "text": "O arquivo da NTV permite comparar os relatos da redação e dos novos donos sobre a mudança de controle em 2001."
       },
       "audiences": {
-        "heading": "Hábitos de leitura",
-        "text": "Poder acessar de novo um site independente não significa voltar a lê-lo todo dia."
+        "heading": "A barreira semântica",
+        "text": "Imagine uma mulher de sessenta e poucos anos em Saratov, na Rússia. Ela é contra a guerra, mas não é liberal. Os filhos instalaram uma VPN. Agora ela pode ler a imprensa independente. Vai ler? Escrevi para o CEPA sobre como a propaganda do Kremlin a ensinou a desconfiar desses veículos e como a linguagem das próprias redações pode fazê-la pensar que não escrevem para ela."
       }
     }
   },
   "speakingPage": {
-    "intro": "Nas aulas e oficinas, estudantes e jornalistas trabalham com materiais que podem conferir por conta própria.",
+    "intro": "Dou palestras e oficinas sobre mídia e comunicação para universidades, redações, empresas e organizações sem fins lucrativos.",
     "sections": {
-      "lectures": {
-        "heading": "Aula sobre IA",
-        "text": "Analisamos uma resposta de um chatbot para identificar quem verificou a informação e quem só a repetiu."
-      },
-      "seminar": {
-        "heading": "Jornalismo e migração",
-        "text": "Comparamos cobrir o país de origem do exílio com explicar o país de acolhida a quem acaba de chegar."
-      },
       "workshops": {
-        "heading": "Oficina editorial",
-        "text": "Tragam uma proposta e sugestões de pauta. Vamos editar o primeiro número e estimar o custo do segundo."
+        "heading": "Temas",
+        "text": "Gestão de redações, novos públicos, propaganda, IA e confiança ou outro assunto de interesse do público. Orientei editores e ajudei a fundar uma escola gratuita de jornalismo em Vilnius."
       }
     }
   },
@@ -112,7 +104,16 @@ export default {
     "en-156": "A rede internacional de fazendas de bots",
     "en-155": "O que revela o arquivo da NTV",
     "en-138": "Três cenários para o controle da internet na Rússia",
-    "en-157": "Acesso à imprensa independente e hábitos de leitura",
+    "en-157": "Por que uma VPN não basta",
     "en-032": "O peso dos canais anônimos do Telegram na Rússia"
-  }
+  },
+  "media": {
+    "heading": "Entrevistas e palestras",
+    "text": "Na dúvida, pergunte. Se o assunto estiver fora da minha área, eu aviso."
+  },
+  "club": {
+    "heading": "Clube de leitura",
+    "text": "Coordeno um clube de leitura em Vilnius. Dezenas de pessoas participam regularmente dos encontros presenciais. O grupo online tem cerca de 250 membros."
+  },
+  "audit": "Auditorias"
 };

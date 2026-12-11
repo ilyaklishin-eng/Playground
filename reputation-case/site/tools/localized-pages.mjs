@@ -1,4 +1,4 @@
-import { PROFESSIONAL_PAGES, carnegie } from "./professional-pages.mjs";
+import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
 import { PRACTICE_KEYS, PRIMARY_LANGUAGES, sectionUrl } from "./site-languages.mjs";
 import { renderReaderHeader, renderReaderFooter } from "./site-layout-config.mjs";
 import fr from "./locales/fr.mjs";
@@ -76,19 +76,14 @@ function authoredEdition(items, id, lang, copy) {
 }
 
 // Translations ship separately. Retain the source and service for sections still in those editions.
-const translationOnlySections = {
-  research: [{ id: "fellowship", links: [] }],
-  speaking: [{ id: "lectures", service: true, links: [["Carnegie Politika", carnegie]] }],
-};
-
 export function localizedSections(key, lang) {
   const { sections } = PROFESSIONAL_PAGES.get(key + "/index.html");
-  const available = [...sections, ...(translationOnlySections[key] || [])];
-  return Object.keys(localCopy[lang][key + "Page"].sections).map(id => {
-    const section = available.find(item => item.id === id);
-    if (!section) throw new Error(`Unknown section: ${key}/${lang}/#${id}`);
-    return section;
-  });
+  const translated = localCopy[lang][key + "Page"].sections;
+  if (Object.keys(translated).length !== sections.length ||
+      sections.some(({ id }) => !translated[id]?.heading || !translated[id]?.text)) {
+    throw new Error(`Incomplete translation: ${key}/${lang}`);
+  }
+  return sections;
 }
 
 function practiceData(key, lang, copy, items) {
@@ -137,17 +132,18 @@ export function renderLocalPage(lang, key, items, esc) {
   const context = c.statement ? a(url("statement"), c.statement.title) : "";
   let body;
   if (home) {
+    const [given, family] = c.displayName || ["Ilia", "Klishin"];
     const routes = [[reading, c.reading], [url("projects"), c.projects], [url("bio"), c.bio], [url("contact"), c.contact]];
     body = `<section class="home-hero" aria-labelledby="home-title">
       <div class="home-hero-grid">
         <div class="home-hero-copy">
           <p class="eyebrow">${esc(c.role)}</p>
-          <h1 id="home-title" dir="ltr"><span>Ilia</span> <span class="name-highlight">Klishin</span></h1>
+          <h1 id="home-title" dir="ltr"><span>${esc(given)}</span> <span class="name-highlight">${esc(family)}</span></h1>
           <p class="home-name-note">${esc(c.alias)}</p>
           <p class="lead role-line">${esc(intro)}</p>
           <p class="home-focus">${esc(c.focus)}</p>
           <nav class="practice-routes">${nav(PRACTICE_KEYS)}
-          ${a(url("consulting") + "#project-review", c.consultingPage.sections["project-review"].heading)}</nav>
+          ${a(url("consulting") + "#project-review", c.audit)}</nav>
         </div>
         <aside class="home-proof">${proof(c, url("bio"), esc)}</aside>
       </div>
@@ -184,10 +180,12 @@ export function renderLocalPage(lang, key, items, esc) {
     } else if (key === "bio") {
       details = region("profile", c.role, `<p>${esc(c.now)}</p><p>${esc(c.portfolio)}</p><p>${esc(c.alias)}</p>` +
         links(a("https://kf.agency/", "KF Agency") + " " + a("https://linktr.ee/volnamedia", "Volna")) + portrait) +
+        region("book-club", c.club.heading, `<p>${esc(c.club.text)}</p>`) +
         region("publications", c.writing, `<p>${esc(c.focus)}</p>` + links(a(reading, c.reading) + " " + archive + " " + a("/bio/", c.bio + " (EN)"))) + contact;
     } else {
       details = region("email", c.email, `<p>${esc(c.invitation)}</p>` +
-        links(a("mailto:" + mail, mail) + " " + social));
+        links(a("mailto:" + mail, mail) + " " + social)) +
+        region("interviews", c.media.heading, `<p>${esc(c.media.text)}</p>`);
     }
     body = `<nav>${nav(PRACTICE_KEYS)}</nav>
       <h1>${esc(title)}</h1>

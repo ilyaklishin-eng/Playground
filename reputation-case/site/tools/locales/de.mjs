@@ -11,51 +11,55 @@ export default {
   "language": "Sprache",
   "more": "Mehr",
   "email": "E-Mail schreiben",
-  "invitation": "Wen möchten Sie erreichen, welche Entscheidung steht an und bis wann?",
-  "contactIntro": "Für Beratung, Lehraufträge und Interviewanfragen erreichen Sie mich in Vilnius per E-Mail. Bitte nennen Sie Thema und Arbeitssprache.",
+  "invitation": "Schreiben Sie mir. Den Rest klären wir im Gespräch.",
+  "contactIntro": "Von Vilnius aus arbeite ich international. Schreiben Sie mir für eine Beratung, ein gemeinsames Projekt, einen Gastvortrag oder eine Forschungskooperation.",
   "projectsPage": {
-    "intro": "Wen stellt eine Redaktion zuerst ein? Was kann ein Designmagazin in Almaty seinen Lesern bieten, das internationale Titel nicht bieten?",
+    "intro": "2017, drei Jahre vor Instagram Reels, produzierte mein Team bei RTVI rund 1.000 vertikale Nachrichtenvideos im Monat.",
     "sections": {
       "newsrooms": {
         "heading": "Digitalredaktion von RTVI",
-        "text": "Zum Neustart des Senders 2017 stellten wir zuerst die Ressortleitungen ein, dann die Teams. Schon damals testeten wir Hochformatvideos für Smartphones."
+        "text": "Beim Neustart der Website nahmen wir zu jeder Meldung ein moderiertes Hochkantvideo von 30 bis 40 Sekunden auf und veröffentlichten es zusammen mit dem Text."
       },
       "jung": {
         "heading": "JUNG Media",
-        "text": "Mit KF Agency half ich JUNG beim Aufbau eines Designmagazins für den kasachischen Markt."
+        "text": "JUNG stellt Steckdosen, Schalter und Smart-Home-Systeme her. Damit Architekten und Innenarchitektinnen in Kasachstan die Produkte kennen und empfehlen, haben wir mit JUNG Central Asia ein Magazin gestartet, in dem sie einander ihre Projekte vorstellen."
       },
       "volna": {
         "heading": "Volna",
-        "text": "Wie melde ich mein Kind zur Schule an? Für die Lokalausgaben unseres Netzwerks in sieben Ländern fällt die Antwort jeweils anders aus."
+        "text": "Wie meldet man sein Kind zur Schule an? Die Antwort hängt vom Land ab. Volna hat Lokalausgaben in sieben Ländern Europas und Zentralasiens."
       },
       "mentoring": {
         "heading": "Nachwuchsförderung",
-        "text": "Ich betreute Redakteure bei 7×7. In Vilnius meldeten sich über 50 Jugendliche an unserer kostenlosen Journalistenschule an. Einige gründeten ein eigenes Medium."
+        "text": "Ich habe Redakteure bei 7×7 betreut. Für unsere kostenlose Journalistenschule in Vilnius meldeten sich über 50 Jugendliche an, 20 bis 30 kamen regelmäßig. Einige gründeten ein eigenes Medium."
       },
       "media-literacy": {
-        "heading": "Medienkompetenz",
-        "text": "Mit People in Need arbeitete ich an Strategien für unabhängige Medien, mit Internews Central Asia am kasachischen Bildungsprojekt Tri Tochki."
+        "heading": "Strategieworkshops und Medienkompetenz",
+        "text": "Im Rahmen eines Programms von People in Need habe ich Strategieworkshops konzipiert und moderiert. Mit Internews Central Asia arbeitete ich in Kasachstan am Projekt Tri Tochki."
       }
     }
   },
   "consultingPage": {
-    "intro": "Welches Format würde Ihr Publikum vermissen, wenn Sie es morgen einstellen? Mit dieser Frage lässt sich klären, was eine Redaktion leisten sollte.",
+    "intro": "Am meisten kann ich helfen, wenn ein Team merkt, dass die üblichen Mittel nicht mehr greifen, aber nicht weiß, warum. Manchmal liegt dann schon ein mehrseitiges Briefing vor.",
     "sections": {
+      "how-i-work": {
+        "heading": "Wie ich arbeite",
+        "text": "Wie entstand überhaupt die Idee, einen Podcast zu starten? Welches Problem wollten Sie vorher lösen? Wir müssen den Auftrag gemeinsam anpassen können. Wenn ein Podcast nicht zum Ziel führt, sage ich das und starte ihn nicht."
+      },
+      "the-brief": {
+        "heading": "Wozu dreimal so viele Seitenbesuche?",
+        "text": "Ein Umweltverband wollte die Zahl der Websitebesuche verdreifachen. Tatsächlich sollten die Summe der Privatspenden und ihr Anteil an der Finanzierung steigen. Spenden kann man aber auch, ohne die Website zu besuchen."
+      },
       "newsrooms": {
-        "heading": "Redaktionsstrategie",
-        "text": "Ich prüfe, welche Formate Leser zur Rückkehr bewegen und wie viel Arbeitszeit sie binden."
+        "heading": "Welche Aufgaben mich reizen",
+        "text": "Manchmal stagniert die Leserschaft, manchmal fehlt noch die ganze Redaktion. Um JUNG bei Architekten in Kasachstan bekannt zu machen, schlugen wir ein Designmagazin vor."
       },
       "project-review": {
-        "heading": "Begutachtung von EU-Projekten",
-        "text": "Für das EU-Portal Funding & Tenders stehe ich als unabhängiger Gutachter für Anträge und laufende Projekte zur Verfügung. Ich prüfe Bedarf, Budget und Wirkungsmessung."
+        "heading": "Von der Analyse zur Strategie",
+        "text": "Ich prüfe Produkte, Kommunikation und Arbeitsabläufe. Ich gleiche ausführliche Interviews mit Nutzungsdaten, internen Unterlagen und Marktrecherchen ab. Dann entwerfe ich eine Strategie und einen Arbeitsplan, den wir im Team mit dem vorhandenen Budget laufend anpassen."
       },
       "launches": {
-        "heading": "Neue Publikationen",
-        "text": "Wir planen eine Pilotausgabe und berechnen, welchen Aufwand die nächste Ausgabe erfordert."
-      },
-      "research-communication": {
-        "heading": "Wissenschaftskommunikation",
-        "text": "Ich helfe Forschungsteams, Ergebnisse für ein breiteres Publikum zu erklären und die Grenzen ihrer Aussagen sichtbar zu machen."
+        "heading": "Umsetzung",
+        "text": "Ich kann den Plan übergeben, beratend dabeibleiben, Fachkräfte einstellen oder das Team schulen. Mit KF Agency übernehme ich auch den Start oder Neustart eines Mediums und die tägliche Betreuung der sozialen Kanäle."
       }
     }
   },
@@ -63,37 +67,25 @@ export default {
     "intro": "Mich interessiert, wie politische Informationen ihren Weg ins Publikum finden, vom Fernseharchiv bis zur KI-Suche.",
     "sections": {
       "ai": {
-        "heading": "KI und Quellen",
-        "text": "Zehn Links können auf dieselbe ungeprüfte Behauptung zurückgehen. Wo erschien sie zuerst?"
-      },
-      "fellowship": {
-        "heading": "Forschungsvorhaben",
-        "text": "Mit einer Hochschule möchte ich Antworten auf dieselbe Frage auf Englisch und Russisch vergleichen und die Quellen bis zum ersten Bericht zurückverfolgen."
+        "heading": "Russische Einflusskampagnen im Netz",
+        "text": "Für Carnegie Politika habe ich beschrieben, wie russische Netzwerke Lücken in der Berichterstattung nutzen und wie Botfarmen über Ländergrenzen hinweg arbeiten."
       },
       "archives": {
         "heading": "Fernseharchive",
         "text": "Das Archiv von NTV zeigt, wie die Redaktion die Übernahme 2001 im Vergleich zu den neuen Eigentümern beschrieb."
       },
       "audiences": {
-        "heading": "Lesegewohnheiten",
-        "text": "Wer eine unabhängige Nachrichtenseite wieder aufrufen kann, liest sie noch lange nicht jeden Morgen."
+        "heading": "Die semantische Firewall",
+        "text": "Eine Frau aus Saratow in Russland, Anfang sechzig, ist gegen den Krieg, aber alles andere als liberal. Ihre Kinder haben ihr ein VPN eingerichtet. Sie könnte jetzt unabhängige Medien lesen. Wird sie es tun? In meinem Essay für CEPA geht es darum, wie die Kremlpropaganda ihr Misstrauen schürt und wie die Sprache der Redaktionen selbst ihr das Gefühl geben kann, nicht gemeint zu sein."
       }
     }
   },
   "speakingPage": {
-    "intro": "In meinen Lehrveranstaltungen arbeiten Studierende und Redaktionen mit Material, das sie selbst prüfen können.",
+    "intro": "Ich halte Gastvorträge und gebe Workshops zu Medien und Kommunikation an Hochschulen, in Redaktionen, Unternehmen und gemeinnützigen Organisationen.",
     "sections": {
-      "lectures": {
-        "heading": "Gastvortrag zu KI",
-        "text": "Anhand einer Chatbot-Antwort klären wir, wer eine Behauptung geprüft und wer sie nur wiederholt hat."
-      },
-      "seminar": {
-        "heading": "Journalismus und Migration",
-        "text": "Wir vergleichen die Berichterstattung aus dem Exil mit der Aufgabe, neu Zugezogenen ihr Aufnahmeland zu erklären."
-      },
       "workshops": {
-        "heading": "Redaktionsworkshop",
-        "text": "Bringen Sie ein Konzept und Themenvorschläge mit. Wir redigieren die erste Ausgabe und kalkulieren die zweite."
+        "heading": "Mögliche Themen",
+        "text": "Redaktionsleitung, neue Zielgruppen, Propaganda, KI und Vertrauen oder ein anderes Thema, das Ihr Publikum interessiert. Ich habe Redakteure betreut und eine kostenlose Journalistenschule in Vilnius mitgegründet."
       }
     }
   },
@@ -102,7 +94,11 @@ export default {
     "en-156": "Das internationale Netz hinter den Botfarmen",
     "en-155": "Was das NTV-Archiv erzählt",
     "en-138": "Drei Szenarien zur Kontrolle des russischen Internets",
-    "en-157": "Zugang zu unabhängigen Medien und tatsächliche Nutzung",
+    "en-157": "Warum ein VPN nicht genügt",
     "en-032": "Wie anonyme Telegram-Kanäle den Alltag in Russland prägen"
+  },
+  "media": {
+    "heading": "Interviews und Vorträge",
+    "text": "Sie sind nicht sicher, ob das Thema in mein Fachgebiet fällt? Fragen Sie ruhig. Ich sage Ihnen offen, wenn ich nicht der Richtige dafür bin."
   }
 };

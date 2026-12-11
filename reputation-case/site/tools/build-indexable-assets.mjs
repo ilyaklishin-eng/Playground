@@ -1743,7 +1743,7 @@ const POST_UI_LABELS = {
     publishedPostsIndex: "Published posts index",
     fullArchive: "Full archive",
     fullArchiveWithDrafts: "Full archive (including drafts)",
-    researchArchive: "Research archive",
+    researchArchive: "Publications and interviews",
     archive: "Archive",
     search: "Search",
     contact: "Contact",
@@ -1772,7 +1772,7 @@ const POST_UI_LABELS = {
     publishedPostsIndex: "Index des publications",
     fullArchive: "Archive complète",
     fullArchiveWithDrafts: "Archive complète (brouillons inclus)",
-    researchArchive: "Archives de recherche",
+    researchArchive: "Publications et entretiens",
     archive: "Archives",
     search: "Recherche",
     contact: "Contact",
@@ -1801,7 +1801,7 @@ const POST_UI_LABELS = {
     publishedPostsIndex: "Index veröffentlichter Beiträge",
     fullArchive: "Vollständiges Archiv",
     fullArchiveWithDrafts: "Vollständiges Archiv (einschließlich Entwürfe)",
-    researchArchive: "Recherchearchiv",
+    researchArchive: "Publikationen und Interviews",
     archive: "Archiv",
     search: "Suche",
     contact: "Kontakt",
@@ -1830,7 +1830,7 @@ const POST_UI_LABELS = {
     publishedPostsIndex: "Índice de publicaciones",
     fullArchive: "Archivo completo",
     fullArchiveWithDrafts: "Archivo completo (incluidos borradores)",
-    researchArchive: "Archivo de investigación",
+    researchArchive: "Publicaciones y entrevistas",
     archive: "Archivo",
     search: "Búsqueda",
     contact: "Contacto",
@@ -4566,7 +4566,7 @@ const injectLayoutChrome = (html = "", relativePath = "") => {
   next = next.replace(PRIMARY_NAV_RE, "");
   next = next.replace(FOOTER_RE, "");
   next = insertAfterBodyLead(next, renderArchiveHeader({ locale: htmlLang, currentKey: layout.currentKey }));
-  next = appendFooterBeforeBodyClose(next, renderArchiveFooter({ locale: htmlLang, labelContext: footerLabelContext }));
+  next = appendFooterBeforeBodyClose(next, renderArchiveFooter({ locale: htmlLang, labelContext: footerLabelContext, showResources: layout.currentKey === "insights" }));
   return next;
 };
 
@@ -4702,7 +4702,7 @@ const STATIC_SECTION_LABELS = {
     interviews: "Interviews",
     contact: "Contact",
     archive: "Archive",
-    insights: "Research archive",
+    insights: "Publications and interviews",
     search: "Search",
     about: "About",
     posts: "Posts",
@@ -4716,7 +4716,7 @@ const STATIC_SECTION_LABELS = {
     interviews: "Entretiens",
     contact: "Contact",
     archive: "Archives",
-    insights: "Archives de recherche",
+    insights: "Publications et entretiens",
     search: "Recherche",
     about: "À propos",
     posts: "Publications",
@@ -4730,7 +4730,7 @@ const STATIC_SECTION_LABELS = {
     interviews: "Interviews",
     contact: "Kontakt",
     archive: "Archiv",
-    insights: "Recherchearchiv",
+    insights: "Publikationen und Interviews",
     search: "Suche",
     about: "Über",
     posts: "Beiträge",
@@ -4744,7 +4744,7 @@ const STATIC_SECTION_LABELS = {
     interviews: "Entrevistas",
     contact: "Contacto",
     archive: "Archivo",
-    insights: "Archivo de investigación",
+    insights: "Publicaciones y entrevistas",
     search: "Búsqueda",
     about: "Acerca de",
     posts: "Publicaciones",
@@ -5394,7 +5394,7 @@ ${ARCHIVE_LAYOUT_CSS}
         <ul>
           <li><a href="/">Home</a></li>
           <li><a href="/selected/">Selected Work</a></li>
-          <li><a href="/insights/">Research archive</a></li>
+          <li><a href="/insights/">Publications and interviews</a></li>
           <li><a href="/posts/all.html">${INCLUDE_DRAFT_OUTPUTS ? "Full archive (including drafts)" : "Full archive"}</a></li>
           <li><a href="/bio/">Biography (EN, FR, DE, ES)</a></li>
         </ul>

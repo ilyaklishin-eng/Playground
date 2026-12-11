@@ -11,61 +11,65 @@ export default {
   "language": "Kalba",
   "more": "Daugiau",
   "email": "Rašyti laišką",
-  "invitation": "Kam skirtas projektas, ką reikia nuspręsti ir iki kada?",
-  "contactIntro": "Dėl konsultacijos, paskaitos ar interviu rašykite el. paštu. Nurodykite temą, datą ir darbo kalbą.",
+  "invitation": "Parašykite, pasikalbėsime.",
+  "contactIntro": "Gyvenu Vilniuje, dirbu su įvairių šalių komandomis. Rašykite dėl konsultacijų, bendrų projektų, paskaitų ar tyrimų.",
   "role": "Vyriausiasis redaktorius ir žiniasklaidos strategas",
   "alias": "Ilja Klišinas · Ilya Klishin · Илья Клишин",
-  "lead": "Vadovavau dviem interneto redakcijoms ir kartu su kolegomis įkūriau vietos naujienų tinklą septyniose šalyse. Mūsų komanda „KF Agency“ dirbo su beveik šimtu klientų – nuo įmonių iki universitetų.",
+  "lead": "Vadovavau dviem interneto redakcijoms ir kartu su kolegomis įkūriau vietos naujienų tinklą septyniose Europos ir Vidurinės Azijos šalyse. Mūsų komanda „KF Agency“ dirbo su beveik šimtu klientų – nuo įmonių iki universitetų.",
   "focus": "Gyvenu Vilniuje. Rašau apie politiką, dirbtinį intelektą ir pasitikėjimą žiniasklaida. Čia su kolegomis įkūrėme žurnalistikos mokyklą paaugliams.",
   "writing": "Publikacijos",
   "roles": "Darbas redakcijose",
   "references": "Citatos ir paminėjimai",
-  "background": "Žurnalistu dirbu nuo 2006 m. 2013–2016 m. buvau televizijos „Dožd“ svetainės vyriausiasis redaktorius, 2016–2019 m. vadovavau RTVI skaitmeninei redakcijai.",
+  "background": "2013–2016 m. buvau pagrindinio nepriklausomo Rusijos naujienų kanalo „Dožd“ svetainės vyriausiasis redaktorius, 2016–2019 m. vadovavau RTVI skaitmeninei redakcijai.",
   "now": "Esu „KF Agency“ vienas iš įkūrėjų, taip pat tinklo „Volna“ bendrasteigėjis ir vyriausiasis redaktorius. Vilniuje konsultuoju redakcijas ir bendradarbiauju su mokslininkais.",
-  "portfolio": "„KF Agency“ atliko „Greenpeace Russia“ komunikacijos auditą. Stokholmo ekonomikos mokykloje agentūros komanda skaitė paskaitas ir teikė konsultacijas.",
+  "portfolio": "Su KF Agency atlikome „Greenpeace“ Rusijos padalinio komunikacijos auditą. Stokholmo ekonomikos mokyklos projektuose dalyvavau kaip kviestinis lektorius ir konsultantas.",
   "projectsPage": {
-    "intro": "Ką pirmiausia samdyti naujoje redakcijoje? Kuo vietos dizaino žurnalas skirsis nuo tarptautinio?",
+    "intro": "2017 m., likus trejiems metams iki „Instagram Reels“, mano komanda RTVI kas mėnesį parengdavo apie tūkstantį vertikalių vaizdo įrašų.",
     "sections": {
       "newsrooms": {
         "heading": "RTVI redakcija",
-        "text": "2017 m. atnaujindami kanalą pirmiausia samdėme skyrių vadovus. Jau tuomet kūrėme vertikalius vaizdo įrašus telefonams."
+        "text": "Atnaujinę svetainę prie kiekvienos naujienos skelbdavome vedėjo įrašytą 30–40 sekundžių vaizdo pasakojimą."
       },
       "jung": {
         "heading": "JUNG Media",
-        "text": "„KF Agency“ komanda padėjo JUNG Kazachstane pradėti leisti dizaino žurnalą."
+        "text": "JUNG gamina kištukinius lizdus, jungiklius ir išmaniųjų namų sistemas. Kad Kazachstano architektai ir dizaineriai pažintų ir rekomenduotų šiuos gaminius, su JUNG Central Asia įkūrėme žurnalą, kuriame jie pristato projektus kolegoms."
       },
       "volna": {
         "heading": "Volna",
-        "text": "Kaip užrašyti vaiką į mokyklą? Septyniose šalyse mūsų vietos redakcijos į tą patį klausimą atsako skirtingai."
+        "text": "Kaip užrašyti vaiką į mokyklą? Atsakymas skiriasi visose septyniose Europos ir Vidurinės Azijos šalyse, kuriose veikia „Volna“."
       },
       "mentoring": {
         "heading": "Mentorystė",
-        "text": "Buvau 7×7 redaktorių mentorius. Į mūsų nemokamą mokyklą Vilniuje užsirašė per 50 paauglių. Dalis jų įkūrė savo leidinį."
+        "text": "Buvau 7×7 redaktorių mentorius. Į mūsų nemokamą žurnalistikos mokyklą Vilniuje užsirašė daugiau nei 50 paauglių, nuolat lankė 20–30. Keletas įkūrė savo leidinį."
       },
       "media-literacy": {
-        "heading": "Medijų raštingumas",
-        "text": "Su „People in Need“ rengiau strategijos sesijas, su „Internews Central Asia“ dirbau prie projekto „Tri Tochki“ Kazachstane."
+        "heading": "Strateginės sesijos ir medijų raštingumas",
+        "text": "Pagal „People in Need“ programą rengiau ir vedžiau strategines sesijas. Su „Internews Central Asia“ dirbau prie „Tri Tochki“ projekto Kazachstane."
       }
     }
   },
   "consultingPage": {
-    "intro": "Kurios rubrikos skaitytojai pasigestų, jei rytoj jos neliktų? Nuo to siūlau pradėti pokalbį apie redakcijos prioritetus.",
+    "intro": "Daugiausia galiu padėti, kai komanda jaučia, kad įprasti metodai nebeveikia, bet nežino kodėl. Kartais užduotis jau užima kelis puslapius.",
     "sections": {
+      "how-i-work": {
+        "heading": "Kaip dirbu",
+        "text": "Iš kur apskritai kilo mintis kurti tinklalaidę? Kokią problemą norėjote išspręsti, kol dar niekas nepaminėjo tinklalaidės? Užduotį turime galėti tikslinti kartu. Jei tinklalaidė nepadės, taip ir pasakysiu ir jos nekursiu."
+      },
+      "the-brief": {
+        "heading": "Kam trigubai daugiau lankytojų?",
+        "text": "Aplinkosaugos organizacija norėjo patrigubinti svetainės lankomumą. Paaiškėjo, kad tikslas buvo padidinti privačių asmenų paramos sumą ir jos dalį biudžete. Tačiau aukoti galima ir neužsukus į svetainę."
+      },
       "newsrooms": {
-        "heading": "Redakcijos strategija",
-        "text": "Vertinu, kas paskatina skaitytojus grįžti ir kiek laiko komandai kainuoja kiekvienas formatas."
+        "heading": "Kokius uždavinius mėgstu",
+        "text": "Kartais skaitytojų skaičius nebeauga, kartais reikia suburti naują redakciją. Kad Kazachstano architektai susipažintų su JUNG gaminiais, pasiūlėme leisti dizaino žurnalą."
       },
       "project-review": {
-        "heading": "ES projektų vertinimas",
-        "text": "Galiu nepriklausomai vertinti paraiškas ir vykdomus projektus per ES portalą „Funding & Tenders“. Nagrinėju poreikį, biudžetą ir poveikio rodiklius."
+        "heading": "Nuo diagnozės iki strategijos",
+        "text": "Atlieku produktų, komunikacijos ir veiklos organizavimo auditą. Gretinu giluminių interviu medžiagą, auditorijos duomenis, vidaus dokumentus ir rinkos tyrimus. Tada rengiu strategiją ir veiksmų planą, kurį su komanda tiksliname nedidindami biudžeto."
       },
       "launches": {
-        "heading": "Naujas leidinys",
-        "text": "Planuojame bandomąjį numerį ir skaičiuojame, kiek kainuos kitas."
-      },
-      "research-communication": {
-        "heading": "Mokslo komunikacija",
-        "text": "Padedu tyrėjams paaiškinti išvadas platesnei auditorijai ir parodyti tyrimo ribas."
+        "heading": "Įgyvendinimas",
+        "text": "Galiu perduoti planą, likti patarėju, atrinkti ar mokyti darbuotojus. Su KF Agency taip pat pradedame ir atnaujiname leidinius, kasdien prižiūrime socialinius tinklus."
       }
     }
   },
@@ -73,37 +77,25 @@ export default {
     "intro": "Tiriu, kaip politinė informacija pasiekia žmones per televizijos archyvus ir dirbtinio intelekto paiešką.",
     "sections": {
       "ai": {
-        "heading": "DI ir šaltiniai",
-        "text": "Dešimt nuorodų gali vesti prie vieno nepatikrinto teiginio. Kur jis pasirodė pirmiausia?"
-      },
-      "fellowship": {
-        "heading": "Tyrimo sumanymas",
-        "text": "Su universiteto komanda norėčiau palyginti atsakymus į tą patį klausimą anglų ir rusų kalbomis ir atsekti pirminius šaltinius."
+        "heading": "Rusijos įtakos kampanijos internete",
+        "text": "Leidinyje „Carnegie Politika“ rašiau, kaip Rusijos įtakos tinklai išnaudoja žiniasklaidos dėmesio spragas ir kaip skirtingose šalyse veikia botų fermos."
       },
       "archives": {
         "heading": "Archyvai",
         "text": "NTV archyve galima palyginti, kaip 2001 m. kanalo perėmimą aprašė redakcija ir naujieji savininkai."
       },
       "audiences": {
-        "heading": "Skaitymo įpročiai",
-        "text": "Galimybė vėl atsiversti nepriklausomą leidinį dar nereiškia, kad žmogus jį skaitys kasdien."
+        "heading": "Semantinis barjeras",
+        "text": "Įsivaizduokite į septintą dešimtį įkopusią Saratovo gyventoją Rusijoje. Ji prieš karą, bet ne liberalė. Vaikai įdiegė VPN. Dabar ji gali skaityti nepriklausomą spaudą. Ar skaitys? Esė CEPA rašau, kaip Kremliaus propaganda išmokė ją nepasitikėti leidiniais, o pačių redakcijų kalba gali įtikinti, kad jos rašo ne jai."
       }
     }
   },
   "speakingPage": {
-    "intro": "Studentai ir redaktoriai dirba su medžiaga, kurią patys gali patikrinti.",
+    "intro": "Skaitau paskaitas ir vedu praktinius užsiėmimus apie žiniasklaidą ir komunikaciją universitetams, redakcijoms, įmonėms ir nevyriausybinėms organizacijoms.",
     "sections": {
-      "lectures": {
-        "heading": "Paskaita apie DI",
-        "text": "Tiriame pokalbių roboto atsakymą: kas patikrino faktus, o kas juos tik pakartojo?"
-      },
-      "seminar": {
-        "heading": "Žurnalistika ir migracija",
-        "text": "Lyginame du uždavinius: rašyti apie tėvynę iš svetur ir paaiškinti atvykėliams, kaip veikia naujoji šalis."
-      },
       "workshops": {
-        "heading": "Leidybos dirbtuvės",
-        "text": "Atsineškite leidinio sumanymą ir temų sąrašą. Parengsime pirmą numerį ir apskaičiuosime antrojo kainą."
+        "heading": "Temos",
+        "text": "Vadovavimas redakcijai, nauji skaitytojai, propaganda, DI ir pasitikėjimas ar kita jūsų auditorijai rūpima tema. Esu redaktorių mentorius ir vienas iš nemokamos žurnalistikos mokyklos Vilniuje steigėjų."
       }
     }
   },
@@ -112,7 +104,16 @@ export default {
     "en-156": "Tarptautinis botų fermų tinklas",
     "en-155": "Ką atskleidžia NTV archyvas",
     "en-138": "Trys interneto kontrolės Rusijoje scenarijai",
-    "en-157": "Prieiga prie nepriklausomos spaudos ir įprotis ją skaityti",
+    "en-157": "Kodėl vien VPN nepakanka",
     "en-032": "Anoniminių „Telegram“ kanalų įtaka Rusijoje"
-  }
+  },
+  "media": {
+    "heading": "Interviu ir pranešimai",
+    "text": "Abejojate, ar tai mano sritis? Klauskite. Jei tema man svetima, taip ir pasakysiu."
+  },
+  "club": {
+    "heading": "Knygų klubas",
+    "text": "Vilniuje vedu knygų klubą. Į susitikimus nuolat ateina dešimtys žmonių, o interneto grupėje yra apie 250 narių."
+  },
+  "audit": "Auditas"
 };
