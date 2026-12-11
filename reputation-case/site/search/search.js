@@ -118,10 +118,7 @@ const uiBadge = (item = {}) => {
 };
 
 const formatMeta = (item = {}) => {
-  const source = normalizeText(item.source || "-");
-  const date = normalizeText(item.display_date || item.date || "-");
-  const topic = normalizeText(item.topic || "");
-  return topic ? `${source} • ${date} • ${topic}` : `${source} • ${date}`;
+  return [item.source, item.display_date || item.date, item.topic].map((value) => normalizeText(value)).filter(Boolean).join(" • ");
 };
 
 const setHint = (text) => {
@@ -149,21 +146,29 @@ const renderBrowseFallback = (message = "") => {
   </article>`;
 };
 
+const escapeHtml = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;")
+  .replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+
+const resultLink = (value) => {
+  const url = normalizeText(value);
+  return /^(?:https?:\/\/|\/(?![\/\\]))/i.test(url) ? escapeHtml(url) : "";
+};
+
 const renderCards = (cards) => {
   searchResults.innerHTML = cards
     .map(({ item }) => {
-      const title = normalizeText(item.title || "Untitled");
-      const summary = normalizeText(item.summary || "").replace(
+      const title = escapeHtml(normalizeText(item.title || "Untitled"));
+      const summary = escapeHtml(normalizeText(item.summary || "").replace(
         /\b(entry added to include|the summary gives a clear reference point for later comparisons|useful reference card|this (?:card|entry|piece) is included as|it is included as|keep this as|source record|external analytical reference|institutional context source)\b[^.]*\.?/gi,
         ""
-      ).trim();
-      const context = normalizeText(item.context || "");
-      const meta = formatMeta(item);
-      const url = normalizeText(item.url || "#");
-      const sourceUrl = normalizeText(item.source_url || "");
+      ).trim());
+      const context = escapeHtml(normalizeText(item.context || ""));
+      const meta = escapeHtml(formatMeta(item));
+      const url = resultLink(item.url) || "#";
+      const sourceUrl = resultLink(item.source_url);
       const language = normalizeLang(item.language || item.locale);
       const badge = uiBadge(item);
-      const primaryLabel = item.type === "interview" ? "Open material" : "Open card";
+      const primaryLabel = item.type === "interview" ? "Open material" : "Open note";
       const showSourceLink = sourceUrl && sourceUrl !== url;
 
       return `<article class="result-card">
@@ -246,7 +251,7 @@ const computeResults = () => {
 const render = () => {
   const results = computeResults();
   const query = normalizeText(state.query);
-  const langLabel = state.lang === "ALL" ? "all locales" : state.lang;
+  const langLabel = state.lang === "ALL" ? "all languages" : state.lang;
 
   if (query) {
     setSummary(`${results.length} result${results.length === 1 ? "" : "s"} for "${query}" in ${langLabel}.`);

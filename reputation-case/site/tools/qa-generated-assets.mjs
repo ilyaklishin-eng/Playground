@@ -106,6 +106,10 @@ const BUILD_ENV = currentBuildEnv();
 const PRODUCTION_BUILD = isProductionBuild();
 const INCLUDE_DRAFT_OUTPUTS = !PRODUCTION_BUILD;
 const LEGACY_POST_REDIRECT_FILES = new Set([
+  "de-152-gazetaru-interview-zur-moeglichen-sperre-von-youtube-und-google.html",
+  "en-152-gazetaru-interview-on-possible-blocking-of-youtube-and-google.html",
+  "es-152-entrevista-en-gazetaru-sobre-posible-bloqueo-de-youtube-y-google.html",
+  "fr-152-entretien-gazetaru-sur-un-possible-blocage-de-youtube-et-google.html",
   "de-017-guardian-profil-nennt-technischen-beitrag-zur-protest-infrastruktur.html",
   "en-068-authored-commentary-snob-2026-03-06-magazine-piece.html",
   "fr-068-commentaire-signe-snob-2026-03-06-texte-de-magazine.html",
@@ -922,10 +926,10 @@ const checkStaticEntityDates = async (issues) => {
 const checkInterviewSchemaAttribution = async (issues) => {
   const payload = JSON.parse(await fs.readFile(PUBLIC_INTERVIEWS_PATH, "utf8"));
   const items = Array.isArray(payload?.items) ? payload.items : [];
-  const roleByLocaleAndUrl = new Map(
+  const itemByLocaleAndUrl = new Map(
     items.map((item) => [
       `${String(item?.locale || "").toLowerCase()}|${String(item?.url || "").trim()}`,
-      normalizeContentRole(item?.role),
+      item,
     ])
   );
 
@@ -957,7 +961,8 @@ const checkInterviewSchemaAttribution = async (issues) => {
 
     for (const article of articles) {
       const key = `${locale}|${String(article?.url || "").trim()}`;
-      const role = roleByLocaleAndUrl.get(key);
+      const original = itemByLocaleAndUrl.get(key);
+      const role = original && normalizeContentRole(original.role);
       if (!role) {
         pushError(issues, "interviews.jsonld.role.missing", `Cannot map interview JSON-LD item to public data: ${section}`, {
           url: article?.url,
@@ -965,6 +970,9 @@ const checkInterviewSchemaAttribution = async (issues) => {
         continue;
       }
 
+      if (article.inLanguage !== (original.languageCode || undefined)) {
+        pushError(issues, "interviews.jsonld.language", "Interview language must describe the original, not the page.", {key});
+      }
       const hasPersonAuthor = hasExplicitPersonAuthor(article.author);
       const hasPersonAbout = hasPersonEntityReference(article.about);
       if (role === CONTENT_ROLE.AUTHORED && !hasPersonAuthor) {
@@ -1012,6 +1020,25 @@ const checkRss = async (entryCount, issues) => {
   for (const link of itemLinks) {
     if (!isCanonicalUrl(link)) {
       pushError(issues, "rss.item-link.non-canonical", "rss.xml item link is non-canonical.", { link });
+    }
+  }
+};
+
+const checkSelectedLists = async (issues) => {
+  const html = await fs.readFile(path.join(SITE_DIR, "selected", "index.html"), "utf8");
+  const nodes = flattenJsonLdNodes(extractJsonLdObjects(html));
+  const archive = html.match(/<details class="archive-complete">([\s\S]*?)<\/details>/)?.[1] || "";
+  const urls = (markup, pattern) => Array.from(markup.matchAll(pattern), (match) => match[1].replaceAll("&amp;", "&"));
+  const lists = [
+    ["itemlist", urls(archive, /<li><a href="([^"]+)"/g)],
+    ["editorial-routes", urls(html, /<a class="work-title-link" href="([^"]+)"/g)],
+  ];
+  for (const [id, links] of lists) {
+    const list = nodes.find((node) => node["@id"] === DOMAIN + "/selected/#" + id);
+    const entries = list?.itemListElement || [];
+    if (!links.length || links.length !== list?.numberOfItems || links.length !== entries.length ||
+        links.some((link, i) => entries[i]?.position !== i + 1 || (entries[i].item?.url || entries[i].url) !== link)) {
+      pushError(issues, "selected.jsonld.items", "Selected list count, order or URL differs from visible links.", {id});
     }
   }
 };
@@ -1099,9 +1126,13 @@ const checkSearchIndex = async (issues) => {
       });
     }
 
+    const postIds = new Map(items.filter((item) => item?.type === "post").map((item) => [item.url, item.content_id]));
     const seenIds = new Set();
     for (const item of items) {
       const id = normalizeText(item?.id);
+      if (item?.type === "selected" && (!item.content_id || item.content_id !== postIds.get(item.url))) {
+        pushError(issues, "search-index.selected.identity", "Selected item and post must share a content ID.", {locale, id});
+      }
       if (!id) {
         pushError(issues, "search-index.item.id.missing", "Search index item is missing id.", { locale });
         continue;
@@ -1444,6 +1475,12 @@ const checkHtmlSeoSemantics = async (items, issues) => {
     }
 
     const postRobots = extractRobotsMeta(html);
+    const description = extractMetaContent(html, "name", "description");
+    if (!description || description !== extractMetaContent(html, "property", "og:description") ||
+        description !== extractMetaContent(html, "name", "twitter:description") ||
+        /\s(?:the|and|with|for|near|of|to|de|les|las|los|der|und|für)\.$/i.test(description)) {
+      pushError(issues, "post.description.invalid", "Missing, inconsistent or clipped description: " + rel);
+    }
     const postPageClass = classifyPostPage(item);
     const expectedPostRobots = robotsMetaForPageClass(postPageClass);
     if (postRobots !== expectedPostRobots) {
@@ -1485,11 +1522,25 @@ const checkHtmlSeoSemantics = async (items, issues) => {
       pushError(issues, "post.jsonld.source.missing", `Post page Article JSON-LD is missing explicit source URL: ${rel}`);
     }
 
+    if (requiresPublicSource && (source !== (item.originalSourceUrl || item.url) ||
+        article.isBasedOn?.inLanguage !== (item.sourceLanguage || undefined) ||
+        hasExplicitPersonAuthor(article.isBasedOn?.author) !== (normalizedRole === CONTENT_ROLE.AUTHORED))) {
+      pushError(issues, "post.jsonld.original", "Source URL, language or author disagrees with the record: " + rel);
+    }
+    const translation = article.isBasedOn?.workTranslation;
+    if (translation?.url !== item.translation?.url || translation?.datePublished !== item.translation?.date ||
+        translation?.inLanguage !== item.translation?.language ||
+        (translation && !html.includes('href="' + translation.url.replaceAll("&", "&amp;") + '"'))) {
+      pushError(issues, "post.translation", "Translation metadata or visible link disagrees with the record: " + rel);
+    }
     const sourceAnchorMatch = html.match(
       /<p class="source">\s*<a[^>]*href=["']([^"']+)["'][^>]*>\s*([^<]+?)\s*<\/a>/i
     );
     const sourceAnchorHref = String(sourceAnchorMatch?.[1] || "").trim();
     const sourceAnchorText = String(sourceAnchorMatch?.[2] || "").trim();
+    if (requiresPublicSource && sourceAnchorHref.replaceAll("&amp;", "&") !== item.url) {
+      pushError(issues, "post.source.link.mismatch", "Visible source link disagrees with the record: " + rel);
+    }
     if (requiresPublicSource && (!sourceAnchorMatch || !/^https?:\/\//i.test(sourceAnchorHref) || !sourceAnchorText)) {
       pushError(issues, "post.source.link.missing", `Post page is missing visible source link with absolute URL: ${rel}`);
     }
@@ -1797,6 +1848,7 @@ const main = async () => {
   await checkStaticEntityDates(issues);
   await checkInterviewSchemaAttribution(issues);
   await checkRss(indexableItems.length, issues);
+  await checkSelectedLists(issues);
   await checkSearchIndex(issues);
   await checkRobots(issues);
   await checkHtmlSeoSemantics(items, issues);

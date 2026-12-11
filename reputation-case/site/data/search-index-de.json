@@ -18,7 +18,7 @@
       "surface": "public",
       "role": "quoted",
       "title": "Wem glauben? Mit Ilia Klishin: Mythen über Litauen und ein Leitfaden zur Emigration",
-      "summary": "Gespräch über Mythen zu Litauen, die Anpassung von Emigranten und das Informationsumfeld.",
+      "summary": "Klishin erzählt von seinem Umzug nach Litauen und vergleicht gängige Vorstellungen vom Land mit seinen Erfahrungen vor Ort.",
       "context": "",
       "topic": "Interviews und Gespräche",
       "source": "YouTube",
@@ -42,7 +42,7 @@
       "surface": "public",
       "role": "quoted",
       "title": "Nabokovs Maschenka: Emigration, Fremdheit und kulturelle Sprache",
-      "summary": "Folge des Podcasts Tvoya Zakladka über Nabokov, Emigration und kulturelle Perspektiven.",
+      "summary": "Im Podcast Tvoya Zakladka spricht Klishin anhand von Vladimir Nabokovs erstem Roman Maschenka über das Leben im Exil.",
       "context": "",
       "topic": "Interviews und Gespräche",
       "source": "Apple Podcasts",
@@ -66,7 +66,7 @@
       "surface": "public",
       "role": "quoted",
       "title": "Für mich ist es vor allem eine innere Freude am Austausch",
-      "summary": "Interview für 7x7 über den Buchclub in Vilnius, Lesen und Gemeinschaft.",
+      "summary": "Klishin erzählt 7x7, warum er in Vilnius einen Lesekreis gegründet hat und was ihm am Austausch über Bücher gefällt.",
       "context": "",
       "topic": "Interviews und Gespräche",
       "source": "7x7",
@@ -115,7 +115,7 @@
       "surface": "public",
       "role": "quoted",
       "title": "Respekt vor dem Gastland ist keine Selbstzensur",
-      "summary": "Interview über den Aufbau eines Exilmediums und den Dialog mit einem neuen Publikum ohne Arroganz und ohne Lärm.",
+      "summary": "Im Gespräch mit Holod erklärt Klishin, wie eine Redaktion für Zugezogene schreibt und dabei die Sicht der Einheimischen berücksichtigt.",
       "context": "",
       "topic": "Interviews und Gespräche",
       "source": "Holod",
@@ -187,22 +187,20 @@
         "es"
       ],
       "x_default": "https://www.klishin.work/posts/en-145-dekoder-on-sputnik-v-approval-and-russian-vaccine-messaging.html",
-      "title": "Dekoder zu Sputnik V, EU-Zulassung und russischer Impfkommunikation",
-      "summary": "Der Dekoder-Artikel behandelt die Debatte um Sputnik V in der EU und zitiert Klishin zur Kommunikationslage in Russland. Er verknüpft die internationale Impfstoffwerbung mit innenpolitischem Misstrauen nach Jahren verschwörerischer Staatsrhetorik.",
-      "context": "Referenzeintrag dazu, wie deutschsprachige Berichterstattung Klishins Einordnung in der Sputnik-V-Debatte nutzt.",
-      "topic": "public health communication",
+      "title": "Sputnik V: ein Lesehinweis bei Dekoder",
+      "summary": "Dekoder veröffentlichte Alexander Baunows Essay über Sputnik V auf Deutsch. Als weitere Lektüre empfiehlt die Redaktion Klishins Kolumne über Verschwörungstheorien im russischen Fernsehen.",
+      "context": "",
+      "topic": "Sputnik V",
       "source": "Dekoder",
-      "date": "2021-04-01",
-      "display_date": "2021-04-01",
+      "date": "2021-04-09",
+      "display_date": "2021-04-09",
       "material_type": "Digest card",
       "url": "https://www.klishin.work/posts/de-145-dekoder-zu-sputnik-v-eu-zulassung-und-russischer-impfkommunikation.html",
       "source_url": "https://www.dekoder.org/de/article/sputnik-v-impfstoff-eu-zulassung/",
       "semantic_tags": [
         "Ilia Klishin",
         "Dekoder",
-        "public health communication",
-        "2021",
-        "external reference"
+        "Sputnik V"
       ]
     },
     {
@@ -213,7 +211,7 @@
       "locale": "de",
       "status": "published",
       "surface": "public",
-      "role": "reference",
+      "role": "quoted",
       "alternates": [
         {
           "locale": "en",
@@ -239,10 +237,10 @@
         "es"
       ],
       "x_default": "https://www.klishin.work/posts/en-120-bloomberg-quotes-klishin-on-russias-twitter-crackdown.html",
-      "title": "Bloomberg zitiert Klishin zur Twitter-Drosselung in Russland",
-      "summary": "Der Bloomberg-Bericht behandelt Russlands Entscheidung, Twitter zu verlangsamen, als Teil eines breiteren Vorgehens gegen westliche Plattformen. Klishin ist nicht Autor, wird aber zitiert, um den Druckaufbau ohne sofortige Vollsperre zu erklären.",
-      "context": "Externe Referenz, die Klishins Einordnung in der internationalen Berichterstattung zur Plattformpolitik in Russland dokumentiert.",
-      "topic": "plattform-druck",
+      "title": "Bloomberg über die Drosselung von Twitter in Russland",
+      "summary": "Klishin bezeichnete die Drosselung von Twitter gegenüber Bloomberg als den mildesten möglichen Eingriff. Er bezweifelte, dass junge Menschen in Russland deshalb ihr Verhalten ändern würden.",
+      "context": "",
+      "topic": "soziale Netzwerke",
       "source": "Bloomberg",
       "date": "2021-03-10",
       "display_date": "2021-03-10",
@@ -252,12 +250,7 @@
       "semantic_tags": [
         "Ilia Klishin",
         "Bloomberg",
-        "Twitter",
-        "Russland",
-        "Plattformregulierung",
-        "Mediendruck",
-        "Digitale Politik",
-        "2021"
+        "soziale Netzwerke"
       ]
     },
     {
@@ -270,7 +263,7 @@
       "surface": "public",
       "role": "quoted",
       "title": "Gibt es ein Leben nach den Medien?",
-      "summary": "Gespräch über die Zeit nach großen Redaktionen, neue Arbeitsformen und berufliche Neuorientierung.",
+      "summary": "Was kommt nach der Arbeit in einer großen Redaktion? Klishin spricht über seine beruflichen Entscheidungen.",
       "context": "",
       "topic": "Interviews und Gespräche",
       "source": "YouTube",
@@ -294,7 +287,7 @@
       "surface": "public",
       "role": "quoted",
       "title": "Eine Zeitung in Toilettenpapier verwandeln: eine Wirtschaftszeitung im Krieg gegen den Journalismus",
-      "summary": "Englischer RFE/RL-Beitrag mit meinen Kommentaren zum Druck auf unabhängigen Journalismus.",
+      "summary": "Klishin spricht mit RFE/RL über den Druck auf die Redaktion der russischen Wirtschaftszeitung Wedomosti.",
       "context": "",
       "topic": "Englischsprachige und Feature-Materialien",
       "source": "RFE/RL",
@@ -342,7 +335,7 @@
       "surface": "public",
       "role": "quoted",
       "title": "Vom Medienmanager bei TV Rain zum Agenturgründer: die Geschichte von Ilia Klishin",
-      "summary": "Ausführliches Interview über Berufsweg, Medien, Beratung, Literatur und persönliche Entwicklung.",
+      "summary": "Klishin erzählt Ambivert Club, wie er von der Leitung der TV-Rain-Website zur Beratung anderer Redaktionen kam.",
       "context": "",
       "topic": "Interviews und Gespräche",
       "source": "Ambivert Club",
@@ -378,6 +371,57 @@
       "semantic_tags": [
         "podcasts",
         "interviews"
+      ]
+    },
+    {
+      "id": "de-151",
+      "content_id": "content:en-151",
+      "type": "post",
+      "language": "DE",
+      "locale": "de",
+      "status": "published",
+      "surface": "public",
+      "role": "reference",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "https://www.klishin.work/posts/en-151-jsis-profile-digital-patriotism-and-nationalist-agenda-in-russian-media.html"
+        },
+        {
+          "locale": "fr",
+          "href": "https://www.klishin.work/posts/fr-151-profil-jsis-patriotisme-numerique-et-agenda-nationaliste-dans-les-medias.html"
+        },
+        {
+          "locale": "de",
+          "href": "https://www.klishin.work/posts/de-151-jsis-profil-digitaler-patriotismus-und-nationalistische-agenda-in-russis.html"
+        },
+        {
+          "locale": "es",
+          "href": "https://www.klishin.work/posts/es-151-perfil-jsis-patriotismo-digital-y-agenda-nacionalista-en-medios-rusos.html"
+        }
+      ],
+      "available_locales": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "x_default": "https://www.klishin.work/posts/en-151-jsis-profile-digital-patriotism-and-nationalist-agenda-in-russian-media.html",
+      "title": "Universität Washington über den rechtlichen Druck auf TV Rain",
+      "summary": "Eine Studie der University of Washington zitiert Klishin zu der Frage, wie ungenau formulierte Strafgesetze die Berichterstattung von TV Rain einschränkten.",
+      "context": "",
+      "topic": "Pressefreiheit",
+      "source": "University of Washington, Jackson School of International Studies",
+      "date": "2017-09-06",
+      "display_date": "2017-09-06",
+      "material_type": "Digest card",
+      "url": "https://www.klishin.work/posts/de-151-jsis-profil-digitaler-patriotismus-und-nationalistische-agenda-in-russis.html",
+      "source_url": "https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/",
+      "semantic_tags": [
+        "Ilia Klishin",
+        "University of Washington, Jackson School of International Studies",
+        "Pressefreiheit",
+        "TV Rain"
       ]
     },
     {
@@ -438,10 +482,10 @@
         "es"
       ],
       "x_default": "https://www.klishin.work/posts/en-148-freedom-on-the-net-2016-records-pressure-linked-to-klishin-and-peers.html",
-      "title": "Freedom on the Net 2016 erfasst Druckmuster im Umfeld von Klishin und Kollegen",
-      "summary": "Das Russland-Kapitel von Freedom House 2016 dokumentiert digitalen Druck und Angriffe auf Konten unabhängiger Akteure.",
-      "context": "Institutionelle Quelle zur Einordnung digitaler Einschüchterung gegen unabhängige Medien- und Zivilakteure.",
-      "topic": "internet freedom report",
+      "title": "Freedom House über Googles Warnungen an russische Journalisten",
+      "summary": "Laut Freedom House warnte Google Klishin im Oktober 2016, dass staatlich unterstützte Hacker versucht hatten, auf sein Konto zuzugreifen.",
+      "context": "",
+      "topic": "Pressefreiheit",
       "source": "Freedom House",
       "date": "2016-11-14",
       "display_date": "2016-11-14",
@@ -451,9 +495,7 @@
       "semantic_tags": [
         "Ilia Klishin",
         "Freedom House",
-        "internet freedom report",
-        "2016",
-        "external reference"
+        "Pressefreiheit"
       ]
     },
     {
@@ -468,19 +510,19 @@
       "alternates": [
         {
           "locale": "en",
-          "href": "https://www.klishin.work/posts/en-152-gazetaru-interview-on-possible-blocking-of-youtube-and-google.html"
+          "href": "https://www.klishin.work/posts/en-152-gazeta-ru-papa-johns.html"
         },
         {
           "locale": "fr",
-          "href": "https://www.klishin.work/posts/fr-152-entretien-gazetaru-sur-un-possible-blocage-de-youtube-et-google.html"
+          "href": "https://www.klishin.work/posts/fr-152-gazeta-ru-papa-johns.html"
         },
         {
           "locale": "de",
-          "href": "https://www.klishin.work/posts/de-152-gazetaru-interview-zur-moeglichen-sperre-von-youtube-und-google.html"
+          "href": "https://www.klishin.work/posts/de-152-gazeta-ru-papa-johns.html"
         },
         {
           "locale": "es",
-          "href": "https://www.klishin.work/posts/es-152-entrevista-en-gazetaru-sobre-posible-bloqueo-de-youtube-y-google.html"
+          "href": "https://www.klishin.work/posts/es-152-gazeta-ru-papa-johns.html"
         }
       ],
       "available_locales": [
@@ -489,77 +531,22 @@
         "de",
         "es"
       ],
-      "x_default": "https://www.klishin.work/posts/en-152-gazetaru-interview-on-possible-blocking-of-youtube-and-google.html",
-      "title": "Gazeta.ru-Interview zur möglichen Sperre von YouTube und Google",
-      "summary": "Ru-Interview dokumentiert einen Expertenkommentar zu technischen und politischen Szenarien einer Plattformsperre in Russland. Klishin wird zu möglichen Folgen einer Einschränkung von YouTube oder Google sowie zur breiteren Logik digitaler Kontrolle zitiert.",
-      "context": "Referenzeintrag zur frühen Berichterstattung über Plattformsperren und digitale Kontrolle in Russland.",
-      "topic": "platform blocking commentary",
+      "x_default": "https://www.klishin.work/posts/en-152-gazeta-ru-papa-johns.html",
+      "title": "Gazeta.ru über einen Aktionscode mit Stalins Namen",
+      "summary": "Gazeta.ru zitiert einen Facebook-Beitrag von Klishin über einen Aktionscode von Papa John’s mit Stalins Namen. Der Artikel gibt auch die Antwort des Unternehmens auf die Kritik wieder.",
+      "context": "",
+      "topic": "Werbung",
       "source": "Gazeta.ru",
       "date": "2016-01-16",
       "display_date": "2016-01-16",
       "material_type": "Digest card",
-      "url": "https://www.klishin.work/posts/de-152-gazetaru-interview-zur-moeglichen-sperre-von-youtube-und-google.html",
+      "url": "https://www.klishin.work/posts/de-152-gazeta-ru-papa-johns.html",
       "source_url": "https://www.gazeta.ru/tech/news/2016/01/16/n_8127887.shtml",
       "semantic_tags": [
         "Ilia Klishin",
         "Gazeta.ru",
-        "platform regulation",
-        "YouTube",
-        "Google",
-        "Russia",
-        "2016"
-      ]
-    },
-    {
-      "id": "de-151",
-      "content_id": "content:en-151",
-      "type": "post",
-      "language": "DE",
-      "locale": "de",
-      "status": "published",
-      "surface": "public",
-      "role": "reference",
-      "alternates": [
-        {
-          "locale": "en",
-          "href": "https://www.klishin.work/posts/en-151-jsis-profile-digital-patriotism-and-nationalist-agenda-in-russian-media.html"
-        },
-        {
-          "locale": "fr",
-          "href": "https://www.klishin.work/posts/fr-151-profil-jsis-patriotisme-numerique-et-agenda-nationaliste-dans-les-medias.html"
-        },
-        {
-          "locale": "de",
-          "href": "https://www.klishin.work/posts/de-151-jsis-profil-digitaler-patriotismus-und-nationalistische-agenda-in-russis.html"
-        },
-        {
-          "locale": "es",
-          "href": "https://www.klishin.work/posts/es-151-perfil-jsis-patriotismo-digital-y-agenda-nacionalista-en-medios-rusos.html"
-        }
-      ],
-      "available_locales": [
-        "en",
-        "fr",
-        "de",
-        "es"
-      ],
-      "x_default": "https://www.klishin.work/posts/en-151-jsis-profile-digital-patriotism-and-nationalist-agenda-in-russian-media.html",
-      "title": "JSIS-Profil: digitaler Patriotismus und nationalistische Agenda in russischen Medien",
-      "summary": "Dieses JSIS-Profil untersucht digitalen Patriotismus und nationalistisches Narrativmanagement in der russischen Medienpolitik. Es dient als institutionelle Kontextquelle zu Rechtsunschärfe, Zensurpraktiken und Bezügen zu Klishins Medienanalyse.",
-      "context": "Referenzeintrag zur Verknüpfung akademischer Politikforschung und Klishin-bezogenem Medienkontext.",
-      "topic": "media profile and censorship",
-      "source": "JSIS Washington",
-      "date": "2016-01-01",
-      "display_date": "2016-01-01",
-      "material_type": "Digest card",
-      "url": "https://www.klishin.work/posts/de-151-jsis-profil-digitaler-patriotismus-und-nationalistische-agenda-in-russis.html",
-      "source_url": "https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/",
-      "semantic_tags": [
-        "Ilia Klishin",
-        "JSIS Washington",
-        "media profile and censorship",
-        "2016",
-        "external reference"
+        "Werbung",
+        "Papa John’s"
       ]
     },
     {
@@ -570,7 +557,7 @@
       "locale": "de",
       "status": "published",
       "surface": "public",
-      "role": "reference",
+      "role": "quoted",
       "alternates": [
         {
           "locale": "en",
@@ -596,10 +583,10 @@
         "es"
       ],
       "x_default": "https://www.klishin.work/posts/en-119-atlantic-feature-cites-klishin-on-putins-media-machine.html",
-      "title": "The Atlantic zitiert Klishin zur Medienmaschine Putins",
-      "summary": "Der Atlantic-Beitrag zeigt, wie das russische Mediensystem zu einem politischen Werkzeug ausgebaut wurde. Klishin ist nicht der Autor, wird aber als Analytiker zitiert, um die ungleichen Bedingungen für unabhängige Redaktionen zu erklären.",
-      "context": "Hilfreiche Fremdquelle, die zeigt, wie internationale Medien Klishins Analyse zur Lage unabhängiger russischer Medien verwenden.",
-      "topic": "mediensystem-analyse",
+      "title": "The Atlantic über den Ausschluss von TV Rain aus den Kabelnetzen",
+      "summary": "In The Atlantic erklärt Klishin, was der Verlust der Kabelverbreitung für TV Rain bedeutete. Er vergleicht die Lage mit der eines US-Nachrichtensenders, der aus einer Wohnung in Brooklyn senden müsste.",
+      "context": "",
+      "topic": "unabhängiges Fernsehen",
       "source": "The Atlantic",
       "date": "2015-04-21",
       "display_date": "2015-04-21",
@@ -609,12 +596,7 @@
       "semantic_tags": [
         "Ilia Klishin",
         "The Atlantic",
-        "russisches Mediensystem",
-        "Mediendruck",
-        "Propaganda",
-        "unabhängige Medien",
-        "2015",
-        "externe Referenz"
+        "unabhängiges Fernsehen"
       ]
     },
     {
@@ -652,9 +634,9 @@
       ],
       "x_default": "https://www.klishin.work/posts/en-153-screening-rape-indias-debate.html",
       "title": "The Listening Post: Die Trollarmee des Kremls",
-      "summary": "Eine Folge von The Listening Post mit dem Segment \"Kremlin's troll army\", in dem Ilya Klishin über Online-Manipulation und pro-kremlnahe Informationstaktiken im russischen Medienraum spricht.",
-      "context": "Der Text verweist direkt auf die Primaerquelle.",
-      "topic": "medienauftritt",
+      "summary": "In der Sendung The Listening Post spricht Klishin über bezahlte Kommentare auf Nachrichtenseiten. Der Beitrag über russische Trolle lief in einer Folge mit einem Titelthema über Indien.",
+      "context": "",
+      "topic": "Onlinepropaganda",
       "source": "Al Jazeera English",
       "date": "2015-03-14",
       "display_date": "2015-03-14",
@@ -664,64 +646,7 @@
       "semantic_tags": [
         "Ilia Klishin",
         "Al Jazeera English",
-        "The Listening Post",
-        "Kremlin's troll army",
-        "information warfare",
-        "online manipulation",
-        "TV Rain",
-        "2015"
-      ]
-    },
-    {
-      "id": "de-146",
-      "content_id": "content:en-146",
-      "type": "post",
-      "language": "DE",
-      "locale": "de",
-      "status": "published",
-      "surface": "public",
-      "role": "reference",
-      "alternates": [
-        {
-          "locale": "en",
-          "href": "https://www.klishin.work/posts/en-146-wikipedia-war-coverage-overview-references-klishin-claims.html"
-        },
-        {
-          "locale": "fr",
-          "href": "https://www.klishin.work/posts/fr-146-l-article-wikipedia-sur-la-guerre-mediatique-cite-des-assertions-liees-a.html"
-        },
-        {
-          "locale": "de",
-          "href": "https://www.klishin.work/posts/de-146-wikipedia-ueberblick-zum-medienkrieg-verweist-auf-klishin-bezogene-aussa.html"
-        },
-        {
-          "locale": "es",
-          "href": "https://www.klishin.work/posts/es-146-el-resumen-de-wikipedia-sobre-cobertura-de-guerra-cita-afirmaciones-vinc.html"
-        }
-      ],
-      "available_locales": [
-        "en",
-        "fr",
-        "de",
-        "es"
-      ],
-      "x_default": "https://www.klishin.work/posts/en-146-wikipedia-war-coverage-overview-references-klishin-claims.html",
-      "title": "Wikipedia-Überblick zum Medienkrieg verweist auf Klishin-bezogene Aussagen",
-      "summary": "Die Enzyklopädie-Seite zur Medienberichterstattung im russisch-ukrainischen Krieg enthält Verweise auf Klishin-bezogene Behauptungen zu Manipulationskanälen. Sie wird als sekundäre Sammelquelle geführt, nicht als primäre Berichterstattung.",
-      "context": "Referenzeintrag zur Sichtbarkeit Klishin-bezogener Aussagen in enzyklopädischen Aggregationsquellen.",
-      "topic": "war information coverage",
-      "source": "Wikipedia",
-      "date": "2014-08-01",
-      "display_date": "2014-08-01",
-      "material_type": "Digest card",
-      "url": "https://www.klishin.work/posts/de-146-wikipedia-ueberblick-zum-medienkrieg-verweist-auf-klishin-bezogene-aussa.html",
-      "source_url": "https://en.wikipedia.org/wiki/Media_portrayal_of_the_Russo-Ukrainian_War",
-      "semantic_tags": [
-        "Ilia Klishin",
-        "Wikipedia",
-        "war information coverage",
-        "2014",
-        "external reference"
+        "Onlinepropaganda"
       ]
     },
     {
@@ -758,22 +683,21 @@
         "es"
       ],
       "x_default": "https://www.klishin.work/posts/en-149-rand-report-rr295-on-social-media-and-political-mobilization.html",
-      "title": "RAND-Report RR295 zu sozialen Medien und politischer Mobilisierung",
-      "summary": "Das RAND-Rahmenpapier RR295 wird als institutionelle Referenz in Debatten über Online-Mobilisierung und digitale Protestkoordination genutzt. Die Karte erfasst den Bericht als methodische Quelle in einem breiteren Forschungszusammenhang.",
-      "context": "Methodischer Referenzeintrag für Forschung zu sozialer Mobilisierung im digitalen Raum.",
-      "topic": "social media mobilization research",
+      "title": "RAND über Facebook und die Proteste nach der Wahl 2011 in Russland",
+      "summary": "Laut RAND war Klishin einer von vier Organisatoren, die nach der Wahl 2011 in Russland über Facebook Ort und Zeit der Proteste bekannt gaben.",
+      "context": "",
+      "topic": "Wahlproteste",
       "source": "RAND Corporation",
-      "date": "2013-01-01",
-      "display_date": "2013-01-01",
+      "date": "2013-09-05",
+      "display_date": "2013-09-05",
       "material_type": "Digest card",
       "url": "https://www.klishin.work/posts/de-149-rand-report-rr295-zu-sozialen-medien-und-politischer-mobilisierung.html",
       "source_url": "https://www.rand.org/pubs/research_reports/RR295.html",
       "semantic_tags": [
         "Ilia Klishin",
         "RAND Corporation",
-        "social media mobilization research",
-        "2013",
-        "external reference"
+        "Wahlproteste",
+        "RR295"
       ]
     },
     {
@@ -834,22 +758,22 @@
         "es"
       ],
       "x_default": "https://www.klishin.work/posts/en-147-lse-analysis-on-protest-mobilization-references-feb26org-coordination.html",
-      "title": "LSE-Analyse zur Protestmobilisierung verweist auf feb26.org-Koordination",
-      "summary": "Diese LSE-EUROPP-Analyse zu russischen Protesten verbindet Top-down- und Bottom-up-Mechanismen und verweist auf digitale Koordinationsinfrastruktur aus dem Umfeld von Fair Elections. Die Karte dient als institutionelle Quelle zur Verknüpfung von Online-Tools und Massenaktionen vor Ort.",
-      "context": "Institutionelle Referenz zur akademischen Einordnung digitaler Koordination bei Protestereignissen.",
-      "topic": "digital protest infrastructure",
-      "source": "LSE EUROPP",
-      "date": "2012-03-14",
-      "display_date": "2012-03-14",
+      "title": "Eine Karte für den Weißen Ring in Moskau",
+      "summary": "Gregory Asmolov beschreibt die Karte, die Klishin und seine Freunde für die Protestaktion Weißer Ring auf feb26.org erstellten. Die Teilnehmer trugen ihren Standort ein und sahen, wo am Moskauer Gartenring noch Lücken blieben.",
+      "context": "",
+      "topic": "Proteste in Moskau",
+      "source": "LSE Polis",
+      "date": "2012-03-03",
+      "display_date": "2012-03-03",
       "material_type": "Digest card",
       "url": "https://www.klishin.work/posts/de-147-lse-analyse-zur-protestmobilisierung-verweist-auf-feb26org-koordination.html",
       "source_url": "https://researchonline.lse.ac.uk/id/eprint/125206/",
       "semantic_tags": [
         "Ilia Klishin",
-        "LSE EUROPP",
-        "digital protest infrastructure",
-        "2012",
-        "external reference"
+        "LSE Polis",
+        "Proteste in Moskau",
+        "feb26.org",
+        "Gregory Asmolov"
       ]
     },
     {
@@ -862,7 +786,7 @@
       "surface": "public",
       "role": "quoted",
       "title": "Russische Polizei soll Eltern von Protestierenden eingeschüchtert haben",
-      "summary": "Englischer Guardian-Bericht mit meinen Kommentaren zu Protestmobilisierung und dem Druck auf Aktivisten.",
+      "summary": "The Guardian sprach mit Klishin über Polizeibesuche bei den Eltern von Protestorganisatoren in Russland.",
       "context": "",
       "topic": "Englischsprachige und Feature-Materialien",
       "source": "The Guardian",
@@ -898,6 +822,56 @@
       "semantic_tags": [
         "video",
         "interviews"
+      ]
+    },
+    {
+      "id": "de-146",
+      "content_id": "content:en-146",
+      "type": "post",
+      "language": "DE",
+      "locale": "de",
+      "status": "published",
+      "surface": "public",
+      "role": "reference",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "https://www.klishin.work/posts/en-146-wikipedia-war-coverage-overview-references-klishin-claims.html"
+        },
+        {
+          "locale": "fr",
+          "href": "https://www.klishin.work/posts/fr-146-l-article-wikipedia-sur-la-guerre-mediatique-cite-des-assertions-liees-a.html"
+        },
+        {
+          "locale": "de",
+          "href": "https://www.klishin.work/posts/de-146-wikipedia-ueberblick-zum-medienkrieg-verweist-auf-klishin-bezogene-aussa.html"
+        },
+        {
+          "locale": "es",
+          "href": "https://www.klishin.work/posts/es-146-el-resumen-de-wikipedia-sobre-cobertura-de-guerra-cita-afirmaciones-vinc.html"
+        }
+      ],
+      "available_locales": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "x_default": "https://www.klishin.work/posts/en-146-wikipedia-war-coverage-overview-references-klishin-claims.html",
+      "title": "Zwei Beiträge von Klishin als Quellen bei Wikipedia",
+      "summary": "Der englische Wikipedia-Artikel über die Berichterstattung zum russisch-ukrainischen Krieg verweist auf zwei Texte von Klishin in The Moscow Times und Global Voices.",
+      "context": "",
+      "topic": "Kriegsberichterstattung",
+      "source": "Wikipedia",
+      "date": "",
+      "display_date": "",
+      "material_type": "Digest card",
+      "url": "https://www.klishin.work/posts/de-146-wikipedia-ueberblick-zum-medienkrieg-verweist-auf-klishin-bezogene-aussa.html",
+      "source_url": "https://en.wikipedia.org/wiki/Media_portrayal_of_the_Russo-Ukrainian_war",
+      "semantic_tags": [
+        "Ilia Klishin",
+        "Wikipedia",
+        "Kriegsberichterstattung"
       ]
     }
   ]

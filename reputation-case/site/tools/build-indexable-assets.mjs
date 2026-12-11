@@ -198,6 +198,8 @@ const PERSON_SAME_AS = [
   "https://www.facebook.com/ilya.klishin",
   "https://t.me/vorewig",
   "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B8%D1%88%D0%B8%D0%BD,_%D0%98%D0%BB%D1%8C%D1%8F_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87",
+  "https://carnegieendowment.org/russia-eurasia/people/ilya-klishin",
+  "https://cepa.org/author/ilia-klishin/",
   "https://www.themoscowtimes.com/author/ilya-klishin",
   "https://www.vedomosti.ru/authors/ilya-klishin",
   "https://theins.ru/en/opinion/ilya-klishin",
@@ -382,29 +384,29 @@ const SELECTED_SECTION_CONFIG = [
     id: "information-war",
     title: "Information War",
     intro:
-      "These pieces follow Russian propaganda as a working system: troll farms, bot networks, platform pressure, and the shift from crude online interference to adaptive campaigns across Western and youth-facing platforms.",
-    itemIds: ["en-108", "en-107", "en-029", "en-127"],
+      "Who writes the comments, who hosts the sites, and what happens when an AI assistant cites them?",
+    itemIds: ["en-156", "en-154", "en-108", "en-107"],
   },
   {
     id: "russian-politics",
     title: "Russian Politics",
     intro:
-      "These articles examine the Kremlin’s political machinery after the 2011–2012 protest cycle: constitutional theatre, managed elections, legal pressure on opposition groups, and the gap between formal institutions and real power.",
+      "In 2020, Russia got a new prime minister and voted on constitutional changes that allowed Vladimir Putin to run again.",
     itemIds: ["en-121", "en-134", "en-135", "en-002"],
   },
   {
     id: "media-under-pressure",
     title: "Media Under Pressure",
     intro:
-      "This route brings together work on how independent journalism is weakened before it is formally silenced: through legal risk, economic pressure, editorial exhaustion, coerced narratives, and shrinking professional space.",
-    itemIds: ["en-019", "en-024", "en-137", "en-125"],
+      "What happens to a newsroom’s archives after a takeover? How did TV Rain respond when the Russian government named it a “foreign agent”?",
+    itemIds: ["en-155", "en-019", "en-024", "en-137"],
   },
   {
     id: "exile-diaspora",
     title: "Exile / Diaspora",
     intro:
-      "These texts and references connect language, protest memory, civic coordination, and Russian-speaking life outside the old political center — from the 2011–2012 movement to later debates about identity, emigration, and public speech.",
-    itemIds: ["en-122", "en-139", "en-132", "en-101"],
+      "Who gets to speak for the Russian language? How can journalists in exile reach readers back home?",
+    itemIds: ["en-157", "en-122", "en-139", "en-132"],
   },
 ];
 const SELECTED_ROLE_SECTION_CONFIG = {
@@ -426,11 +428,11 @@ const INTERVIEWS_PAGE_CONFIG = {
     eyebrow: "Interviews",
     pageTitle: "Interviews",
     pageDescription:
-      "Interviews, podcasts, video conversations, and long-form features with Ilia Klishin on media, migration, culture, politics, and digital environments.",
+      "Interviews and podcasts with Ilia Klishin on independent journalism, Russian-language media in exile, life in Lithuania and literature.",
     structuredListName: "Interviews and materials with Ilia Klishin",
     title: "Interviews and public conversations",
     intro:
-      "Interviews, conversations, podcasts, and long-form features involving Ilia Klishin on media, migration, literature, politics, digital environments, and cultural context.",
+      "How do you start a local publication in a new country? What brings people to a book club in Vilnius? Ilia Klishin discusses Volna, books and his years in television.",
     filtersAria: "Interview filters",
     filterGroupAria: "Format filter",
     filters: {
@@ -464,11 +466,11 @@ const INTERVIEWS_PAGE_CONFIG = {
     eyebrow: "Entretiens",
     pageTitle: "Entretiens",
     pageDescription:
-      "Entretiens, podcasts, conversations vidéo et formats longs avec Ilia Klishin sur les médias, l’émigration, la culture, la politique et l’environnement numérique.",
+      "Entretiens et podcasts avec Ilia Klishin sur le journalisme indépendant, les médias russophones en exil, la vie en Lituanie et la littérature.",
     structuredListName: "Entretiens et interventions avec Ilia Klishin",
     title: "Entretiens et conversations publiques",
     intro:
-      "Entretiens, conversations, podcasts et formats longs avec Ilia Klishin autour des médias, de l’émigration, de la littérature, de la politique, de l’environnement numérique et du contexte culturel.",
+      "Comment lancer un média local dans un nouveau pays ? Pourquoi rejoindre un club de lecture à Vilnius ? Ilia Klishin parle de Volna, de livres et de ses années à la télévision.",
     filtersAria: "Filtres",
     filterGroupAria: "Filtre par format",
     filters: {
@@ -500,13 +502,13 @@ const INTERVIEWS_PAGE_CONFIG = {
     path: path.join(interviewsDir, "de", "index.html"),
     lang: "de",
     eyebrow: "Interviews",
-    pageTitle: "Interviews",
+    pageTitle: "Interviews und Podcasts",
     pageDescription:
-      "Interviews, Podcasts, Videogespräche und längere Feature-Texte mit Ilia Klishin über Medien, Emigration, Kultur, Politik und das digitale Umfeld.",
+      "Interviews und Podcasts mit Ilia Klishin über unabhängigen Journalismus, russischsprachige Medien im Exil, das Leben in Litauen und Literatur.",
     structuredListName: "Interviews und Beiträge mit Ilia Klishin",
     title: "Interviews und öffentliche Gespräche",
     intro:
-      "Interviews, Gespräche, Podcasts und längere Formate mit Ilia Klishin zu Medien, Emigration, Literatur, Politik, digitalem Umfeld und kulturellem Kontext.",
+      "Wie gründet man ein lokales Medium in einem neuen Land? Was führt Menschen in einem Vilniuser Lesekreis zusammen? Ilia Klishin erzählt von Volna, von Büchern und von seiner Zeit beim Fernsehen.",
     filtersAria: "Filter",
     filterGroupAria: "Formatfilter",
     filters: {
@@ -540,11 +542,11 @@ const INTERVIEWS_PAGE_CONFIG = {
     eyebrow: "Entrevistas",
     pageTitle: "Entrevistas",
     pageDescription:
-      "Entrevistas, pódcasts, conversaciones en vídeo y formatos largos con Ilia Klishin sobre medios, emigración, cultura, política y entorno digital.",
+      "Entrevistas y pódcasts con Ilia Klishin sobre periodismo independiente, medios en ruso en el exilio, la vida en Lituania y la literatura.",
     structuredListName: "Entrevistas e intervenciones con Ilia Klishin",
     title: "Entrevistas y conversaciones públicas",
     intro:
-      "Entrevistas, conversaciones, podcasts y formatos largos con Ilia Klishin sobre medios, emigración, literatura, política, entorno digital y contexto cultural.",
+      "¿Cómo se pone en marcha un medio local en otro país? ¿Qué reúne a los lectores de un club de lectura en Vilna? Ilia Klishin habla de Volna, de libros y de sus años en televisión.",
     filtersAria: "Filtros",
     filterGroupAria: "Filtro por formato",
     filters: {
@@ -1590,19 +1592,19 @@ const trimMetaDescription = (text = "", max = 170) => {
   if (!value) return "";
   const hasTerminalPunctuation = (candidate = "") => /[.!?](?:["'”’»)\]]*)$/.test(candidate);
   const punctuate = (candidate = "") => (hasTerminalPunctuation(candidate) ? candidate : `${candidate}.`);
-  if (value.length <= max) return punctuate(value);
+  if (punctuate(value).length <= max) return punctuate(value);
 
-  const sentenceEnds = [...value.matchAll(/[.!?](?:["'”’»)\]]*)/g)];
+  const sentenceEnds = [...value.matchAll(/[.!?](?:["'”’»)\]]*)(?=\s|$)/g)];
   const sentence = sentenceEnds
     .map((match) => value.slice(0, match.index + match[0].length).trim())
     .filter((candidate) => candidate.length <= max)
     .pop();
   if (sentence && sentence.length >= 60) return punctuate(sentence);
 
-  const clipped = value.slice(0, max).replace(/\s+\S*$/, "").trim();
-  if (!clipped) return punctuate(value.slice(0, max).trim());
+  const clipped = value.slice(0, max).replace(/\s*\S+$/, "").trim();
+  if (!clipped) return punctuate(value.slice(0, max - 1).trim());
   let clean = clipped.replace(/[,:;–—-]\s*$/, "").trim();
-  while (/\b(?:the|a|an|in|on|near|of|to|for|with|and|or)$/i.test(clean)) {
+  while (/\s(?:the|a|an|in|on|near|of|to|for|with|and|or|de|du|des|la|le|les|un|une|et|en|sur|el|los|las|del|y|con|para|que|der|das|die|dem|den|mit|für|und|von|zu)$/i.test(clean)) {
     clean = clean.replace(/\s+\S+$/, "").replace(/[,:;–—-]\s*$/, "").trim();
   }
   return punctuate(clean || clipped);
@@ -1630,11 +1632,6 @@ const appendMetaSuffixIfFits = (text = "", suffix = "", max = 170) => {
   return value.length <= max ? value : base;
 };
 
-const pickSeededVariant = (seed, variants) => {
-  if (!Array.isArray(variants) || variants.length === 0) return "";
-  const key = hashText(seed);
-  return variants[key % variants.length] || variants[0];
-};
 
 const GENERIC_SOURCE_TITLE_RE =
   /^(?:The Moscow Times(?:\s+(?:RU|EN))?|Vedomosti|Snob|Republic|OpenSpace\/Colta|MEL\.?fm|News24|Wikinews|Lenta|The Village|AdIndex|Ambivert|7x7|RTVI|TV Rain|Freedom House|TEDx\s*\/\s*TED\.com|YouTube\s*\/\s*TED)\s*\(\d{4}-\d{2}-\d{2}\)(?:\s*-\s*.+)?$/i;
@@ -1670,45 +1667,8 @@ const buildPostMetaTitle = (item = {}, displayTitle = "") => {
 const buildPostMetaDescription = (item = {}) => {
   const lang = normalizeLang(item?.language);
   const source = normalizeText(item?.source || "");
-  const topic = normalizeText(item?.topic || "");
   const date = normalizeText(item?.date || "");
-  const extracted = extractMetaSentence(item);
-
-  let summary = extracted;
-  if (!summary) {
-    const seed = `${item?.id || ""}|${source}|${topic}|${date}|${lang}`;
-    if (lang === "FR") {
-      summary = pickSeededVariant(seed, [
-        `${source || "Ce texte"}${date ? ` (${date})` : ""} éclaire ${topic || "le sujet"} à partir des faits, des acteurs et de la chronologie.`,
-        `Synthèse concise sur ${topic || "ce sujet"} à partir d’une publication ${source || "sourcée"}${date ? ` (${date})` : ""}.`,
-        `${source || "Publication"}${date ? ` (${date})` : ""} : lecture brève de ${topic || "la question"} avec contexte et enjeux.`,
-        `Repère de lecture sur ${topic || "le sujet"}, fondé sur la source ${source || "principale"}${date ? ` (${date})` : ""}.`,
-      ]);
-    } else if (lang === "DE") {
-      summary = pickSeededVariant(seed, [
-        `${source || "Der Beitrag"}${date ? ` (${date})` : ""} erläutert ${topic || "das Thema"} entlang von Fakten, Akteuren und zeitlichem Verlauf.`,
-        `Kurze Einordnung zu ${topic || "diesem Thema"} auf Grundlage der Quelle ${source || "mit belastbarem Bezug"}${date ? ` (${date})` : ""}.`,
-        `${source || "Publikation"}${date ? ` (${date})` : ""}: knappe Einordnung von ${topic || "der Fragestellung"} mit Kontext.`,
-        `Leseseite zu ${topic || "dem Thema"}, abgeleitet aus der Originalquelle ${source || ""}${date ? ` (${date})` : ""}.`,
-      ]);
-    } else if (lang === "ES") {
-      summary = pickSeededVariant(seed, [
-        `${source || "Este texto"}${date ? ` (${date})` : ""} explica ${topic || "el tema"} con foco en hechos, actores y cronología.`,
-        `Resumen de ${topic || "esta cuestión"} basado en la fuente ${source || "principal"}${date ? ` (${date})` : ""}, con contexto verificable.`,
-        `${source || "Publicación"}${date ? ` (${date})` : ""}: lectura breve de ${topic || "la cuestión"} y sus implicaciones públicas.`,
-        `Página de referencia sobre ${topic || "el tema"}, construida a partir de la fuente ${source || "original"}${date ? ` (${date})` : ""}.`,
-      ]);
-    } else {
-      summary = pickSeededVariant(seed, [
-        `${source || "This text"}${date ? ` (${date})` : ""} explains ${topic || "the topic"} through facts, actors, and timeline context.`,
-        `A concise reading of ${topic || "this issue"} based on ${source || "the source"}${date ? ` (${date})` : ""}, with verifiable touchpoints.`,
-        `${source || "Publication"}${date ? ` (${date})` : ""}: focused summary of ${topic || "the core question"} and its public relevance.`,
-        `Reference page on ${topic || "the topic"}, grounded in the original source${source ? ` (${source})` : ""}${date ? `, ${date}` : ""}.`,
-      ]);
-    }
-  }
-
-  let value = summary;
+  let value = extractMetaSentence(item) || previewSummary(item) || resolveDisplayTitle(item);
   if (source && !new RegExp(source.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i").test(value)) {
     value = appendMetaSuffixIfFits(value, buildPostMetaSourceSuffix(lang, source, date), 170);
   } else if (date && !value.includes(date)) {
@@ -1719,8 +1679,7 @@ const buildPostMetaDescription = (item = {}) => {
 
 const composeCardMeta = (item = {}) => {
   const source = normalizeText(item?.source || "-");
-  const date = normalizeText(item?.date || "-");
-  return `${source} • ${date}`;
+  return [source, normalizeText(item?.date)].filter(Boolean).join(" • ");
 };
 
 const MATERIAL_KIND_LABELS = {
@@ -1780,20 +1739,14 @@ const inferMaterialKindKey = (item = {}) => {
     item?.material_type,
     item?.format,
     item?.title,
-    item?.summary,
-    item?.digest,
-    item?.description,
-    item?.topic,
-    item?.source,
-    item?.url,
   ]
     .map((value) => String(value || ""))
     .join(" ")
     .toLowerCase();
 
   if (role === "reference") return "reference";
-  if (/\b(?:podcast|podcasts)\b/.test(blob)) return "podcast";
-  if (/\b(?:video|youtube|tedx)\b|youtu\.be/.test(blob)) {
+  if (item.format === "podcasts") return "podcast";
+  if (item.format === "video" || /youtube\.com|youtu\.be/.test(item.url || "")) {
     return /\b(?:interview|conversation|podcast)\b/.test(blob) ? "interview" : "video";
   }
   if (role === "quoted") return /\b(?:interview|conversation|feature)\b/.test(blob) ? "interview" : "expert_comment";
@@ -1935,12 +1888,11 @@ const postUiLabels = (locale = "en") => POST_UI_LABELS[normalizeLocale(locale, "
 
 const sourceActionLabel = (item = {}, locale = "en") => {
   const labels = postUiLabels(locale);
-  const title = normalizeText(item?.title || "").toLowerCase();
   const source = normalizeText(item?.source || "").toLowerCase();
   const topic = normalizeText(item?.topic || "").toLowerCase();
   const url = normalizeSourceUrl(item?.url || "").toLowerCase();
   const looksVideo =
-    /\b(video|talk)\b/.test(title) ||
+    item.format === "video" ||
     /\b(youtube|tedx)\b/.test(source) ||
     /\bpublic speaking\b/.test(topic) ||
     /youtube\.com|youtu\.be|ted\.com/.test(url);
@@ -1987,6 +1939,7 @@ const stripLeadScaffolding = (text = "") =>
 const splitSentences = (text = "") => {
   const abbreviationDot = "__ABBR_DOT__";
   const prepared = String(text || "")
+    .replace(/(?<=[\p{L}\d])\.(?=[\p{L}\d])/gu, abbreviationDot)
     .replace(/\b(?:[A-Z]\.){2,}/g, (match) => match.replace(/\./g, abbreviationDot))
     .replace(/\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\./gi, "$1");
   const matches = prepared.match(/[^.!?]+[.!?]+(?:["'”’»)\]]+)?|[^.!?]+$/g);
@@ -2000,7 +1953,7 @@ const hasMachineFragments = (sentence = "") =>
   MACHINE_FRAGMENT_PATTERNS.some((pattern) => pattern.test(String(sentence || "").trim()));
 
 const TEMPLATE_SENTENCE_PATTERNS = [
-  /^(ce texte|este texto|dieser beitrag|in diesem|la fiche|la carte|der eintrag)\b/i,
+  /^(la fiche|la carte|der eintrag)\b/i,
   /\bexamines a concrete case related to ilia klishin\b/i,
   /\bexamine un cas concret lie a ilia klishin\b/i,
   /\bexamina un caso concreto vinculado con ilia klishin\b/i,
@@ -2134,145 +2087,15 @@ const extractMetaSentence = (item = {}) => {
   return "";
 };
 
-const hashText = (value = "") => {
-  let hash = 0;
-  const text = String(value || "");
-  for (let i = 0; i < text.length; i += 1) {
-    hash = (hash * 31 + text.charCodeAt(i)) >>> 0;
-  }
-  return hash;
-};
 
 const previewSummary = (item = {}, options = {}) => {
   const raw = normalizeText(item?.digest || item?.summary || "");
   if (!raw) return "";
   const maxSentences = Number.isFinite(options?.maxSentences) ? options.maxSentences : 2;
   const sentences = collectCleanSummarySentences(item, raw, { maxSentences });
-  return finalizeSummaryText(sentences, fallbackSummary(item)).replace(/^[a-z]/, (char) => char.toUpperCase());
+  return finalizeSummaryText(sentences, "");
 };
 
-const fallbackSummary = (item = {}) => {
-  const topic = normalizeText(item?.topic || "the topic");
-  const source = normalizeText(item?.source || "the source");
-  const year = /^\d{4}/.test(String(item?.date || "")) ? String(item.date).slice(0, 4) : "";
-  const lang = normalizeLang(item?.language);
-  const seed = `${item?.id || ""}|${topic}|${source}|${year}|summary`;
-  let result = "";
-  if (lang === "FR") {
-    result = pickSeededVariant(seed, [
-      `Le texte porte sur ${topic}${year ? ` en ${year}` : ""}.`,
-      `Cette publication${year ? ` de ${year}` : ""} examine ${topic}.`,
-      `${source} publie ici un texte consacré à ${topic}.`,
-      `L'article revient sur ${topic}.`,
-    ]);
-  } else if (lang === "DE") {
-    result = pickSeededVariant(seed, [
-      `Der Beitrag behandelt ${topic}${year ? ` (${year})` : ""}.`,
-      `Die Publikation${year ? ` aus ${year}` : ""} ordnet ${topic} ein.`,
-      `${source} veröffentlicht hier einen Text zu ${topic}.`,
-      `Der Text stellt ${topic} knapp dar.`,
-    ]);
-  } else if (lang === "ES") {
-    result = pickSeededVariant(seed, [
-      `El texto aborda ${topic}${year ? ` en ${year}` : ""}.`,
-      `Esta publicación${year ? ` de ${year}` : ""} revisa ${topic}.`,
-      `${source} publica aquí un texto sobre ${topic}.`,
-      `La pieza presenta ${topic} de forma directa.`,
-    ]);
-  } else {
-    result = pickSeededVariant(seed, [
-      `Published material from ${source} examines ${topic}${year ? ` in ${year}` : ""}.`,
-      `A ${source}${year ? ` (${year})` : ""} publication focuses on ${topic}.`,
-      `${source} publishes analysis of ${topic}.`,
-      `The material outlines ${topic} in clear terms.`,
-    ]);
-  }
-
-  return String(result || "").replace(/^[a-z]/, (char) => char.toUpperCase());
-};
-
-const fallbackContext = (item = {}) => {
-  const topic = normalizeText(item?.topic || "the topic");
-  const source = normalizeText(item?.source || "the source");
-  const lang = normalizeLang(item?.language);
-  const year = /^\d{4}/.test(String(item?.date || "")) ? String(item.date).slice(0, 4) : "";
-  const key = hashText(item?.id || `${topic}-${source}`);
-  const stamp = year ? ` in ${year}` : "";
-  if (lang === "FR") {
-    const variants = [
-      `Ce texte replace ${topic} dans son moment editorial${stamp}.`,
-      `La synthese relie ${topic} au texte original publie sur ${source}.`,
-      `Le sujet ${topic} est presente avec des points de verification clairs.`,
-      `La lecture donne un acces direct a la source primaire.`,
-    ];
-    return variants[key % variants.length];
-  }
-  if (lang === "DE") {
-    const variants = [
-      `Der Beitrag ordnet ${topic} im zeitlichen Rahmen${stamp} ein.`,
-      `Die Zusammenfassung verbindet ${topic} mit dem Originaltext auf ${source}.`,
-      `${topic} wird mit den wichtigsten Bezugspunkten klar zusammengefasst.`,
-      `Der Text verweist direkt auf die Primaerquelle.`,
-    ];
-    return variants[key % variants.length];
-  }
-  if (lang === "ES") {
-    const variants = [
-      `El texto ubica ${topic} en su momento editorial${stamp}.`,
-      `El resumen conecta ${topic} con el texto original en ${source}.`,
-      `${topic} se explica con referencias claras y verificables.`,
-      `La pieza da acceso directo a la fuente primaria.`,
-    ];
-    return variants[key % variants.length];
-  }
-  const variants = [
-    `This piece places ${topic} in a concrete editorial moment${stamp}.`,
-    `It connects ${topic} with the original text published by ${source}.`,
-    `It offers a concise entry point into the debate around ${topic}.`,
-    `It explains ${topic} and links to the original source.`,
-  ];
-  return variants[key % variants.length];
-};
-
-const normalizeContextLead = (text = "", item = {}) => {
-  const value = normalizeText(text);
-  if (!value) return "";
-  return value
-    .replace(/^why this matters:\s*/i, "")
-    .replace(/^relevance:\s*/i, "")
-    .replace(/^use case:\s*/i, "")
-    .replace(/^reader value:\s*/i, "")
-    .replace(/^context:\s*/i, "")
-    .replace(/^contexte:\s*/i, "")
-    .replace(/^pertinence:\s*/i, "")
-    .replace(/^usage:\s*/i, "")
-    .replace(/^lecture utile:\s*/i, "")
-    .replace(/^kontext:\s*/i, "")
-    .replace(/^relevanz:\s*/i, "")
-    .replace(/^nutzen:\s*/i, "")
-    .replace(/^lesewert:\s*/i, "")
-    .replace(/^contexto:\s*/i, "")
-    .replace(/^relevancia:\s*/i, "")
-    .replace(/^uso practico:\s*/i, "")
-    .replace(/^valor de lectura:\s*/i, "")
-    .trim();
-};
-
-const previewContext = (item = {}) => {
-  const raw = normalizeText(item?.value_context || "");
-  if (!raw) return fallbackContext(item);
-  const cleaned = stripLeadScaffolding(raw) || raw;
-  const candidates = splitSentences(cleaned).filter(
-    (sentence) => !hasMachineFragments(sentence) && !isTemplateSentence(sentence)
-  );
-  let context = candidates[0] || "";
-  if (!context || context.length < 36) context = fallbackContext(item);
-  if (context.length > 200) {
-    context = context.slice(0, 200).replace(/\s+\S*$/, "").trim();
-    if (!/[.!?]$/.test(context)) context += ".";
-  }
-  return normalizeContextLead(context, item);
-};
 
 const sanitizeSelectedIntro = (text = "", item = {}) => {
   let value = finalizeSummaryText(collectCleanSummarySentences(item, text, { maxSentences: 2 }), "");
@@ -2305,7 +2128,7 @@ const sanitizeSelectedIntro = (text = "", item = {}) => {
   }
 
   if (!value || value.length < 24) {
-    value = normalizeText(fallbackSummary(item));
+    return "";
   }
 
   return value;
@@ -2931,7 +2754,7 @@ const buildSelectedArchiveSchemaSummary = (entries = [], idToPostPath = new Map(
         summary: normalizeText(item?.summary || item?.digest || ""),
         url: canonicalUrl(`posts/${idToPostPath.get(id) || entry.postPath}`),
         sourceUrl: publicSourceUrl(item?.url || ""),
-        format: "text",
+        format: item.format || "text",
       };
     })
     .filter((item) => item.title && item.url);
@@ -2972,7 +2795,7 @@ const buildSelectedAllSectionHtml = (entries, idToPostPath = new Map(), archiveI
   const selectedAllState = buildSelectedAllDefaultState(entries, idToPostPath);
   return `<section class="selected-all" aria-labelledby="all-materials-title">
         <h2 id="all-materials-title">Full archive by role and format</h2>
-        <p>The deeper record remains available below the editorial routes: authored work, expert comments, and references.</p>
+        <p>Authored work is by Ilia Klishin. Expert comments are interviews and quotations. References are other people’s accounts of his work.</p>
         <form id="selectedSearch" method="get" action="/selected/">
           <label for="selectedQuery">Search this archive</label>
           <input id="selectedQuery" name="q" type="search" />
@@ -3001,12 +2824,12 @@ ${SELECTED_ALL_GRID_END}
         </div>
         <details class="archive-complete">
           <summary>Complete archive (${archiveItems.length} materials)</summary>
-          <ul>${archiveItems.map((item) => `<li><a href="${htmlEscape(item.url)}">${htmlEscape(item.title)}</a> <span>${htmlEscape(item.role)}</span></li>`).join("\n")}</ul>
+          <ul>${archiveItems.map((item) => `<li><a href="${htmlEscape(item.url)}">${htmlEscape(item.title)}</a> <span>${htmlEscape(buildRoleBadgeSpec(item.role).label)}</span></li>`).join("\n")}</ul>
         </details>
       </section>`;
 };
 
-const injectSelectedEditorialRoutesSchema = (html = "", editorialRoutesSchema = {}) => {
+const injectSelectedLists = (html, editorialRoutesSchema, archiveItems) => {
   const match = String(html || "").match(FIRST_JSONLD_SCRIPT_RE);
   if (!match) {
     throw new Error(`Unable to locate JSON-LD block in ${selectedPagePath}`);
@@ -3018,14 +2841,20 @@ const injectSelectedEditorialRoutesSchema = (html = "", editorialRoutesSchema = 
   const archiveListId = `${canonicalUrl("selected/index.html")}#itemlist`;
   const withoutExisting = graph.filter((node) => String(node?.["@id"] || "") !== schemaId);
   const archiveIndex = withoutExisting.findIndex((node) => String(node?.["@id"] || "") === archiveListId);
-  const nextGraph =
-    archiveIndex >= 0
-      ? [
-          ...withoutExisting.slice(0, archiveIndex + 1),
-          editorialRoutesSchema,
-          ...withoutExisting.slice(archiveIndex + 1),
-        ]
-      : [...withoutExisting, editorialRoutesSchema];
+  if (archiveIndex < 0) throw new Error("Missing Selected Work archive list");
+  const archiveList = {
+    ...withoutExisting[archiveIndex],
+    numberOfItems: archiveItems.length,
+    itemListElement: archiveItems.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.title,
+      url: item.url,
+      description: buildRoleBadgeSpec(item.role).label,
+    })),
+  };
+  const nextGraph = [...withoutExisting];
+  nextGraph.splice(archiveIndex, 1, archiveList, editorialRoutesSchema);
 
   return replaceFirstJsonLdScript(html, {
     ...payload,
@@ -3067,21 +2896,10 @@ const updateSelectedWorkPage = async (entries, idToPostPath = new Map(), publicI
     '$1A curated archive of Ilia Klishin’s writing and commentary on Russian digital propaganda, protest politics, pressure on independent media, and the Russian-speaking exile context.$2'
   );
   next = next.replace(/("name":\s*")Selected Work clusters(")/, "$1Selected Work archive$2");
-  next = next.replace(/("numberOfItems":\s*)\d+/, `$1${archiveSchema.total}`);
-  next = injectSelectedEditorialRoutesSchema(next, editorialRoutesSchema);
+  next = injectSelectedLists(next, editorialRoutesSchema, archiveSchema.items);
   next = next.replace(
     /<h1>Selected work by Ilia \(Ilya\) Klishin<\/h1>/,
     `<h1>Selected work by Ilia Klishin</h1>`
-  );
-  next = next.replace(
-    /<p>Articles, essays, interviews, and referenced media work in one place\.<\/p>\s*<p>Use the on-site notes for context and the original-source links for the published material\.<\/p>/,
-    `<p>Ilia Klishin is a Russian journalist, media manager, and media consultant. His work has traced the rise of Russian digital propaganda, the pressure placed on independent media, the political aftermath of the 2011–2012 protest movement, and the changing civic life of Russian-speaking communities in exile.</p>
-        <p>This archive is organized as a set of editorial routes rather than a simple timeline: information war, Russian politics, media under pressure, and exile. Together, these routes show how political power captures language, platforms, institutions, and public imagination.</p>`
-  );
-  next = next.replace(
-    /<p>Four editorial routes through information war, Russian politics, media pressure, and exile contexts\.<\/p>\s*<p>The emphasis is on through-lines: how power captures language, platforms, institutions, and civic imagination\.<\/p>/,
-    `<p>Ilia Klishin is a Russian journalist, media manager, and media consultant. His work has traced the rise of Russian digital propaganda, the pressure placed on independent media, the political aftermath of the 2011–2012 protest movement, and the changing civic life of Russian-speaking communities in exile.</p>
-        <p>This archive is organized as a set of editorial routes rather than a simple timeline: information war, Russian politics, media under pressure, and exile. Together, these routes show how political power captures language, platforms, institutions, and public imagination.</p>`
   );
 
   if (next !== html) {
@@ -3113,7 +2931,7 @@ const buildInterviewStructuredData = (canonical, locale, items = []) => {
               "@type": "Article",
               "@id": `${canonical}#interview-${index + 1}`,
               headline: item.title,
-              inLanguage: locale,
+              inLanguage: item.languageCode || undefined,
               datePublished: item.isoDate || undefined,
               url: item.url,
               description: item.description,
@@ -3123,7 +2941,6 @@ const buildInterviewStructuredData = (canonical, locale, items = []) => {
                 "@type": "Organization",
                 name: item.outlet,
               },
-              isBasedOn: item.url,
             },
           };
         }),
@@ -3136,7 +2953,7 @@ const buildInterviewCardHtml = (item, locale) => {
   const dataFormatTags = item.formatTokens.join(" ");
   const actionLabel = composeInterviewCtaLabel(locale, item.outlet);
   return `          <article class="interview-card" data-section="${htmlEscape(item.section)}" data-format-tags="${htmlEscape(dataFormatTags)}" data-status="${htmlEscape(String(item?.status || CONTENT_STATUS.PUBLISHED))}" data-surface="${htmlEscape(String(item?.surface || CONTENT_SURFACE.PUBLIC))}" lang="${htmlEscape(locale)}" itemscope itemtype="http://schema.org/Article">
-            <meta itemprop="inLanguage" content="${htmlEscape(locale)}" />
+            <meta itemprop="inLanguage" content="${htmlEscape(item.languageCode)}" />
             <p class="interview-meta">
               <span class="chip chip-source"><span itemprop="publisher">${htmlEscape(item.outlet)}</span></span>
               <time class="chip chip-date" itemprop="datePublished" datetime="${htmlEscape(item.isoDate)}">${htmlEscape(item.displayDate)}</time>
@@ -3256,6 +3073,9 @@ const updateInterviewPages = async (sourceUrlHealth = { brokenUrls: new Set() })
     const preparedItems = buildPreparedInterviewItems(locale, sourceUrlHealth.brokenUrls || new Set()).filter((item) =>
       isPublicRenderableItem(item)
     );
+    html = html
+      .replace(/<title>[^<]*<\/title>/, `<title>${htmlEscape(config.pageTitle)} | ${SITE_NAME}</title>`)
+      .replace(/(<meta\s+name="description"\s+content=")[^"]*"/, '$1' + htmlEscape(config.pageDescription) + '"');
     const nextMain = buildInterviewsMainHtml(locale, preparedItems);
     let next = html.replace(/<main class="page interviews-page">[\s\S]*?<\/main>/m, nextMain);
     next = next.replace(/\s*<template id="interviewCardTemplate">[\s\S]*?<\/template>\s*/m, "\n\n");
@@ -3342,7 +3162,7 @@ const buildSearchPostCardsForLocale = (
       x_default: translationMeta.x_default,
       title: resolveDisplayTitle(item),
       summary: previewSummary(item),
-      context: previewContext(item),
+      context: "",
       topic: normalizeText(item.topic || ""),
       source: normalizeText(item.source || ""),
       date: normalizeText(item.date || ""),
@@ -3391,8 +3211,8 @@ const buildSearchInterviewCardsForLocale = (locale, sourceUrlHealth = { brokenUr
 
 const sortSearchIndexItems = (items = []) =>
   items.slice().sort((a, b) => {
-    const dateDelta = Date.parse(String(b?.date || "")) - Date.parse(String(a?.date || ""));
-    if (!Number.isNaN(dateDelta) && dateDelta !== 0) return dateDelta;
+    const dateDelta = parseDateForSort(b?.date) - parseDateForSort(a?.date);
+    if (dateDelta) return dateDelta;
     return normalizeText(a?.id).localeCompare(normalizeText(b?.id));
   });
 
@@ -3407,7 +3227,11 @@ const buildSearchIndexForLocale = (
   idToStatus = new Map()
 ) => {
   const posts = buildSearchPostCardsForLocale(locale, entries, idToCluster, idToContentId, idToPostPath, idToStatus);
-  const selected = buildSearchSelectedCardsForLocale(locale, selectedCards);
+  const contentByUrl = new Map(posts.map((post) => [post.url, post.content_id]));
+  const selected = buildSearchSelectedCardsForLocale(locale, selectedCards).map((card) => ({
+    ...card,
+    content_id: contentByUrl.get(card.url),
+  }));
   const interviews = buildSearchInterviewCardsForLocale(locale, sourceUrlHealth);
   const items = sortSearchIndexItems([...posts, ...selected, ...interviews]);
   const generatedAt = latestIso(
@@ -3487,10 +3311,7 @@ const searchResultBadge = (item = {}) => {
 };
 
 const searchResultMeta = (item = {}) => {
-  const source = normalizeText(item.source || "-");
-  const date = normalizeText(item.display_date || item.date || "-");
-  const topic = normalizeText(item.topic || "");
-  return topic ? `${source} • ${date} • ${topic}` : `${source} • ${date}`;
+  return [item.source, item.display_date || item.date, item.topic].map((value) => normalizeText(value)).filter(Boolean).join(" • ");
 };
 
 const sanitizeSearchSummary = (item = {}) =>
@@ -3512,7 +3333,7 @@ const buildSearchResultCardHtml = (item = {}) => {
   const language = htmlEscape(normalizeLang(item.language || item.locale));
   const badge = htmlEscape(searchResultBadge(item));
   const isInterview = item.type === "interview";
-  const primaryLabel = isInterview ? "Open material" : "Open card";
+  const primaryLabel = isInterview ? "Open material" : "Open note";
   const targetAttrs = isInterview ? ' target="_blank" rel="noopener noreferrer"' : "";
   const showSourceLink = sourceUrl && sourceUrl !== normalizeText(item.url || "");
 
@@ -3539,8 +3360,8 @@ const buildSearchInitialItems = (searchIndexes = {}) => {
     .filter((item) => String(item?.surface || "").trim().toLowerCase() === CONTENT_SURFACE.PUBLIC);
 
   const sorted = allItems.slice().sort((a, b) => {
-    const dateDelta = Date.parse(String(b?.date || "")) - Date.parse(String(a?.date || ""));
-    if (!Number.isNaN(dateDelta) && dateDelta !== 0) return dateDelta;
+    const dateDelta = parseDateForSort(b?.date) - parseDateForSort(a?.date);
+    if (dateDelta) return dateDelta;
     const localeDelta = HREFLANG_ORDER.indexOf(normalizeLocale(a?.locale || a?.language)) -
       HREFLANG_ORDER.indexOf(normalizeLocale(b?.locale || b?.language));
     if (localeDelta !== 0) return localeDelta;
@@ -3550,7 +3371,7 @@ const buildSearchInitialItems = (searchIndexes = {}) => {
   const seen = new Set();
   const deduped = [];
   for (const item of sorted) {
-    const key = normalizeText(item.url || item.content_id || item.id);
+    const key = normalizeText(item.content_id || item.url || item.id);
     if (!key || seen.has(key)) continue;
     seen.add(key);
     deduped.push({
@@ -3593,7 +3414,7 @@ const applySearchInitialResults = async (searchIndexes = {}) => {
   if (!initialItems.length) return;
 
   const cardsHtml = initialItems.map((item) => buildSearchResultCardHtml(item)).join("\n");
-  const summaryText = `Showing ${initialItems.length} latest published items. Search becomes interactive when the index is ready.`;
+  const summaryText = `Showing ${initialItems.length} latest publications.`;
   const resultsHtml = `<p class="search-summary" id="searchSummary" aria-live="polite">${htmlEscape(summaryText)}</p>
       <section class="search-results" id="searchResults" aria-live="polite">
 ${cardsHtml}
@@ -3800,7 +3621,7 @@ const buildDirectionalRelatedLink = (label, entry) => {
 
 const homeStatusRank = (value = "") => (isPublishedStatus(value) ? 0 : 1);
 const HOME_PINNED_IDS = {
-  EN: ["en-009", "en-141", "en-107", "en-108", "en-143", "en-002", "en-001", "en-134"],
+  EN: ["en-157", "en-156", "en-155", "en-154", "en-009", "en-141", "en-107", "en-108", "en-002"],
 };
 const HOME_EXCLUDED_IDS = {
   EN: new Set(["en-017"]),
@@ -3991,14 +3812,15 @@ const buildHomeRenderedCardHtml = (entry, variant, locale = "en", brokenSourceUr
   const showLangTag = Boolean(lang && lang !== feedLang);
   const materialLabel = htmlEscape(materialKindLabel(item, locale));
   const title = htmlEscape(cleanDisplayTitle(item?.title || ""));
-  const meta = htmlEscape(composeCardMeta(item));
-  const primaryUrl = getHomeEntryPrimaryUrl(entry, brokenSourceUrls);
+  const edition = item.translation?.language === locale && !brokenSourceUrls.has(item.translation.url) ? item.translation : null;
+  const meta = htmlEscape(composeCardMeta(edition ? { ...item, date: edition.date } : item));
+  const primaryUrl = edition?.url || getHomeEntryPrimaryUrl(entry, brokenSourceUrls);
   const sourceUrl = getHomeEntryPrimarySourceUrl(entry);
   const noteUrl = getHomeEntryNoteUrl(entry);
   // Home fallback stays source-first, but can fall back to the on-site note instead of shipping a dead source click target.
   const canNavigate = Boolean(primaryUrl);
   const showNoteCta = Boolean(noteUrl && noteUrl !== primaryUrl);
-  const showSourceCta = Boolean(showNoteCta && sourceUrl && sourceUrl === primaryUrl);
+  const showSourceCta = Boolean(showNoteCta && sourceUrl && !brokenSourceUrls.has(sourceUrl));
   const digestHtml =
     variant === "featured"
       ? buildFeaturedDigestHtml(item)
@@ -4015,7 +3837,7 @@ const buildHomeRenderedCardHtml = (entry, variant, locale = "en", brokenSourceUr
   }
   if (showSourceCta) {
     links.push(
-      `<a class="card-link-secondary" href="${htmlEscape(sourceUrl)}" target="_blank" rel="noopener noreferrer">${htmlEscape(copy.originalSource)}</a>`
+      `<a class="card-link-secondary" href="${htmlEscape(sourceUrl)}" target="_blank" rel="noopener noreferrer">${htmlEscape(copy.originalSource)}${edition ? " (" + htmlEscape(item.sourceLanguage.toUpperCase()) + ")" : ""}</a>`
     );
   }
   const ctaHtml =
@@ -4899,9 +4721,9 @@ const retainedStaticNodes = (nodes = []) => {
 };
 
 const replaceFirstJsonLdScript = (html = "", payload = {}) => {
-  const script = `<script type="application/ld+json">\n${JSON.stringify(payload, null, 2)}\n    </script>`;
+  const script = `<script type="application/ld+json">\n${JSON.stringify(payload, null, 2).replaceAll("<", "\\u003c")}\n    </script>`;
   if (FIRST_JSONLD_SCRIPT_RE.test(html)) {
-    return html.replace(FIRST_JSONLD_SCRIPT_RE, script);
+    return html.replace(FIRST_JSONLD_SCRIPT_RE, () => script);
   }
   return html.replace(/<\/head>/i, `    ${script}\n  </head>`);
 };
@@ -5036,11 +4858,15 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
   const publishedIso = toIsoTimestamp(item.annotationPublishedAt) || undefined;
   const modifiedIso = toIsoTimestamp(item.annotationModifiedAt) || undefined;
   const breadcrumb = buildBreadcrumbList(breadcrumbId, [
-    { name: "Home", url: canonicalUrl("index.html") },
+    { name: sectionLabelForLang("home", htmlLang), url: languageHomeUrl(htmlLang) },
     { name: "Posts", url: canonicalUrl("posts/index.html") },
     { name: displayTitle, url: canonical },
   ]);
   const sourceName = normalizeText(item.source || "");
+  const edition = item.translation;
+  if (edition && (!publicSourceUrl(edition.url) || !edition.language || !edition.title || !toIsoTimestamp(edition.date))) {
+    throw new Error("Invalid translation: " + item.id);
+  }
   const originalSourceLink = publicSourceUrl(item.originalSourceUrl || item.url);
   const sourceEntityLink = sourceEntityUrl(originalSourceLink);
   const sourceOrigin = sourceEntityLink
@@ -5068,7 +4894,14 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
       ? {
           "@type": "CreativeWork",
           url: originalSourceLink,
-          name: sourceName || "Original source",
+          name: item.sourceTitle || displayTitle,
+          workTranslation: edition ? {
+            "@type": "CreativeWork",
+            name: edition.title,
+            url: edition.url,
+            inLanguage: edition.language,
+            datePublished: edition.date,
+          } : undefined,
           datePublished: item.sourcePublishedAt || item.date || undefined,
           inLanguage: item.sourceLanguage || undefined,
           publisher: sourceOrganization ? { "@id": sourceNodeId } : undefined,
@@ -5078,7 +4911,7 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
   const normalizedRole = normalizeCardRole(item?.role);
   const articleAuthor = normalizedRole === CONTENT_ROLE.AUTHORED ? { "@id": PERSON_ID } : undefined;
   const sourceCtaHtml = sourceLink
-    ? `\n        <p class="source"><a href="${htmlEscape(sourceLink)}" rel="noreferrer" target="_blank">${htmlEscape(sourceCtaLabel)}</a></p>`
+    ? `\n        <p class="source"><a href="${htmlEscape(sourceLink)}" rel="noreferrer" target="_blank">${htmlEscape(sourceCtaLabel)}${edition ? " (" + htmlEscape(item.sourceLanguage.toUpperCase()) + ")" : ""}</a></p>`
     : "";
   const jsonLd = {
     "@context": "https://schema.org",
@@ -5093,6 +4926,8 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
         "@id": pageId,
         url: canonical,
         name: displayTitle,
+        mainEntity: { "@id": articleId },
+        breadcrumb: { "@id": breadcrumbId },
         inLanguage: htmlLang,
         isPartOf: { "@id": WEBSITE_ID },
         about: { "@id": PERSON_ID },
@@ -5102,6 +4937,7 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
         "@id": articleId,
         headline: displayTitle,
         description,
+        abstract: summary || undefined,
         inLanguage: htmlLang,
         datePublished: publishedIso,
         dateModified: modifiedIso,
@@ -5151,12 +4987,12 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
           <p class="meta">${htmlEscape(composeCardMeta(item))}</p>
           <p class="meta">${htmlEscape(({en: {authored: "Authored work", quoted: "Expert comment", reference: "External reference"}, fr: {authored: "Texte signé", quoted: "Commentaire d’expert", reference: "Référence externe"}, de: {authored: "Eigener Beitrag", quoted: "Expertenkommentar", reference: "Externe Referenz"}, es: {authored: "Texto de autor", quoted: "Comentario experto", reference: "Referencia externa"}}[htmlLang] || {})[normalizedRole] || normalizedRole)}</p>
           ${item.sourceLanguage ? `<p class="meta">${htmlEscape({en:"Original language",fr:"Langue de l’original",de:"Originalsprache",es:"Idioma del original"}[htmlLang])}: ${htmlEscape(item.sourceLanguage.toUpperCase())} · ${htmlEscape({en:"Annotation",fr:"Note",de:"Notiz",es:"Nota"}[htmlLang])}: ${htmlLang.toUpperCase()}</p>` : ""}
-          ${item.republicationPublisher ? `<p class="meta">${htmlEscape({en:"Available republication",fr:"Republication disponible",de:"Verfügbare Wiederveröffentlichung",es:"Republicación disponible"}[htmlLang])}: ${htmlEscape(item.republicationPublisher)} · <a href="${htmlEscape(originalSourceLink)}">${htmlEscape(sourceName)}</a></p>` : ""}
+          ${item.sourceTitle && edition ? `<p class="meta" lang="${htmlEscape(item.sourceLanguage)}">${htmlEscape(item.sourceTitle)}</p>` : ""}${item.republicationPublisher ? `<p class="meta">${htmlEscape({en:"Available republication",fr:"Republication disponible",de:"Verfügbare Wiederveröffentlichung",es:"Republicación disponible"}[htmlLang])}: ${htmlEscape(item.republicationPublisher)} · <a href="${htmlEscape(originalSourceLink)}">${htmlEscape(sourceName)}</a></p>` : ""}
         </header>
         <section>
           <p class="post-summary">${htmlEscape(summary)}</p>
           ${(item.annotationParagraphs || []).map((paragraph) => `<p>${htmlEscape(paragraph)}</p>`).join("\n")}
-        </section>${sourceCtaHtml}
+        </section>${sourceCtaHtml}${edition ? `\n        <p class="meta"><a href="${htmlEscape(edition.url)}" hreflang="${htmlEscape(edition.language)}">${htmlEscape(new Intl.DisplayNames([htmlLang], {type: "language"}).of(edition.language))}</a> · ${htmlEscape(edition.date)}</p>` : ""}
         <section class="post-related">
           <h2>${htmlEscape(postLabels.continueOnSite)}</h2>
           <ul class="post-routes">
@@ -5490,15 +5326,14 @@ const buildRss = (entries) => {
       const link = canonicalUrl(`posts/${entry.postPath}`);
       const source = publicSourceUrl(entry.item.url || "");
       const summary = previewSummary(entry.item);
-      const context = previewContext(entry.item);
-      const descriptionParts = [summary, context, source ? `Original source: ${source}` : ""].filter(Boolean);
+      const descriptionParts = [summary, source ? "Original source: " + source : ""].filter(Boolean);
       const description = descriptionParts.join("\n\n");
-      const pubDate = new Date(toIsoTimestamp(entry.item.date) || buildIso).toUTCString();
+      const pubDate = toIsoTimestamp(entry.item.date);
       return `    <item>
       <title>${xmlEscape(resolveDisplayTitle(entry.item))}</title>
       <link>${xmlEscape(link)}</link>
       <guid>${xmlEscape(link)}</guid>
-      <pubDate>${pubDate}</pubDate>
+      ${pubDate ? `<pubDate>${new Date(pubDate).toUTCString()}</pubDate>` : ""}
       <description>${xmlEscape(description)}</description>
     </item>`;
     })
@@ -5545,6 +5380,10 @@ const ROBOTS_SITEMAP_FILES = ["sitemap.xml", "sitemap-core.xml", "sitemap-en.xml
 const SEARCH_BOT_UTILITY_DISALLOWS = ["/data/"];
 const GIT_LASTMOD_TIMEOUT_MS = 30000;
 const LEGACY_POST_REDIRECTS = new Map([
+  ["de-152-gazetaru-interview-zur-moeglichen-sperre-von-youtube-und-google.html", canonicalUrl("posts/de-152-gazeta-ru-papa-johns.html")],
+  ["en-152-gazetaru-interview-on-possible-blocking-of-youtube-and-google.html", canonicalUrl("posts/en-152-gazeta-ru-papa-johns.html")],
+  ["es-152-entrevista-en-gazetaru-sobre-posible-bloqueo-de-youtube-y-google.html", canonicalUrl("posts/es-152-gazeta-ru-papa-johns.html")],
+  ["fr-152-entretien-gazetaru-sur-un-possible-blocage-de-youtube-et-google.html", canonicalUrl("posts/fr-152-gazeta-ru-papa-johns.html")],
   [
     "de-017-guardian-profil-nennt-technischen-beitrag-zur-protest-infrastruktur.html",
     canonicalUrl("posts/en-021-guardian-profile-notes-role-in-protest-era-digital-infrastructure.html"),

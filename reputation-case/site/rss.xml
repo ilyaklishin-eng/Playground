@@ -4,15 +4,31 @@
     <title>Ilia Klishin Publications Feed</title>
     <link>https://www.klishin.work/</link>
     <description>Publication cards with concise summaries and links to original sources.</description>
-    <lastBuildDate>Tue, 06 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
-      <title>AI Propaganda: How Russia Influences the Answers of Western AI Systems</title>
+      <title>The Firewall of the Russian Popular Mind</title>
+      <link>https://www.klishin.work/posts/en-157-the-firewall-of-the-russian-popular-mind.html</link>
+      <guid>https://www.klishin.work/posts/en-157-the-firewall-of-the-russian-popular-mind.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A woman in Saratov can now read Meduza and watch TV Rain thanks to a VPN her child set up. What would make her want to?
+
+Original source: https://cepa.org/article/the-firewall-of-the-russian-popular-mind/</description>
+    </item>
+    <item>
+      <title>Bots Without Borders: Russia’s Propaganda Machine Is an International Web</title>
+      <link>https://www.klishin.work/posts/en-156-bots-without-borders.html</link>
+      <guid>https://www.klishin.work/posts/en-156-bots-without-borders.html</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A client in Moscow can hire writers in one country and rent servers in another. Klishin follows the chain of contractors behind Russian influence campaigns and asks what happens when one link goes offline.
+
+Original source: https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-bot-farms-structure</description>
+    </item>
+    <item>
+      <title>In the Kremlin’s AI Propaganda Blitz, the Noise Is the Signal</title>
       <link>https://www.klishin.work/posts/en-154-ai-propaganda-russia-western-ai-systems.html</link>
       <guid>https://www.klishin.work/posts/en-154-ai-propaganda-russia-western-ai-systems.html</guid>
       <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Russian influence campaigns target the sources AI systems retrieve, especially where reliable coverage is scarce.
-
-This piece places digital propaganda in a concrete editorial moment in 2026.
+      <description>How can a chatbot repeat a false claim without anyone changing its training data? A search for a poorly covered topic may return several versions of a story planted by the same network.
 
 Original source: https://carnegieendowment.org/ru/russia-eurasia/politika/2026/10/russia-AI-political-influence</description>
     </item>
@@ -21,31 +37,25 @@ Original source: https://carnegieendowment.org/ru/russia-eurasia/politika/2026/1
       <link>https://www.klishin.work/posts/en-155-vanishing-archives-russias-alternative-futures.html</link>
       <guid>https://www.klishin.work/posts/en-155-vanishing-archives-russias-alternative-futures.html</guid>
       <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
-      <description>The disappearance of independent Russian media archives erases evidence of political alternatives as well as reporting. RIMA’s preservation work challenges that loss, while AI systems risk turning an incomplete surviving record into a seemingly comprehensive account of Russia’s past.
-
-It connects independent media with the original text published by The Russia File / Kennan Institute.
+      <description>In April 2026, readers could search the old NTV website again, including its own account of the 2001 takeover. What disappears from Russia’s history when the only surviving account belongs to the new owners?
 
 Original source: https://www.kennaninstitute.org/articles/vanishing-archives</description>
     </item>
     <item>
-      <title>Putin-Macron talks and the Russia expertise gap</title>
+      <title>Putin-Macron Talks Highlight Gap in Russia Expertise</title>
       <link>https://www.klishin.work/posts/en-001-putin-macron-talks-and-the-russia-expertise-gap.html</link>
       <guid>https://www.klishin.work/posts/en-001-putin-macron-talks-and-the-russia-expertise-gap.html</guid>
       <pubDate>Mon, 14 Feb 2022 00:00:00 GMT</pubDate>
-      <description>A small factual mistake in coverage of the Putin-Macron meeting exposed a larger expertise gap in foreign commentary on Russia. Minor errors can reveal a shallow analytical frame when they harden into repeated claims.
-
-It connects media analysis with the original text published by The Moscow Times.
+      <description>What did Vladimir Putin mean when he quoted a crude rhyme at a press conference with Emmanuel Macron? Klishin follows a mistaken attribution through the foreign coverage of the talks.
 
 Original source: https://www.themoscowtimes.com/2022/02/14/putin-macron-talks-highlight-gap-in-russia-expertise-a76375</description>
     </item>
     <item>
-      <title>Mass protests: lessons from a decade</title>
+      <title>Russia’s Mass Protests 10 Years On: Finding Hope in Defeat</title>
       <link>https://www.klishin.work/posts/en-002-mass-protests-lessons-from-a-decade.html</link>
       <guid>https://www.klishin.work/posts/en-002-mass-protests-lessons-from-a-decade.html</guid>
       <pubDate>Fri, 10 Dec 2021 00:00:00 GMT</pubDate>
-      <description>Ten years after Bolotnaya, the 2011 protest wave looks like political learning rather than simple defeat. A generation that entered the streets naively left with a clearer understanding of the state, repression, and civic action.
-
-It offers a concise entry point into the debate around civic protests.
+      <description>What did the protesters of December 2011 learn to do together? Ten years later, Klishin looks back on what survived the dispersal of the crowds and the criminal cases that followed.
 
 Original source: https://www.themoscowtimes.com/2021/12/10/russias-mass-protests-10-years-on-finding-hope-in-apparent-defeat-a75781</description>
     </item>
@@ -54,9 +64,7 @@ Original source: https://www.themoscowtimes.com/2021/12/10/russias-mass-protests
       <link>https://www.klishin.work/posts/en-019-commentary-on-pressure-against-independent-media-institutions.html</link>
       <guid>https://www.klishin.work/posts/en-019-commentary-on-pressure-against-independent-media-institutions.html</guid>
       <pubDate>Tue, 24 Aug 2021 00:00:00 GMT</pubDate>
-      <description>Pressure against independent media often works through accumulation rather than a single ban. Legal risk, economic pressure, isolation, and exhaustion weaken outlets before formal censorship completes the process.
-
-This piece places media freedom in a concrete editorial moment in 2021.
+      <description>When Russia named TV Rain a “foreign agent” in August 2021, what could viewers do to protect the channel? Klishin looks at why campaigns to save individual newsrooms kept failing.
 
 Original source: https://www.themoscowtimes.com/2021/08/24/the-kremlin-is-coming-for-media-one-by-one-and-society-is-helpless-to-stop-it-a74879</description>
     </item>
@@ -67,8 +75,6 @@ Original source: https://www.themoscowtimes.com/2021/08/24/the-kremlin-is-coming
       <pubDate>Mon, 12 Jul 2021 00:00:00 GMT</pubDate>
       <description>After VkusVill published and then deleted its story about two women hoping to marry, both supporters and opponents rushed to speak in the name of “public opinion.”
 
-It connects public opinion with the original text published by The Moscow Times.
-
 Original source: https://www.themoscowtimes.com/2021/07/12/the-magic-mirror-of-public-opinion-a74492</description>
     </item>
     <item>
@@ -76,9 +82,7 @@ Original source: https://www.themoscowtimes.com/2021/07/12/the-magic-mirror-of-p
       <link>https://www.klishin.work/posts/en-024-the-dilemma-of-the-great-terror-how-to-report-roman-protasevichs-confess.html</link>
       <guid>https://www.klishin.work/posts/en-024-the-dilemma-of-the-great-terror-how-to-report-roman-protasevichs-confess.html</guid>
       <pubDate>Mon, 07 Jun 2021 00:00:00 GMT</pubDate>
-      <description>Roman Protasevich’s arrest and televised confession in Minsk created a problem of method, not only politics. Journalists had to cover the spectacle without treating coerced speech as ordinary evidence or helping the state turn intimidation into authority.
-
-It offers a concise entry point into the debate around media ethics.
+      <description>Should a newsroom show a confession recorded in custody? After Belarusian television aired its interview with Roman Protasevich, Klishin examined how reporting on a coerced statement can help those who obtained it.
 
 Original source: https://www.themoscowtimes.com/2021/06/07/the-dilemma-of-the-great-terror-how-to-report-roman-protasevichs-confession-a74125</description>
     </item>
@@ -87,53 +91,43 @@ Original source: https://www.themoscowtimes.com/2021/06/07/the-dilemma-of-the-gr
       <link>https://www.klishin.work/posts/en-025-lets-wait-until-after-the-elections.html</link>
       <guid>https://www.klishin.work/posts/en-025-lets-wait-until-after-the-elections.html</guid>
       <pubDate>Mon, 17 May 2021 00:00:00 GMT</pubDate>
-      <description>The familiar political refrain “let’s wait until after the elections” works less as caution than as a technology of delay. What sounds prudent often serves to normalize passivity and postpone real choices indefinitely.
-
-It explains electoral timing and links to the original source.
+      <description>Friends in Moscow kept telling Klishin that the crackdown would ease after the September elections. What made the day after the vote seem like a turning point?
 
 Original source: https://www.themoscowtimes.com/2021/05/17/lets-wait-until-after-the-elections-a73915</description>
     </item>
     <item>
-      <title>Dekoder zu Sputnik V, EU-Zulassung und russischer Impfkommunikation</title>
+      <title>Sputnik V: ein Lesehinweis bei Dekoder</title>
       <link>https://www.klishin.work/posts/de-145-dekoder-zu-sputnik-v-eu-zulassung-und-russischer-impfkommunikation.html</link>
       <guid>https://www.klishin.work/posts/de-145-dekoder-zu-sputnik-v-eu-zulassung-und-russischer-impfkommunikation.html</guid>
-      <pubDate>Thu, 01 Apr 2021 00:00:00 GMT</pubDate>
-      <description>Der Dekoder-Artikel behandelt die Debatte um Sputnik V in der EU und zitiert Klishin zur Kommunikationslage in Russland. Er verknüpft die internationale Impfstoffwerbung mit innenpolitischem Misstrauen nach Jahren verschwörerischer Staatsrhetorik.
-
-Referenzeintrag dazu, wie deutschsprachige Berichterstattung Klishins Einordnung in der Sputnik-V-Debatte nutzt.
+      <pubDate>Fri, 09 Apr 2021 00:00:00 GMT</pubDate>
+      <description>Dekoder veröffentlichte Alexander Baunows Essay über Sputnik V auf Deutsch. Als weitere Lektüre empfiehlt die Redaktion Klishins Kolumne über Verschwörungstheorien im russischen Fernsehen.
 
 Original source: https://www.dekoder.org/de/article/sputnik-v-impfstoff-eu-zulassung/</description>
     </item>
     <item>
-      <title>Dekoder on Sputnik V approval and Russian vaccine messaging</title>
+      <title>Sputnik V and the West: related reading on Dekoder</title>
       <link>https://www.klishin.work/posts/en-145-dekoder-on-sputnik-v-approval-and-russian-vaccine-messaging.html</link>
       <guid>https://www.klishin.work/posts/en-145-dekoder-on-sputnik-v-approval-and-russian-vaccine-messaging.html</guid>
-      <pubDate>Thu, 01 Apr 2021 00:00:00 GMT</pubDate>
-      <description>Dekoder links Sputnik V promotion abroad to domestic mistrust shaped by years of conspiracy-driven state broadcasting. Vaccine messaging that sounded triumphant outside Russia met an audience trained to doubt official narratives.
-
-Reference card on how German-language coverage used Klishin commentary in the Sputnik V and trust debate.
+      <pubDate>Fri, 09 Apr 2021 00:00:00 GMT</pubDate>
+      <description>Dekoder published Alexander Baunov’s essay on Sputnik V in German. Its related reading links to Klishin’s separate column on conspiracy theories on Russian television.
 
 Original source: https://www.dekoder.org/de/article/sputnik-v-impfstoff-eu-zulassung/</description>
     </item>
     <item>
-      <title>Dekoder sobre Sputnik V, la UE y la narrativa rusa de vacunación</title>
+      <title>Sputnik V: lecturas relacionadas en Dekoder</title>
       <link>https://www.klishin.work/posts/es-145-dekoder-sobre-sputnik-v-la-ue-y-la-narrativa-rusa-de-vacunacion.html</link>
       <guid>https://www.klishin.work/posts/es-145-dekoder-sobre-sputnik-v-la-ue-y-la-narrativa-rusa-de-vacunacion.html</guid>
-      <pubDate>Thu, 01 Apr 2021 00:00:00 GMT</pubDate>
-      <description>El artículo vincula la promoción externa de la vacuna con la desconfianza interna acumulada por años de retórica conspirativa estatal.
-
-Referencia sobre cómo un medio germanoparlante utilizó comentarios de Klishin en el debate de Sputnik V.
+      <pubDate>Fri, 09 Apr 2021 00:00:00 GMT</pubDate>
+      <description>Dekoder publicó en alemán un artículo de Aleksandr Baúnov sobre Sputnik V. Entre las lecturas recomendadas figura una columna de Klishin sobre las teorías conspirativas en la televisión rusa.
 
 Original source: https://www.dekoder.org/de/article/sputnik-v-impfstoff-eu-zulassung/</description>
     </item>
     <item>
-      <title>Dekoder sur Sputnik V, l’UE et la communication vaccinale russe</title>
+      <title>Spoutnik V : les lectures proposées par Dekoder</title>
       <link>https://www.klishin.work/posts/fr-145-dekoder-sur-sputnik-v-l-ue-et-la-communication-vaccinale-russe.html</link>
       <guid>https://www.klishin.work/posts/fr-145-dekoder-sur-sputnik-v-l-ue-et-la-communication-vaccinale-russe.html</guid>
-      <pubDate>Thu, 01 Apr 2021 00:00:00 GMT</pubDate>
-      <description>Il relie la promotion externe du vaccin à une méfiance interne produite par des années de rhétorique conspirationniste.
-
-Référence utile sur l’usage des analyses de Klishin dans un média germanophone au sujet de Sputnik V.
+      <pubDate>Fri, 09 Apr 2021 00:00:00 GMT</pubDate>
+      <description>Dekoder a publié en allemand un article d’Alexandre Baounov sur Spoutnik V. Parmi les lectures proposées figure une chronique de Klishin sur les théories du complot à la télévision russe.
 
 Original source: https://www.dekoder.org/de/article/sputnik-v-impfstoff-eu-zulassung/</description>
     </item>
@@ -142,53 +136,43 @@ Original source: https://www.dekoder.org/de/article/sputnik-v-impfstoff-eu-zulas
       <link>https://www.klishin.work/posts/en-026-luiza-rozova-and-the-helpless-intellectual.html</link>
       <guid>https://www.klishin.work/posts/en-026-luiza-rozova-and-the-helpless-intellectual.html</guid>
       <pubDate>Fri, 19 Mar 2021 00:00:00 GMT</pubDate>
-      <description>The public fascination with Luiza Rozova becomes a test of symbolic dissent inside an authoritarian culture. Irony and gossip can expose elite absurdity, but they rarely create accountability on their own.
-
-This piece places elite discourse in a concrete editorial moment in 2021.
+      <description>A DJ set by Luiza Rozova provoked a furious response from Russian liberals. Klishin asks what they hoped to achieve by turning their anger at Putin on a young woman.
 
 Original source: https://www.themoscowtimes.com/2021/03/19/luiza-rozova-and-the-helpless-intellectual-a73301</description>
     </item>
     <item>
-      <title>Bloomberg zitiert Klishin zur Twitter-Drosselung in Russland</title>
+      <title>Bloomberg über die Drosselung von Twitter in Russland</title>
       <link>https://www.klishin.work/posts/de-120-bloomberg-zitiert-klishin-zur-twitter-drosselung-in-russland.html</link>
       <guid>https://www.klishin.work/posts/de-120-bloomberg-zitiert-klishin-zur-twitter-drosselung-in-russland.html</guid>
       <pubDate>Wed, 10 Mar 2021 00:00:00 GMT</pubDate>
-      <description>Der Bloomberg-Bericht behandelt Russlands Entscheidung, Twitter zu verlangsamen, als Teil eines breiteren Vorgehens gegen westliche Plattformen. Klishin ist nicht Autor, wird aber zitiert, um den Druckaufbau ohne sofortige Vollsperre zu erklären.
-
-Externe Referenz, die Klishins Einordnung in der internationalen Berichterstattung zur Plattformpolitik in Russland dokumentiert.
+      <description>Klishin bezeichnete die Drosselung von Twitter gegenüber Bloomberg als den mildesten möglichen Eingriff. Er bezweifelte, dass junge Menschen in Russland deshalb ihr Verhalten ändern würden.
 
 Original source: https://www.chinadailyhk.com/hk/article/160056</description>
     </item>
     <item>
-      <title>Bloomberg quotes Klishin on Russia’s Twitter crackdown</title>
+      <title>Bloomberg on Russia’s decision to slow down Twitter</title>
       <link>https://www.klishin.work/posts/en-120-bloomberg-quotes-klishin-on-russias-twitter-crackdown.html</link>
       <guid>https://www.klishin.work/posts/en-120-bloomberg-quotes-klishin-on-russias-twitter-crackdown.html</guid>
       <pubDate>Wed, 10 Mar 2021 00:00:00 GMT</pubDate>
-      <description>Bloomberg used Klishin’s commentary to explain why Russian authorities were increasing pressure on Western platforms without yet moving to a full ban. Twitter throttling appears as a calibrated escalation rather than a one-off technical measure.
-
-External feature card documenting how Bloomberg used Klishin commentary while reporting Russia’s platform pressure strategy.
+      <description>Klishin told Bloomberg that slowing Twitter was the mildest restriction the authorities could have chosen. He doubted it would change how young Russians used the platform.
 
 Original source: https://www.chinadailyhk.com/hk/article/160056</description>
     </item>
     <item>
-      <title>Bloomberg cita a Klishin sobre la ralentización de Twitter en Rusia</title>
+      <title>Bloomberg: por qué Rusia ralentizó Twitter</title>
       <link>https://www.klishin.work/posts/es-120-bloomberg-cita-a-klishin-sobre-la-desaceleracion-de-twitter-en-rusia.html</link>
       <guid>https://www.klishin.work/posts/es-120-bloomberg-cita-a-klishin-sobre-la-desaceleracion-de-twitter-en-rusia.html</guid>
       <pubDate>Wed, 10 Mar 2021 00:00:00 GMT</pubDate>
-      <description>Bloomberg cubre la decisión rusa de ralentizar Twitter dentro de una presión más amplia sobre plataformas occidentales. Klishin no es autor del texto, pero aparece citado para explicar una escalada que todavía no llegaba al bloqueo total.
-
-Referencia externa que muestra el uso de comentarios de Klishin en una cobertura internacional sobre política digital rusa.
+      <description>Klishin explicó a Bloomberg que ralentizar Twitter era la medida más leve de las que disponían las autoridades. Dudaba que cambiara los hábitos de los jóvenes rusos.
 
 Original source: https://www.chinadailyhk.com/hk/article/160056</description>
     </item>
     <item>
-      <title>Bloomberg cite Klishin sur le ralentissement de Twitter en Russie</title>
+      <title>Bloomberg : pourquoi la Russie a ralenti Twitter</title>
       <link>https://www.klishin.work/posts/fr-120-bloomberg-cite-klishin-sur-le-ralentissement-de-twitter-en-russie.html</link>
       <guid>https://www.klishin.work/posts/fr-120-bloomberg-cite-klishin-sur-le-ralentissement-de-twitter-en-russie.html</guid>
       <pubDate>Wed, 10 Mar 2021 00:00:00 GMT</pubDate>
-      <description>Bloomberg décrit la décision russe de ralentir Twitter dans un cycle plus large de pression sur les plateformes occidentales. Klishin n’en est pas l’auteur; il y est cité pour expliquer une escalade qui restait en deçà d’un blocage total.
-
-Référence externe attestant l’usage de commentaires de Klishin dans une couverture internationale sur la régulation des plateformes.
+      <description>Interrogé par Bloomberg, Klishin estime que le ralentissement de Twitter était la mesure la moins sévère dont disposaient les autorités. Il doute qu’elle change les habitudes des jeunes Russes.
 
 Original source: https://www.chinadailyhk.com/hk/article/160056</description>
     </item>
@@ -197,9 +181,7 @@ Original source: https://www.chinadailyhk.com/hk/article/160056</description>
       <link>https://www.klishin.work/posts/en-027-four-ways-the-kremlin-could-block-western-social-networks-in-russia.html</link>
       <guid>https://www.klishin.work/posts/en-027-four-ways-the-kremlin-could-block-western-social-networks-in-russia.html</guid>
       <pubDate>Fri, 12 Feb 2021 00:00:00 GMT</pubDate>
-      <description>Practical routes for restricting Western platforms in Russia include regulation, technical throttling, legal pressure, and direct demands on companies. A block does not have to arrive as one dramatic act; it can be assembled gradually.
-
-It connects social network regulation with the original text published by The Moscow Times.
+      <description>For years, Russian officials threatened to block Facebook and Twitter. Klishin examines four ways they could restrict access and what each would cost the authorities.
 
 Original source: https://www.themoscowtimes.com/2021/02/12/four-ways-the-kremlin-could-block-western-social-networks-in-russia-a72920</description>
     </item>
@@ -208,9 +190,7 @@ Original source: https://www.themoscowtimes.com/2021/02/12/four-ways-the-kremlin
       <link>https://www.klishin.work/posts/en-028-the-capitol-storming-gives-russians-an-escape-from-their-reality.html</link>
       <guid>https://www.klishin.work/posts/en-028-the-capitol-storming-gives-russians-an-escape-from-their-reality.html</guid>
       <pubDate>Thu, 14 Jan 2021 00:00:00 GMT</pubDate>
-      <description>For Russian audiences, the storming of the U.S. Capitol worked less as foreign news than as psychological relief. Attention could be redirected outward, toward Western disorder, and away from a domestic reality that state media preferred to keep emotionally unexamined.
-
-It offers a concise entry point into the debate around comparative media framing.
+      <description>Why did the storming of the US Capitol absorb so much attention in Russia? Klishin looks at the appeal of arguing about another country’s politics when voters have little say in their own cities.
 
 Original source: https://www.themoscowtimes.com/2021/01/14/the-capitol-storming-gives-russians-an-escape-from-their-reality-a72598</description>
     </item>
@@ -219,9 +199,7 @@ Original source: https://www.themoscowtimes.com/2021/01/14/the-capitol-storming-
       <link>https://www.klishin.work/posts/en-029-warning-an-army-of-russian-trolls-has-invaded-tiktok.html</link>
       <guid>https://www.klishin.work/posts/en-029-warning-an-army-of-russian-trolls-has-invaded-tiktok.html</guid>
       <pubDate>Fri, 18 Dec 2020 00:00:00 GMT</pubDate>
-      <description>Russian propaganda did not become new on TikTok; it changed packaging. Familiar manipulation techniques were adapted for algorithmic entertainment, youth culture, and faster attention cycles.
-
-It explains disinformation and platforms and links to the original source.
+      <description>Kremlin campaigners brought familiar tactics to TikTok. Klishin looks at how users spotted coordinated comments and turned them into a joke.
 
 Original source: https://www.themoscowtimes.com/2020/12/18/warning-an-army-of-russian-trolls-has-invaded-tiktok-a72410</description>
     </item>
@@ -230,9 +208,7 @@ Original source: https://www.themoscowtimes.com/2020/12/18/warning-an-army-of-ru
       <link>https://www.klishin.work/posts/en-030-why-russians-dislike-good-russians-in-american-films-no-less-than-bad-ru.html</link>
       <guid>https://www.klishin.work/posts/en-030-why-russians-dislike-good-russians-in-american-films-no-less-than-bad-ru.html</guid>
       <pubDate>Fri, 20 Nov 2020 00:00:00 GMT</pubDate>
-      <description>Russian viewers often recognize themselves even in sympathetic American film stereotypes. “Good Russian” portrayals can flatten culture and politics in much the same way as openly hostile ones.
-
-It connects cultural representation with the original text published by The Moscow Times.
+      <description>The Russian chess players in The Queen’s Gambit are formidable, courteous opponents. Why did some Russian viewers find this flattering portrayal as hard to believe as a Hollywood villain?
 
 Original source: https://www.themoscowtimes.com/2020/11/20/why-russians-dislike-good-russians-in-american-films-no-less-than-bad-russians-a72097</description>
     </item>
@@ -241,9 +217,7 @@ Original source: https://www.themoscowtimes.com/2020/11/20/why-russians-dislike-
       <link>https://www.klishin.work/posts/en-031-great-russian-literature-versus-one-tweet-by-stephen-king.html</link>
       <guid>https://www.klishin.work/posts/en-031-great-russian-literature-versus-one-tweet-by-stephen-king.html</guid>
       <pubDate>Mon, 09 Nov 2020 00:00:00 GMT</pubDate>
-      <description>A single Stephen King tweet makes the symbolic weight of Russian literature look slow and cumbersome. The contrast opens a wider point about authority, attention, and cultural emotion moving on different timescales.
-
-It offers a concise entry point into the debate around cultural signaling.
+      <description>Stephen King praised a Russian television series on Twitter. Klishin asks why a passing comment about an adaptation of Yana Vagner’s novel became national news in Russia.
 
 Original source: https://www.themoscowtimes.com/2020/11/09/great-russian-literature-versus-one-tweet-by-stephen-king-a71993</description>
     </item>
@@ -254,8 +228,6 @@ Original source: https://www.themoscowtimes.com/2020/11/09/great-russian-literat
       <pubDate>Mon, 28 Sep 2020 00:00:00 GMT</pubDate>
       <description>Anonymous Telegram channels ceased to be just rumor mills once they began shaping tone, agenda, and everyday political perception. The line between leaks, manipulation, gossip, and coordination grows harder to draw the more central these channels become.
 
-It explains platform influence and links to the original source.
-
 Original source: https://www.themoscowtimes.com/2020/09/28/anonymous-telegram-channels-are-shaping-russias-reality-a71588</description>
     </item>
     <item>
@@ -265,8 +237,6 @@ Original source: https://www.themoscowtimes.com/2020/09/28/anonymous-telegram-ch
       <pubDate>Fri, 14 Aug 2020 00:00:00 GMT</pubDate>
       <description>Russian resentment toward Western coverage of Belarus grows from projection as much as geopolitics. The argument separates solidarity with protesters from a defensive media reflex that treats outside attention as humiliation.
 
-This piece places belarus coverage framing in a concrete editorial moment in 2020.
-
 Original source: https://www.themoscowtimes.com/2020/08/14/why-do-russians-resent-western-media-over-the-protests-in-belarus-a71155</description>
     </item>
     <item>
@@ -274,9 +244,7 @@ Original source: https://www.themoscowtimes.com/2020/08/14/why-do-russians-resen
       <link>https://www.klishin.work/posts/en-134-coronavirus-spoils-putin-s-forever-in-power-public-vote.html</link>
       <guid>https://www.klishin.work/posts/en-134-coronavirus-spoils-putin-s-forever-in-power-public-vote.html</guid>
       <pubDate>Thu, 16 Apr 2020 00:00:00 GMT</pubDate>
-      <description>The pandemic disrupted the timing of Putin’s constitutional vote and exposed the fragility of a carefully staged political ritual. What had been designed as controlled acclamation became harder to manage once public health, delay, and legitimacy collided.
-
-It offers a concise entry point into the debate around constitutional vote.
+      <description>The pandemic forced a delay in the vote on constitutional changes that would let Vladimir Putin run again. How could the Kremlin persuade people facing a loss of income to turn out?
 
 Original source: https://www.themoscowtimes.com/2020/04/16/coronavirus-spoils-putins-forever-in-power-vote-a70014</description>
     </item>
@@ -285,9 +253,7 @@ Original source: https://www.themoscowtimes.com/2020/04/16/coronavirus-spoils-pu
       <link>https://www.klishin.work/posts/en-121-why-medvedev-s-resignation-and-putin-s-amendments-changed-nothing.html</link>
       <guid>https://www.klishin.work/posts/en-121-why-medvedev-s-resignation-and-putin-s-amendments-changed-nothing.html</guid>
       <pubDate>Fri, 17 Jan 2020 00:00:00 GMT</pubDate>
-      <description>The January 2020 constitutional reshuffle created an image of political movement while leaving the real structure of power untouched. Formal offices mattered less than the single center that controlled them.
-
-This piece places constitutional politics in a concrete editorial moment in 2020.
+      <description>Vladimir Putin proposed constitutional amendments and replaced Dmitry Medvedev with Mikhail Mishustin. Klishin asks how much power would actually change hands.
 
 Original source: https://www.themoscowtimes.com/2020/01/17/10-2-a68947</description>
     </item>
@@ -296,20 +262,16 @@ Original source: https://www.themoscowtimes.com/2020/01/17/10-2-a68947</descript
       <link>https://www.klishin.work/posts/en-122-who-owns-russian-and-who-owns-english.html</link>
       <guid>https://www.klishin.work/posts/en-122-who-owns-russian-and-who-owns-english.html</guid>
       <pubDate>Mon, 11 Nov 2019 00:00:00 GMT</pubDate>
-      <description>Arguments about language become arguments about authority, belonging, and cultural ownership. Russian and English raise the same political question: who gets to define a language from the center, and who is left speaking from the margins.
-
-It connects language politics with the original text published by The Moscow Times.
+      <description>Why does a council on the Russian language meet in the Kremlin? Klishin imagines an equivalent meeting for English and asks who speaks for a language used in many countries.
 
 Original source: https://www.themoscowtimes.com/2019/11/11/9-a68123</description>
     </item>
     <item>
-      <title>Why shoot Navalny if you can bankrupt him</title>
+      <title>Why Bankrupting the Opposition Works</title>
       <link>https://www.klishin.work/posts/en-123-why-shoot-navalny-if-you-can-bankrupt-him.html</link>
       <guid>https://www.klishin.work/posts/en-123-why-shoot-navalny-if-you-can-bankrupt-him.html</guid>
       <pubDate>Wed, 30 Oct 2019 00:00:00 GMT</pubDate>
-      <description>Financial pressure becomes a central tool of modern repression. Instead of visible violence, authorities can exhaust opponents through fines, frozen accounts, and legal costs while preserving the appearance of procedural legality.
-
-It offers a concise entry point into the debate around economic repression.
+      <description>After Russian courts ordered Alexei Navalny and his allies to pay millions of rubles, Klishin examined how debt could prevent an opposition movement from operating.
 
 Original source: https://www.themoscowtimes.com/2019/10/30/klishin-why-hold-mass-executions-when-bankruptcies-work-a67972</description>
     </item>
@@ -318,9 +280,7 @@ Original source: https://www.themoscowtimes.com/2019/10/30/klishin-why-hold-mass
       <link>https://www.klishin.work/posts/en-135-how-putin-is-bankrupting-the-russian-opposition.html</link>
       <guid>https://www.klishin.work/posts/en-135-how-putin-is-bankrupting-the-russian-opposition.html</guid>
       <pubDate>Wed, 30 Oct 2019 00:00:00 GMT</pubDate>
-      <description>Financial pressure can function as repression. Fines, frozen accounts, debt, and procedural penalties disable political work without the visible drama of mass arrests, while the appearance of legality becomes part of the mechanism.
-
-It explains economic repression and links to the original source.
+      <description>A large damages award can close an opposition office without a single arrest. Klishin examines the lawsuits and financial claims facing Alexei Navalny and his supporters.
 
 Original source: https://www.themoscowtimes.com/2019/10/30/how-putin-is-bankrupting-the-russian-opposition-a67971</description>
     </item>
@@ -329,9 +289,7 @@ Original source: https://www.themoscowtimes.com/2019/10/30/how-putin-is-bankrupt
       <link>https://www.klishin.work/posts/en-124-how-the-death-penalty-debate-linked-to-a-ban-on-negative-ukraine-coverage.html</link>
       <guid>https://www.klishin.work/posts/en-124-how-the-death-penalty-debate-linked-to-a-ban-on-negative-ukraine-coverage.html</guid>
       <pubDate>Wed, 16 Oct 2019 00:00:00 GMT</pubDate>
-      <description>Two media agendas reveal how distraction campaigns are built. Emotionally loaded topics can be amplified to redirect public attention and normalize selective information boundaries around politically sensitive narratives.
-
-It explains media framing and links to the original source.
+      <description>After a child was murdered in Saratov, Russian television turned its attention to the death penalty. Klishin asks why that debate coincided with a shift in the Kremlin’s instructions on covering Ukraine.
 
 Original source: https://www.themoscowtimes.com/2019/10/16/8-2-a67761</description>
     </item>
@@ -342,18 +300,14 @@ Original source: https://www.themoscowtimes.com/2019/10/16/8-2-a67761</descripti
       <pubDate>Thu, 26 Sep 2019 00:00:00 GMT</pubDate>
       <description>Plain factual speech becomes politically meaningful when institutions distort language and incentives. Minimal honesty from insiders can shift public attention and recalibrate legitimacy precisely because the surrounding system punishes ordinary candor.
 
-This piece places public discourse in a concrete editorial moment in 2019.
-
 Original source: https://www.themoscowtimes.com/2019/09/26/russias-new-heroes-are-those-who-simply-say-things-as-they-are-a67400</description>
     </item>
     <item>
-      <title>Why Russian Journalists Find Refuge in Propaganda Outlets</title>
+      <title>Why Russian ‘Opposition’ Journalists Find Refuge in Propaganda Outlets</title>
       <link>https://www.klishin.work/posts/en-137-why-russian-journalists-find-refuge-in-propaganda-outlets.html</link>
       <guid>https://www.klishin.work/posts/en-137-why-russian-journalists-find-refuge-in-propaganda-outlets.html</guid>
       <pubDate>Fri, 05 Apr 2019 00:00:00 GMT</pubDate>
-      <description>Compromise appears here as a structural problem, not only a moral failure. When the independent media market contracts, career precarity can push journalists toward propaganda institutions even without ideological conversion.
-
-It connects media labor market with the original text published by The Moscow Times.
+      <description>When two prominent journalists joined RT, the debate focused on their personal choices. Klishin asks how many independent employers were still hiring in Moscow.
 
 Original source: https://www.themoscowtimes.com/2019/04/05/why-russian-journalists-find-refuge-in-propaganda-outlets-a65108</description>
     </item>
@@ -362,9 +316,7 @@ Original source: https://www.themoscowtimes.com/2019/04/05/why-russian-journalis
       <link>https://www.klishin.work/posts/en-125-the-music-of-the-media-desert.html</link>
       <guid>https://www.klishin.work/posts/en-125-the-music-of-the-media-desert.html</guid>
       <pubDate>Thu, 06 Dec 2018 00:00:00 GMT</pubDate>
-      <description>Shrinking pluralism produces a repetitive and hostile media environment. A system built on noise and intimidation erodes nuance, memory, and professional standards.
-
-This piece places media ecosystem in a concrete editorial moment in 2018.
+      <description>When police followed IC3PEAK on tour, a band with a small audience became national news. What did that sudden fame reveal about the state of Russian music coverage?
 
 Original source: https://www.vedomosti.ru/opinion/columns/2018/12/06/788550-muzika-mediinoi-pustini</description>
     </item>
@@ -373,9 +325,7 @@ Original source: https://www.vedomosti.ru/opinion/columns/2018/12/06/788550-muzi
       <link>https://www.klishin.work/posts/en-126-moscow-clean-city-cleansed-city.html</link>
       <guid>https://www.klishin.work/posts/en-126-moscow-clean-city-cleansed-city.html</guid>
       <pubDate>Thu, 24 May 2018 00:00:00 GMT</pubDate>
-      <description>Urban cleanliness becomes a political metaphor for controlled public space. Aesthetic order can coexist with social exclusion, narrowed civic participation, and managed dissent.
-
-It connects urban politics with the original text published by Vedomosti.
+      <description>Visitors to Moscow for the 2018 World Cup would see remarkably clean streets. Klishin asks what else had disappeared from public view, from graffiti to political protest.
 
 Original source: https://www.vedomosti.ru/opinion/columns/2018/05/24/770522-moskva-chistaya-i-zachischennaya</description>
     </item>
@@ -384,53 +334,79 @@ Original source: https://www.vedomosti.ru/opinion/columns/2018/05/24/770522-mosk
       <link>https://www.klishin.work/posts/en-140-from-kremlin-web-brigades-to-russian-troll-factories.html</link>
       <guid>https://www.klishin.work/posts/en-140-from-kremlin-web-brigades-to-russian-troll-factories.html</guid>
       <pubDate>Thu, 28 Dec 2017 00:00:00 GMT</pubDate>
-      <description>Early online brigades later hardened into industrial-scale troll operations. Klishin’s analysis appears in that broader vocabulary for describing Russian influence infrastructure.
-
-It connects disinformation infrastructure with the original text published by VSquare.
+      <description>VSquare cites Klishin on when Russian online campaigns began looking beyond Russia. He dates the preparations to reach audiences in neighboring countries and the West to before the Maidan protests.
 
 Original source: https://vsquare.org/from-kremlin-web-brigades-to-russian-troll-factories/</description>
     </item>
     <item>
-      <title>Freedom on the Net 2016 erfasst Druckmuster im Umfeld von Klishin und Kollegen</title>
+      <title>Universität Washington über den rechtlichen Druck auf TV Rain</title>
+      <link>https://www.klishin.work/posts/de-151-jsis-profil-digitaler-patriotismus-und-nationalistische-agenda-in-russis.html</link>
+      <guid>https://www.klishin.work/posts/de-151-jsis-profil-digitaler-patriotismus-und-nationalistische-agenda-in-russis.html</guid>
+      <pubDate>Wed, 06 Sep 2017 00:00:00 GMT</pubDate>
+      <description>Eine Studie der University of Washington zitiert Klishin zu der Frage, wie ungenau formulierte Strafgesetze die Berichterstattung von TV Rain einschränkten.
+
+Original source: https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/</description>
+    </item>
+    <item>
+      <title>University of Washington on the legal pressures facing TV Rain</title>
+      <link>https://www.klishin.work/posts/en-151-jsis-profile-digital-patriotism-and-nationalist-agenda-in-russian-media.html</link>
+      <guid>https://www.klishin.work/posts/en-151-jsis-profile-digital-patriotism-and-nationalist-agenda-in-russian-media.html</guid>
+      <pubDate>Wed, 06 Sep 2017 00:00:00 GMT</pubDate>
+      <description>A University of Washington study quotes Klishin on how loosely worded criminal laws affected what TV Rain journalists could say on air.
+
+Original source: https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/</description>
+    </item>
+    <item>
+      <title>Universidad de Washington: las presiones legales sobre TV Rain</title>
+      <link>https://www.klishin.work/posts/es-151-perfil-jsis-patriotismo-digital-y-agenda-nacionalista-en-medios-rusos.html</link>
+      <guid>https://www.klishin.work/posts/es-151-perfil-jsis-patriotismo-digital-y-agenda-nacionalista-en-medios-rusos.html</guid>
+      <pubDate>Wed, 06 Sep 2017 00:00:00 GMT</pubDate>
+      <description>Un estudio de la Universidad de Washington cita a Klishin sobre cómo la ambigüedad de las leyes penales rusas limitaba el trabajo de los periodistas de TV Rain.
+
+Original source: https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/</description>
+    </item>
+    <item>
+      <title>Université de Washington : les contraintes juridiques de TV Rain</title>
+      <link>https://www.klishin.work/posts/fr-151-profil-jsis-patriotisme-numerique-et-agenda-nationaliste-dans-les-medias.html</link>
+      <guid>https://www.klishin.work/posts/fr-151-profil-jsis-patriotisme-numerique-et-agenda-nationaliste-dans-les-medias.html</guid>
+      <pubDate>Wed, 06 Sep 2017 00:00:00 GMT</pubDate>
+      <description>Une étude de l’université de Washington cite Klishin sur les difficultés que posait aux journalistes de TV Rain le manque de précision des lois pénales russes.
+
+Original source: https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/</description>
+    </item>
+    <item>
+      <title>Freedom House über Googles Warnungen an russische Journalisten</title>
       <link>https://www.klishin.work/posts/de-148-freedom-on-the-net-2016-erfasst-druckmuster-im-umfeld-von-klishin-und-ko.html</link>
       <guid>https://www.klishin.work/posts/de-148-freedom-on-the-net-2016-erfasst-druckmuster-im-umfeld-von-klishin-und-ko.html</guid>
       <pubDate>Mon, 14 Nov 2016 00:00:00 GMT</pubDate>
-      <description>Das Russland-Kapitel von Freedom House 2016 dokumentiert digitalen Druck und Angriffe auf Konten unabhängiger Akteure.
-
-Institutionelle Quelle zur Einordnung digitaler Einschüchterung gegen unabhängige Medien- und Zivilakteure.
+      <description>Laut Freedom House warnte Google Klishin im Oktober 2016, dass staatlich unterstützte Hacker versucht hatten, auf sein Konto zuzugreifen.
 
 Original source: https://freedomhouse.org/country/russia/freedom-net/2016</description>
     </item>
     <item>
-      <title>Freedom on the Net 2016 records pressure linked to Klishin and peers</title>
+      <title>Freedom House on Google’s warnings to Russian journalists</title>
       <link>https://www.klishin.work/posts/en-148-freedom-on-the-net-2016-records-pressure-linked-to-klishin-and-peers.html</link>
       <guid>https://www.klishin.work/posts/en-148-freedom-on-the-net-2016-records-pressure-linked-to-klishin-and-peers.html</guid>
       <pubDate>Mon, 14 Nov 2016 00:00:00 GMT</pubDate>
-      <description>Freedom House&apos;s 2016 Russia chapter documents cyber pressure and account targeting against independent actors and investigators. Separate incidents read as part of a wider timeline of digital intimidation and online-control practices.
-
-Institutional source supporting chronology and context for digital intimidation patterns around independent media and activists.
+      <description>Freedom House lists Klishin among the journalists and activists whom Google warned in October 2016 about attempts by state-backed hackers to access their accounts.
 
 Original source: https://freedomhouse.org/country/russia/freedom-net/2016</description>
     </item>
     <item>
-      <title>Freedom on the Net 2016 registra presion digital vinculada a Klishin y su entorno</title>
+      <title>Freedom House: las alertas de Google a periodistas rusos</title>
       <link>https://www.klishin.work/posts/es-148-freedom-on-the-net-2016-registra-presion-digital-vinculada-a-klishin-y-s.html</link>
       <guid>https://www.klishin.work/posts/es-148-freedom-on-the-net-2016-registra-presion-digital-vinculada-a-klishin-y-s.html</guid>
       <pubDate>Mon, 14 Nov 2016 00:00:00 GMT</pubDate>
-      <description>El capitulo sobre Rusia de Freedom House en 2016 documenta presion digital y ataques contra cuentas de actores independientes. Esta entrada se incluye como registro institucional dentro de la cronologia de intimidacion y control de internet.
-
-Fuente institucional para contextualizar patrones de intimidacion digital contra actores civicos y periodisticos.
+      <description>Según Freedom House, en octubre de 2016 Google avisó a Klishin de que piratas informáticos respaldados por un Estado habían intentado acceder a su cuenta.
 
 Original source: https://freedomhouse.org/country/russia/freedom-net/2016</description>
     </item>
     <item>
-      <title>Freedom on the Net 2016 documente des pressions liees a Klishin et ses pairs</title>
+      <title>Freedom House : les alertes envoyées par Google à des journalistes russes</title>
       <link>https://www.klishin.work/posts/fr-148-freedom-on-the-net-2016-documente-des-pressions-liees-a-klishin-et-ses-p.html</link>
       <guid>https://www.klishin.work/posts/fr-148-freedom-on-the-net-2016-documente-des-pressions-liees-a-klishin-et-ses-p.html</guid>
       <pubDate>Mon, 14 Nov 2016 00:00:00 GMT</pubDate>
-      <description>Le chapitre Russie de Freedom House en 2016 documente des pressions numeriques et des attaques contre des comptes d acteurs independants. Cette entree conserve une source institutionnelle dans la chronologie des pratiques d intimidation et de controle en ligne.
-
-Source institutionnelle utile pour documenter le contexte des intimidations numeriques visant acteurs civiques et medatiques.
+      <description>Selon Freedom House, en octobre 2016, Google a prévenu Klishin que des pirates soutenus par un État avaient tenté d’accéder à son compte.
 
 Original source: https://freedomhouse.org/country/russia/freedom-net/2016</description>
     </item>
@@ -439,9 +415,7 @@ Original source: https://freedomhouse.org/country/russia/freedom-net/2016</descr
       <link>https://www.klishin.work/posts/en-143-private-authoritarianism-how-facebook-and-google-threaten-democracy.html</link>
       <guid>https://www.klishin.work/posts/en-143-private-authoritarianism-how-facebook-and-google-threaten-democracy.html</guid>
       <pubDate>Fri, 09 Sep 2016 00:00:00 GMT</pubDate>
-      <description>Major private platforms gained political power without democratic accountability. Algorithmic ranking, moderation policy, and opaque product decisions can shape public debate as forcefully as state media controls, making platform governance a political problem rather than only a technical or market issue.
-
-Strengthens the archive with an early argument about platform governance, accountability, and democratic risk beyond state media frameworks.
+      <description>Who decides which political views appear in a Facebook feed or at the top of a Google search? Klishin examines the power of two private companies whose decisions reach voters across borders.
 
 Original source: https://carnegieendowment.org/ru/russia-eurasia/posts/2016/09/chastnyj-avtoritarizm-kak-facebook-i-google-ugrozhayut-demokratii</description>
     </item>
@@ -450,110 +424,36 @@ Original source: https://carnegieendowment.org/ru/russia-eurasia/posts/2016/09/c
       <link>https://www.klishin.work/posts/en-138-web-of-control-the-future-of-the-russian-internet.html</link>
       <guid>https://www.klishin.work/posts/en-138-web-of-control-the-future-of-the-russian-internet.html</guid>
       <pubDate>Fri, 05 Feb 2016 00:00:00 GMT</pubDate>
-      <description>State control over the Russian internet advances through policy, platform pressure, and institutional coordination. Once-unthinkable restrictions become routine options in public governance.
-
-It offers a concise entry point into the debate around internet governance.
+      <description>How far could the Kremlin go in restricting the internet? Klishin outlines three scenarios for the future of internet access in Russia.
 
 Original source: https://carnegieendowment.org/posts/2016/01/web-of-control-the-future-of-the-russian-internet</description>
     </item>
     <item>
-      <title>Gazeta.ru-Interview zur möglichen Sperre von YouTube und Google</title>
-      <link>https://www.klishin.work/posts/de-152-gazetaru-interview-zur-moeglichen-sperre-von-youtube-und-google.html</link>
-      <guid>https://www.klishin.work/posts/de-152-gazetaru-interview-zur-moeglichen-sperre-von-youtube-und-google.html</guid>
+      <title>Gazeta.ru über einen Aktionscode mit Stalins Namen</title>
+      <link>https://www.klishin.work/posts/de-152-gazeta-ru-papa-johns.html</link>
+      <guid>https://www.klishin.work/posts/de-152-gazeta-ru-papa-johns.html</guid>
       <pubDate>Sat, 16 Jan 2016 00:00:00 GMT</pubDate>
-      <description>Ru-Interview dokumentiert einen Expertenkommentar zu technischen und politischen Szenarien einer Plattformsperre in Russland. Klishin wird zu möglichen Folgen einer Einschränkung von YouTube oder Google sowie zur breiteren Logik digitaler Kontrolle zitiert.
-
-Referenzeintrag zur frühen Berichterstattung über Plattformsperren und digitale Kontrolle in Russland.
+      <description>Gazeta.ru zitiert einen Facebook-Beitrag von Klishin über einen Aktionscode von Papa John’s mit Stalins Namen. Der Artikel gibt auch die Antwort des Unternehmens auf die Kritik wieder.
 
 Original source: https://www.gazeta.ru/tech/news/2016/01/16/n_8127887.shtml</description>
     </item>
     <item>
-      <title>Gazeta.ru interview on possible blocking of YouTube and Google</title>
-      <link>https://www.klishin.work/posts/en-152-gazetaru-interview-on-possible-blocking-of-youtube-and-google.html</link>
-      <guid>https://www.klishin.work/posts/en-152-gazetaru-interview-on-possible-blocking-of-youtube-and-google.html</guid>
+      <title>Gazeta.ru on a Papa John’s promotion in Russia</title>
+      <link>https://www.klishin.work/posts/en-152-gazeta-ru-papa-johns.html</link>
+      <guid>https://www.klishin.work/posts/en-152-gazeta-ru-papa-johns.html</guid>
       <pubDate>Sat, 16 Jan 2016 00:00:00 GMT</pubDate>
-      <description>Blocking major platforms in Russia was already both a technical scenario and a political signal. Restricting YouTube or Google would test how far the state was prepared to push digital control.
-
-Reference entry for early media discussion of platform blocking risks in Russia.
+      <description>Gazeta.ru quoted Klishin’s Facebook post about a Papa John’s discount code that used Stalin’s name. The report also covered the company’s response to criticism of the promotion.
 
 Original source: https://www.gazeta.ru/tech/news/2016/01/16/n_8127887.shtml</description>
     </item>
     <item>
-      <title>N 8127887.shtml</title>
-      <link>https://www.klishin.work/posts/es-152-entrevista-en-gazetaru-sobre-posible-bloqueo-de-youtube-y-google.html</link>
-      <guid>https://www.klishin.work/posts/es-152-entrevista-en-gazetaru-sobre-posible-bloqueo-de-youtube-y-google.html</guid>
+      <title>Gazeta.ru: un código promocional con el nombre de Stalin</title>
+      <link>https://www.klishin.work/posts/es-152-gazeta-ru-papa-johns.html</link>
+      <guid>https://www.klishin.work/posts/es-152-gazeta-ru-papa-johns.html</guid>
       <pubDate>Sat, 16 Jan 2016 00:00:00 GMT</pubDate>
-      <description>Esta entrevista de Gazeta. ru recoge un comentario experto sobre escenarios tecnicos y politicos de bloqueo de grandes plataformas en Rusia.
-
-Entrada de referencia sobre debate temprano en medios acerca de bloqueo de plataformas en Rusia.
+      <description>Gazeta.ru cita una publicación de Klishin en Facebook sobre un código promocional de Papa John’s con el nombre de Stalin. El diario también recoge la respuesta de la empresa a las críticas.
 
 Original source: https://www.gazeta.ru/tech/news/2016/01/16/n_8127887.shtml</description>
-    </item>
-    <item>
-      <title>Entretien Gazeta.ru sur un possible blocage de YouTube et Google</title>
-      <link>https://www.klishin.work/posts/fr-152-entretien-gazetaru-sur-un-possible-blocage-de-youtube-et-google.html</link>
-      <guid>https://www.klishin.work/posts/fr-152-entretien-gazetaru-sur-un-possible-blocage-de-youtube-et-google.html</guid>
-      <pubDate>Sat, 16 Jan 2016 00:00:00 GMT</pubDate>
-      <description>Cet entretien de Gazeta. ru conserve un commentaire expert sur les scenarios techniques et politiques de blocage des grandes plateformes en Russie.
-
-Entree de reference sur les discussions mediales precoces autour des risques de blocage de plateformes en Russie.
-
-Original source: https://www.gazeta.ru/tech/news/2016/01/16/n_8127887.shtml</description>
-    </item>
-    <item>
-      <title>JSIS-Profil: digitaler Patriotismus und nationalistische Agenda in russischen Medien</title>
-      <link>https://www.klishin.work/posts/de-151-jsis-profil-digitaler-patriotismus-und-nationalistische-agenda-in-russis.html</link>
-      <guid>https://www.klishin.work/posts/de-151-jsis-profil-digitaler-patriotismus-und-nationalistische-agenda-in-russis.html</guid>
-      <pubDate>Fri, 01 Jan 2016 00:00:00 GMT</pubDate>
-      <description>Dieses JSIS-Profil untersucht digitalen Patriotismus und nationalistisches Narrativmanagement in der russischen Medienpolitik. Es dient als institutionelle Kontextquelle zu Rechtsunschärfe, Zensurpraktiken und Bezügen zu Klishins Medienanalyse.
-
-Referenzeintrag zur Verknüpfung akademischer Politikforschung und Klishin-bezogenem Medienkontext.
-
-Original source: https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/</description>
-    </item>
-    <item>
-      <title>JSIS profile: digital patriotism and nationalist agenda in Russian media</title>
-      <link>https://www.klishin.work/posts/en-151-jsis-profile-digital-patriotism-and-nationalist-agenda-in-russian-media.html</link>
-      <guid>https://www.klishin.work/posts/en-151-jsis-profile-digital-patriotism-and-nationalist-agenda-in-russian-media.html</guid>
-      <pubDate>Fri, 01 Jan 2016 00:00:00 GMT</pubDate>
-      <description>Digital patriotism appears not as a mood, but as a managed media strategy. Nationalism, legal ambiguity, and information control operate as parts of the same political framework.
-
-Reference entry linking academic policy analysis of Russian media controls to Klishin-related analytical context.
-
-Original source: https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/</description>
-    </item>
-    <item>
-      <title>Perfil JSIS: patriotismo digital y agenda nacionalista en medios rusos</title>
-      <link>https://www.klishin.work/posts/es-151-perfil-jsis-patriotismo-digital-y-agenda-nacionalista-en-medios-rusos.html</link>
-      <guid>https://www.klishin.work/posts/es-151-perfil-jsis-patriotismo-digital-y-agenda-nacionalista-en-medios-rusos.html</guid>
-      <pubDate>Fri, 01 Jan 2016 00:00:00 GMT</pubDate>
-      <description>Este perfil de JSIS estudia el patriotismo digital y la gestion de narrativas nacionalistas en la politica mediatica rusa. Se incluye como fuente institucional sobre ambiguedad legal, practicas de censura y contexto analitico asociado a Klishin.
-
-Entrada de referencia que conecta analisis academico de control mediatico ruso con contexto analitico ligado a Klishin.
-
-Original source: https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/</description>
-    </item>
-    <item>
-      <title>Profil JSIS : patriotisme numerique et agenda nationaliste dans les medias russes</title>
-      <link>https://www.klishin.work/posts/fr-151-profil-jsis-patriotisme-numerique-et-agenda-nationaliste-dans-les-medias.html</link>
-      <guid>https://www.klishin.work/posts/fr-151-profil-jsis-patriotisme-numerique-et-agenda-nationaliste-dans-les-medias.html</guid>
-      <pubDate>Fri, 01 Jan 2016 00:00:00 GMT</pubDate>
-      <description>Ce profil JSIS analyse le patriotisme numerique et la gestion des recits nationalistes dans la politique mediatique russe.
-
-Entree de reference reliant analyse academique des controles mediatique russes et contexte analytique lie a Klishin.
-
-Original source: https://jsis.washington.edu/news/russia-media-profile-digital-patriotism-nationalist-agenda/</description>
-    </item>
-    <item>
-      <title>Do Revolutions Grow Out of Social Media?</title>
-      <link>https://www.klishin.work/posts/en-141-do-revolutions-grow-out-of-social-media.html</link>
-      <guid>https://www.klishin.work/posts/en-141-do-revolutions-grow-out-of-social-media.html</guid>
-      <pubDate>Thu, 22 Oct 2015 00:00:00 GMT</pubDate>
-      <description>Social networks can accelerate visibility, coordination, and emotional contagion — but they do not produce revolutions on their own. Post-Soviet examples separate communication effects from the political structures that make mass mobilization possible.
-
-Useful for separating media amplification from political causality in debates about digital protest dynamics across post-Soviet contexts.
-
-Original source: https://carnegieendowment.org/ru/posts/2015/10/samizdat-i-zameshenie-rastut-li-iz-socsetej-revolyucii</description>
     </item>
   </channel>
 </rss>

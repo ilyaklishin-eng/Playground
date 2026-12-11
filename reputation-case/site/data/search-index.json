@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-10-06T00:00:00.000Z",
+  "generated_at": "2026-12-09T00:00:00.000Z",
   "counts": {
-    "total": 185,
+    "total": 189,
     "locales": {
-      "en": 110,
+      "en": 114,
       "fr": 25,
       "de": 25,
       "es": 25
@@ -12,8 +12,8 @@
   "locales": {
     "en": {
       "path": "/data/search-index-en.json",
-      "count": 110,
-      "generated_at": "2026-10-06T00:00:00.000Z"
+      "count": 114,
+      "generated_at": "2026-12-09T00:00:00.000Z"
     },
     "fr": {
       "path": "/data/search-index-fr.json",

@@ -109,7 +109,7 @@ function summaryPreview(raw, maxSentences = 2) {
   const text = normalize(stripTags(raw));
   if (!text) return "";
   const abbreviationDot = "__ABBR_DOT__";
-  const prepared = text.replace(/\b(?:[A-Z]\.){2,}/g, (match) => match.replace(/\./g, abbreviationDot));
+  const prepared = text.replace(/([\p{L}\d])\.(?=[\p{L}\d])/gu, "$1" + abbreviationDot).replace(/\b(?:[A-Z]\.){2,}/g, (match) => match.replace(/\./g, abbreviationDot));
   const parts = prepared.match(/[^.!?]+[.!?]+(?:["'”’»)\]]+)?|[^.!?]+$/g) || [];
   const picked = parts
     .map((part) => normalize(part.replaceAll(abbreviationDot, ".")))
@@ -134,22 +134,9 @@ function fallbackSummary(item = {}) {
 }
 
 function detectFormat(item) {
-  const blob = [
-    item.formatLabel,
-    item.format,
-    item.title,
-    item.description,
-    item.summary,
-    item.material_type,
-    item.source,
-    item.topic,
-  ]
-    .map((v) => String(v || ""))
-    .join(" ")
-    .toLowerCase();
-
-  if (/(podcast|подкаст|podcasts)/.test(blob)) return "podcasts";
-  if (/(video|видео|youtube|tedx?|broadcast|эфир|talk|interview by skype)/.test(blob)) return "video";
+  const tokens = item.formatTokens || [item.format];
+  if (tokens.includes("podcasts")) return "podcasts";
+  if (tokens.includes("video")) return "video";
   return "text";
 }
 
@@ -173,22 +160,17 @@ function inferMaterialKindKey(item = {}) {
     item.formatLabel,
     item.format,
     item.title,
-    item.description,
-    item.summary,
     item.material_type,
-    item.source,
-    item.topic,
-    item.url,
   ]
     .map((v) => String(v || ""))
     .join(" ")
     .toLowerCase();
 
-  if (role === "reference") return "reference";
-  if (/\b(?:podcast|podcasts)\b|подкаст/.test(blob)) return "podcast";
-  if (/\b(?:video|youtube|tedx?)\b|видео/.test(blob)) {
+  if (item.format === "podcasts") return "podcast";
+  if (item.format === "video") {
     return /\b(?:interview|conversation|podcast)\b/.test(blob) ? "interview" : "video";
   }
+  if (role === "reference") return "reference";
   if (role === "quoted") return /\b(?:interview|conversation|feature)\b/.test(blob) ? "interview" : "expert_comment";
   if (/\b(?:interview|conversation|q&a)\b/.test(blob)) return "interview";
   if (/\bessay\b/.test(blob)) return "essay";
@@ -243,7 +225,7 @@ function createCard(item, options = {}) {
 
   const meta = document.createElement("p");
   meta.className = "selected-all-meta";
-  meta.textContent = `${item.date || "-"} · ${item.source || "Source"}`;
+  meta.textContent = [item.date, item.source].filter(Boolean).join(" · ");
 
   const badgeWrap = document.createElement("p");
   badgeWrap.className = "selected-all-role";
@@ -254,7 +236,7 @@ function createCard(item, options = {}) {
   const type = document.createElement("span");
   type.className = "selected-all-type";
   type.textContent = typeLabel(item);
-  badgeWrap.appendChild(type);
+  if (type.textContent !== badge.textContent) badgeWrap.appendChild(type);
 
   const title = document.createElement("h3");
   const titleLink = document.createElement("a");

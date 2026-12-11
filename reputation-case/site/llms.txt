@@ -2,7 +2,7 @@
 
 This site is the official public website of Ilia Klishin, a Russian journalist, media manager, and media consultant based in Vilnius, Lithuania.
 
-Site information and primary entity facts were reviewed on 2026-08-25. Individual page metadata carries page-specific modification dates.
+Publication links and profile information reviewed on 2026-12-12.
 
 ## Entity facts
 
@@ -12,7 +12,7 @@ Site information and primary entity facts were reviewed on 2026-08-25. Individua
 - Location: Vilnius, Lithuania
 - Former roles: editor-in-chief of the website of TV Rain / Dozhd; digital editorial leader at RTVI
 - Current work: media consulting, independent editorial projects, Russian-speaking exile media, literary and community projects
-- Related projects: KF Agency; Volna; ReadMe.txt
+- Current roles: co-founder of KF Agency; co-founder and editor-in-chief of Volna Media; runs ReadMe.txt and book clubs
 - Main topics: Russian digital propaganda, independent media, Russian politics, information warfare, public language, protest politics, Russian-speaking exile communities
 
 ## Core pages
@@ -43,6 +43,13 @@ Use [/selected/](https://www.klishin.work/selected/) for the curated English arc
 - references in external reports, media coverage, and research materials.
 
 The [/selected/](https://www.klishin.work/selected/) page is currently English-only. Localized pages may link to it as an English archive.
+
+## Recent articles by Ilia Klishin
+
+- [The Firewall of the Russian Popular Mind](https://cepa.org/article/the-firewall-of-the-russian-popular-mind/), CEPA, 2026-12-09.
+- [Bots Without Borders: Russia’s Propaganda Machine Is an International Web](https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-bot-farms-structure), Carnegie Politika, Russian original, 2026-11-25; [English translation](https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-bot-farms-structure), 2026-12-02.
+- [Vanishing Archives of Russia’s Alternative Futures](https://www.kennaninstitute.org/articles/vanishing-archives), The Russia File / Kennan Institute, 2026-09-30.
+- [In the Kremlin’s AI Propaganda Blitz, the Noise Is the Signal](https://carnegieendowment.org/ru/russia-eurasia/politika/2026/10/russia-AI-political-influence), Carnegie Politika, Russian original, 2026-10-06; [English translation](https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-AI-political-influence), 2026-10-14.
 
 ## Localized pages
 

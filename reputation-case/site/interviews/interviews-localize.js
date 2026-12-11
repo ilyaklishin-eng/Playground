@@ -4,69 +4,69 @@ const CONTENT_BY_URL = {
       title:
         "Who to Trust? With Ilia Klishin: Debunking Myths About Lithuania and a Guide to Emigration",
       description:
-        "A conversation about myths around Lithuania, migrant adaptation, and the information environment.",
+        "Klishin talks about moving to Lithuania and the gap between what new arrivals hear about the country and what they find there.",
     },
     fr: {
       title:
         "À qui faire confiance ? Avec Ilia Klishin : mythes sur la Lituanie et guide de l’émigration",
       description:
-        "Entretien sur les mythes autour de la Lituanie, l’adaptation des émigrés et l’environnement informationnel.",
+        "Ilia Klishin raconte son installation en Lituanie et compare les idées reçues sur le pays à son expérience sur place.",
     },
     de: {
       title:
         "Wem glauben? Mit Ilia Klishin: Mythen über Litauen und ein Leitfaden zur Emigration",
       description:
-        "Gespräch über Mythen zu Litauen, die Anpassung von Emigranten und das Informationsumfeld.",
+        "Klishin erzählt von seinem Umzug nach Litauen und vergleicht gängige Vorstellungen vom Land mit seinen Erfahrungen vor Ort.",
     },
     es: {
       title:
         "¿A quién creer? Con Ilia Klishin: mitos sobre Lituania y guía para la emigración",
       description:
-        "Conversación sobre mitos en torno a Lituania, la adaptación de los emigrantes y el entorno informativo.",
+        "Klishin habla de su llegada a Lituania y del contraste entre lo que se cuenta del país y lo que encontró allí.",
     },
   },
   "https://podcasts.apple.com/ru/podcast/%D1%82%D0%B2%D0%BE%D1%8F-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0/id1659621302": {
     en: {
       title: "Nabokov's Mashenka: Emigration, Awkwardness, and Cultural Language",
       description:
-        "An episode of the Tvoya Zakladka podcast about Nabokov, emigration, and cultural optics.",
+        "In the podcast Tvoya Zakladka, Klishin discusses life in exile through Vladimir Nabokov’s first novel, Mashenka.",
     },
     fr: {
       title: "Machenka de Nabokov : émigration, malaise et langage culturel",
       description:
-        "Épisode du podcast Tvoya Zakladka sur Nabokov, l’émigration et les regards culturels.",
+        "Dans le podcast Tvoya Zakladka, Klishin parle de la vie en exil à travers Machenka, le premier roman de Vladimir Nabokov.",
     },
     de: {
       title: "Nabokovs Maschenka: Emigration, Fremdheit und kulturelle Sprache",
       description:
-        "Folge des Podcasts Tvoya Zakladka über Nabokov, Emigration und kulturelle Perspektiven.",
+        "Im Podcast Tvoya Zakladka spricht Klishin anhand von Vladimir Nabokovs erstem Roman Maschenka über das Leben im Exil.",
     },
     es: {
       title: "Mashenka de Nabokov: emigración, incomodidad y lenguaje cultural",
       description:
-        "Episodio del podcast Tvoya Zakladka sobre Nabokov, emigración y mirada cultural.",
+        "En el pódcast Tvoya Zakladka, Klishin habla de la vida en el exilio a través de Mashenka, la primera novela de Vladímir Nabókov.",
     },
   },
   "https://semnasem.org/news/2024/10/01/ilya-klishin-o-tom-pochemu-delaet-knizhnyj-klub-v-vilnyuse": {
     en: {
       title: "For Me, Above All, It Is the Inner Joy of Conversation",
       description:
-        "An interview for 7x7 about a Vilnius book club, reading practice, and community building.",
+        "Klishin tells 7x7 why he started a book club in Vilnius and what he enjoys about discussing books with other readers.",
     },
     fr: {
       title: "Pour moi, c’est d’abord une joie intérieure du dialogue",
       description:
-        "Entretien pour 7x7 sur un club de lecture à Vilnius, les pratiques de lecture et la vie en communauté.",
+        "Klishin explique à 7x7 pourquoi il a créé un club de lecture à Vilnius et ce qui lui plaît dans les échanges entre lecteurs.",
     },
     de: {
       title: "Für mich ist es vor allem eine innere Freude am Austausch",
       description:
-        "Interview für 7x7 über den Buchclub in Vilnius, Lesen und Gemeinschaft.",
+        "Klishin erzählt 7x7, warum er in Vilnius einen Lesekreis gegründet hat und was ihm am Austausch über Bücher gefällt.",
     },
     es: {
       title: "Para mí, ante todo, es una alegría interior del diálogo",
       description:
-        "Entrevista para 7x7 sobre un club de lectura en Vilna, la lectura y la comunidad.",
+        "Klishin cuenta a 7x7 por qué fundó un club de lectura en Vilna y qué le gusta de conversar con otros lectores.",
     },
   },
   "https://rss.com/podcasts/radiotochka/1449162/": {
@@ -99,22 +99,22 @@ const CONTENT_BY_URL = {
     en: {
       title: "Respect for the Host Country Is Not Self-Censorship",
       description:
-        "An interview on building emigrant media and speaking to new audiences without arrogance or noise.",
+        "Klishin talks to Holod about writing for recent arrivals while taking the concerns of local readers seriously.",
     },
     fr: {
       title: "Le respect du pays d’accueil n’est pas de l’autocensure",
       description:
-        "Entretien sur la création d’un média d’émigration et la manière de parler à un nouveau public sans arrogance ni bruit.",
+        "Klishin explique à Holod comment écrire pour les nouveaux arrivants en tenant compte du point de vue des habitants.",
     },
     de: {
       title: "Respekt vor dem Gastland ist keine Selbstzensur",
       description:
-        "Interview über den Aufbau eines Exilmediums und den Dialog mit einem neuen Publikum ohne Arroganz und ohne Lärm.",
+        "Im Gespräch mit Holod erklärt Klishin, wie eine Redaktion für Zugezogene schreibt und dabei die Sicht der Einheimischen berücksichtigt.",
     },
     es: {
       title: "El respeto al país de acogida no es autocensura",
       description:
-        "Entrevista sobre cómo construir un medio para emigrados y hablar con nuevas audiencias sin arrogancia ni ruido.",
+        "Klishin explica a Holod cómo escribir para los recién llegados sin perder de vista a los lectores locales.",
     },
   },
   "https://thefix.media/2022/08/22/russian-media-of-the-new-diaspora-a-look-at-three-projects/": {
@@ -143,22 +143,22 @@ const CONTENT_BY_URL = {
     en: {
       title: "Is There Life After Media",
       description:
-        "A discussion on careers after major newsrooms, new work formats, and professional transition.",
+        "What work can journalists do after leaving a large newsroom? Klishin discusses the choices he faced.",
     },
     fr: {
       title: "Y a-t-il une vie après les médias ?",
       description:
-        "Discussion sur la trajectoire après les grandes rédactions, les nouveaux formats de travail et la transition professionnelle.",
+        "Que faire après avoir quitté une grande rédaction ? Klishin évoque les choix qui se sont présentés à lui.",
     },
     de: {
       title: "Gibt es ein Leben nach den Medien?",
       description:
-        "Gespräch über die Zeit nach großen Redaktionen, neue Arbeitsformen und berufliche Neuorientierung.",
+        "Was kommt nach der Arbeit in einer großen Redaktion? Klishin spricht über seine beruflichen Entscheidungen.",
     },
     es: {
       title: "¿Hay vida después de los medios?",
       description:
-        "Conversación sobre la vida profesional después de grandes redacciones, nuevos formatos de trabajo y cambios de trayectoria.",
+        "¿Qué opciones tiene un periodista al salir de una gran redacción? Klishin repasa las decisiones que tomó.",
     },
   },
   "https://ambivert.club/ilya-klishin/": {
@@ -166,25 +166,25 @@ const CONTENT_BY_URL = {
       title:
         "From TV Rain Media Manager to Consulting Agency Founder: Ilia Klishin's Story",
       description:
-        "A long interview about professional trajectory, media, consulting, literature, and personal choices.",
+        "Klishin tells Ambivert Club how he went from running the TV Rain website to advising other newsrooms.",
     },
     fr: {
       title:
         "De responsable des médias chez TV Rain à fondateur d’agence : le parcours d’Ilia Klishin",
       description:
-        "Long entretien sur le parcours professionnel, les médias, le conseil, la littérature et les choix personnels.",
+        "Klishin raconte à Ambivert Club comment il est passé de la direction du site de TV Rain au conseil auprès des rédactions.",
     },
     de: {
       title:
         "Vom Medienmanager bei TV Rain zum Agenturgründer: die Geschichte von Ilia Klishin",
       description:
-        "Ausführliches Interview über Berufsweg, Medien, Beratung, Literatur und persönliche Entwicklung.",
+        "Klishin erzählt Ambivert Club, wie er von der Leitung der TV-Rain-Website zur Beratung anderer Redaktionen kam.",
     },
     es: {
       title:
         "De responsable de medios en TV Rain a fundador de una agencia: la trayectoria de Ilia Klishin",
       description:
-        "Entrevista extensa sobre trayectoria profesional, medios, consultoría, literatura y decisiones personales.",
+        "Klishin cuenta a Ambivert Club cómo pasó de dirigir la web de TV Rain a asesorar a otras redacciones.",
     },
   },
   "https://www.rferl.org/a/turning-a-newspaper-into-toilet-paper-business-daily-caught-up-in-putin-s-war-on-journalism/30588839.html": {
@@ -192,25 +192,25 @@ const CONTENT_BY_URL = {
       title:
         "Turning a Newspaper Into Toilet Paper: Business Daily Caught Up in Putin's War on Journalism",
       description:
-        "An English RFE/RL feature with my commentary on pressure against independent journalism.",
+        "Klishin comments on the pressure facing the newsroom of the Russian business daily Vedomosti.",
     },
     fr: {
       title:
         "Transformer un journal en papier toilette : un quotidien pris dans la guerre menée contre le journalisme",
       description:
-        "Article en anglais de RFE/RL avec mes commentaires sur la pression exercée contre le journalisme indépendant.",
+        "Klishin explique à RFE/RL les pressions exercées sur la rédaction du quotidien économique russe Vedomosti.",
     },
     de: {
       title:
         "Eine Zeitung in Toilettenpapier verwandeln: eine Wirtschaftszeitung im Krieg gegen den Journalismus",
       description:
-        "Englischer RFE/RL-Beitrag mit meinen Kommentaren zum Druck auf unabhängigen Journalismus.",
+        "Klishin spricht mit RFE/RL über den Druck auf die Redaktion der russischen Wirtschaftszeitung Wedomosti.",
     },
     es: {
       title:
         "Convertir un periódico en papel higiénico: un diario atrapado en la guerra contra el periodismo",
       description:
-        "Reportaje en inglés de RFE/RL con mis comentarios sobre la presión contra el periodismo independiente.",
+        "Klishin comenta para RFE/RL las presiones que sufrió la redacción del diario económico ruso Vedomosti.",
     },
   },
   "https://www.rferl.org/a/a-whole-new-ecosystem-independent-journalism-learns-to-survive-in-putin-s-toxic-russia/30489081.html": {
@@ -313,22 +313,22 @@ const CONTENT_BY_URL = {
     en: {
       title: "Russian Police Accused of Scare Tactics Against Protesters' Parents",
       description:
-        "An English Guardian report with my comments on protest mobilization and pressure on activists.",
+        "The Guardian spoke to Klishin about police visits to the parents of Russian protest organizers.",
     },
     fr: {
       title: "La police russe accusée d’intimider les parents de manifestants",
       description:
-        "Article en anglais du Guardian avec mes commentaires sur la mobilisation protestataire et la pression exercée sur les militants.",
+        "Le Guardian a interrogé Klishin sur les visites de la police aux parents des organisateurs des manifestations en Russie.",
     },
     de: {
       title: "Russische Polizei soll Eltern von Protestierenden eingeschüchtert haben",
       description:
-        "Englischer Guardian-Bericht mit meinen Kommentaren zu Protestmobilisierung und dem Druck auf Aktivisten.",
+        "The Guardian sprach mit Klishin über Polizeibesuche bei den Eltern von Protestorganisatoren in Russland.",
     },
     es: {
       title: "La policía rusa, acusada de intimidar a los padres de los manifestantes",
       description:
-        "Reporte en inglés de The Guardian con mis comentarios sobre la movilización y la presión contra activistas.",
+        "The Guardian habló con Klishin sobre las visitas de la policía a los padres de organizadores de protestas en Rusia.",
     },
   },
   "https://www.youtube.com/watch?v=S2UDLzb8KRA": {

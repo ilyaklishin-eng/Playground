@@ -370,24 +370,6 @@
         }
       }
 
-      .search-hero {
-        position: relative;
-        margin-top: 1.25rem;
-        border-top-color: color-mix(in srgb, var(--ink) 18%, transparent);
-        border-bottom-color: color-mix(in srgb, var(--accent-strong) 18%, transparent);
-        background:
-          linear-gradient(135deg, rgba(15, 78, 86, 0.1), transparent 44%),
-          linear-gradient(90deg, rgba(212, 198, 75, 0.16), transparent 32%);
-        padding: 1.6rem 0 1.6rem 1rem;
-      }
-
-      .search-hero::before {
-        content: "";
-        position: absolute;
-        inset: 0 auto 0 0;
-        width: 0.28rem;
-        background: linear-gradient(180deg, var(--accent), var(--signal), var(--accent-strong));
-      }
 
       .search-hero h1,
       .result-card h2 {
@@ -579,6 +561,8 @@
         "https://www.facebook.com/ilya.klishin",
         "https://t.me/vorewig",
         "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B8%D1%88%D0%B8%D0%BD,_%D0%98%D0%BB%D1%8C%D1%8F_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87",
+        "https://carnegieendowment.org/russia-eurasia/people/ilya-klishin",
+        "https://cepa.org/author/ilia-klishin/",
         "https://www.themoscowtimes.com/author/ilya-klishin",
         "https://www.vedomosti.ru/authors/ilya-klishin",
         "https://theins.ru/en/opinion/ilya-klishin",
@@ -694,7 +678,7 @@
       "breadcrumb": {
         "@id": "https://www.klishin.work/search/#breadcrumb"
       },
-      "dateModified": "2026-10-29T10:18:59.000Z"
+      "dateModified": "2026-12-11T19:58:11.000Z"
     }
   ]
 }
@@ -758,19 +742,47 @@
         <p class="search-hint" id="searchHint" aria-live="polite"></p>
       </section>
 
-      <p class="search-summary" id="searchSummary" aria-live="polite">Showing 12 latest published items. Search becomes interactive when the index is ready.</p>
+      <p class="search-summary" id="searchSummary" aria-live="polite">Showing 12 latest publications.</p>
       <section class="search-results" id="searchResults" aria-live="polite">
         <article class="result-card">
           <div class="result-head">
             <span class="result-badge">EN</span>
             <span class="result-badge">Post</span>
           </div>
-          <h2><a href="https://www.klishin.work/posts/en-154-ai-propaganda-russia-western-ai-systems.html">AI Propaganda: How Russia Influences the Answers of Western AI Systems</a></h2>
-          <p class="result-meta">Carnegie Politika • 2026-10-06 • digital propaganda</p>
-          <p class="result-summary">Russian influence campaigns target the sources AI systems retrieve, especially where reliable coverage is scarce.</p>
-          <p class="result-context">This piece places digital propaganda in a concrete editorial moment in 2026.</p>
+          <h2><a href="https://www.klishin.work/posts/en-157-the-firewall-of-the-russian-popular-mind.html">The Firewall of the Russian Popular Mind</a></h2>
+          <p class="result-meta">CEPA • 2026-12-09 • independent media</p>
+          <p class="result-summary">A woman in Saratov can now read Meduza and watch TV Rain thanks to a VPN her child set up. What would make her want to?</p>
+
           <p class="result-links">
-            <a href="https://www.klishin.work/posts/en-154-ai-propaganda-russia-western-ai-systems.html">Open card</a>
+            <a href="https://www.klishin.work/posts/en-157-the-firewall-of-the-russian-popular-mind.html">Open note</a>
+            <a href="https://cepa.org/article/the-firewall-of-the-russian-popular-mind/" rel="noreferrer noopener" target="_blank">Open original source</a>
+          </p>
+        </article>
+        <article class="result-card">
+          <div class="result-head">
+            <span class="result-badge">EN</span>
+            <span class="result-badge">Post</span>
+          </div>
+          <h2><a href="https://www.klishin.work/posts/en-156-bots-without-borders.html">Bots Without Borders: Russia’s Propaganda Machine Is an International Web</a></h2>
+          <p class="result-meta">Carnegie Politika • 2026-11-25 • digital propaganda</p>
+          <p class="result-summary">A client in Moscow can hire writers in one country and rent servers in another. Klishin follows the chain of contractors behind Russian influence campaigns and asks what happens when one link goes offline.</p>
+
+          <p class="result-links">
+            <a href="https://www.klishin.work/posts/en-156-bots-without-borders.html">Open note</a>
+            <a href="https://carnegieendowment.org/ru/russia-eurasia/politika/2026/11/russia-bot-farms-structure" rel="noreferrer noopener" target="_blank">Open original source</a>
+          </p>
+        </article>
+        <article class="result-card">
+          <div class="result-head">
+            <span class="result-badge">EN</span>
+            <span class="result-badge">Post</span>
+          </div>
+          <h2><a href="https://www.klishin.work/posts/en-154-ai-propaganda-russia-western-ai-systems.html">In the Kremlin’s AI Propaganda Blitz, the Noise Is the Signal</a></h2>
+          <p class="result-meta">Carnegie Politika • 2026-10-06 • digital propaganda</p>
+          <p class="result-summary">How can a chatbot repeat a false claim without anyone changing its training data? A search for a poorly covered topic may return several versions of a story planted by the same network.</p>
+
+          <p class="result-links">
+            <a href="https://www.klishin.work/posts/en-154-ai-propaganda-russia-western-ai-systems.html">Open note</a>
             <a href="https://carnegieendowment.org/ru/russia-eurasia/politika/2026/10/russia-AI-political-influence" rel="noreferrer noopener" target="_blank">Open original source</a>
           </p>
         </article>
@@ -781,10 +793,10 @@
           </div>
           <h2><a href="https://www.klishin.work/posts/en-155-vanishing-archives-russias-alternative-futures.html">Vanishing Archives of Russia’s Alternative Futures</a></h2>
           <p class="result-meta">The Russia File / Kennan Institute • 2026-09-30 • independent media</p>
-          <p class="result-summary">The disappearance of independent Russian media archives erases evidence of political alternatives as well as reporting. RIMA’s preservation work challenges that loss, while AI systems risk turning an incomplete surviving record into a seemingly comprehensive account of Russia’s past.</p>
-          <p class="result-context">It connects independent media with the original text published by The Russia File / Kennan Institute.</p>
+          <p class="result-summary">In April 2026, readers could search the old NTV website again, including its own account of the 2001 takeover. What disappears from Russia’s history when the only surviving account belongs to the new owners?</p>
+
           <p class="result-links">
-            <a href="https://www.klishin.work/posts/en-155-vanishing-archives-russias-alternative-futures.html">Open card</a>
+            <a href="https://www.klishin.work/posts/en-155-vanishing-archives-russias-alternative-futures.html">Open note</a>
             <a href="https://www.kennaninstitute.org/articles/vanishing-archives" rel="noreferrer noopener" target="_blank">Open original source</a>
           </p>
         </article>
@@ -795,7 +807,7 @@
           </div>
           <h2><a href="https://www.youtube.com/watch?v=Bx8Mv4fW2XI" target="_blank" rel="noopener noreferrer">Who to Trust? With Ilia Klishin: Debunking Myths About Lithuania and a Guide to Emigration</a></h2>
           <p class="result-meta">YouTube • September 23, 2025 • Interviews and conversations</p>
-          <p class="result-summary">A conversation about myths around Lithuania, migrant adaptation, and the information environment.</p>
+          <p class="result-summary">Klishin talks about moving to Lithuania and the gap between what new arrivals hear about the country and what they find there.</p>
 
           <p class="result-links">
             <a href="https://www.youtube.com/watch?v=Bx8Mv4fW2XI" target="_blank" rel="noopener noreferrer">Open material</a>
@@ -809,7 +821,7 @@
           </div>
           <h2><a href="https://podcasts.apple.com/ru/podcast/%D1%82%D0%B2%D0%BE%D1%8F-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0/id1659621302" target="_blank" rel="noopener noreferrer">Nabokov&#39;s Mashenka: Emigration, Awkwardness, and Cultural Language</a></h2>
           <p class="result-meta">Apple Podcasts • September 8, 2025 • Interviews and conversations</p>
-          <p class="result-summary">An episode of the Tvoya Zakladka podcast about Nabokov, emigration, and cultural optics.</p>
+          <p class="result-summary">In the podcast Tvoya Zakladka, Klishin discusses life in exile through Vladimir Nabokov’s first novel, Mashenka.</p>
 
           <p class="result-links">
             <a href="https://podcasts.apple.com/ru/podcast/%D1%82%D0%B2%D0%BE%D1%8F-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0/id1659621302" target="_blank" rel="noopener noreferrer">Open material</a>
@@ -823,7 +835,7 @@
           </div>
           <h2><a href="https://semnasem.org/news/2024/10/01/ilya-klishin-o-tom-pochemu-delaet-knizhnyj-klub-v-vilnyuse" target="_blank" rel="noopener noreferrer">For Me, Above All, It Is the Inner Joy of Conversation</a></h2>
           <p class="result-meta">7x7 • October 1, 2024 • Interviews and conversations</p>
-          <p class="result-summary">An interview for 7x7 about a Vilnius book club, reading practice, and community building.</p>
+          <p class="result-summary">Klishin tells 7x7 why he started a book club in Vilnius and what he enjoys about discussing books with other readers.</p>
 
           <p class="result-links">
             <a href="https://semnasem.org/news/2024/10/01/ilya-klishin-o-tom-pochemu-delaet-knizhnyj-klub-v-vilnyuse" target="_blank" rel="noopener noreferrer">Open material</a>
@@ -851,7 +863,7 @@
           </div>
           <h2><a href="https://holod.media/2023/07/13/klishin-interview/" target="_blank" rel="noopener noreferrer">Respect for the Host Country Is Not Self-Censorship</a></h2>
           <p class="result-meta">Holod • July 13, 2023 • Interviews and conversations</p>
-          <p class="result-summary">An interview on building emigrant media and speaking to new audiences without arrogance or noise.</p>
+          <p class="result-summary">Klishin talks to Holod about writing for recent arrivals while taking the concerns of local readers seriously.</p>
 
           <p class="result-links">
             <a href="https://holod.media/2023/07/13/klishin-interview/" target="_blank" rel="noopener noreferrer">Open material</a>
@@ -877,12 +889,12 @@
             <span class="result-badge">EN</span>
             <span class="result-badge">Post</span>
           </div>
-          <h2><a href="https://www.klishin.work/posts/en-001-putin-macron-talks-and-the-russia-expertise-gap.html">Putin-Macron talks and the Russia expertise gap</a></h2>
+          <h2><a href="https://www.klishin.work/posts/en-001-putin-macron-talks-and-the-russia-expertise-gap.html">Putin-Macron Talks Highlight Gap in Russia Expertise</a></h2>
           <p class="result-meta">The Moscow Times • 2022-02-14 • media analysis</p>
-          <p class="result-summary">A small factual mistake in coverage of the Putin-Macron meeting exposed a larger expertise gap in foreign commentary on Russia. Minor errors can reveal a shallow analytical frame when they harden into repeated claims.</p>
-          <p class="result-context">It connects media analysis with the original text published by The Moscow Times.</p>
+          <p class="result-summary">What did Vladimir Putin mean when he quoted a crude rhyme at a press conference with Emmanuel Macron? Klishin follows a mistaken attribution through the foreign coverage of the talks.</p>
+
           <p class="result-links">
-            <a href="https://www.klishin.work/posts/en-001-putin-macron-talks-and-the-russia-expertise-gap.html">Open card</a>
+            <a href="https://www.klishin.work/posts/en-001-putin-macron-talks-and-the-russia-expertise-gap.html">Open note</a>
             <a href="https://www.themoscowtimes.com/2022/02/14/putin-macron-talks-highlight-gap-in-russia-expertise-a76375" rel="noreferrer noopener" target="_blank">Open original source</a>
           </p>
         </article>
@@ -891,41 +903,13 @@
             <span class="result-badge">EN</span>
             <span class="result-badge">Post</span>
           </div>
-          <h2><a href="https://www.klishin.work/posts/en-002-mass-protests-lessons-from-a-decade.html">Mass protests: lessons from a decade</a></h2>
+          <h2><a href="https://www.klishin.work/posts/en-002-mass-protests-lessons-from-a-decade.html">Russia’s Mass Protests 10 Years On: Finding Hope in Defeat</a></h2>
           <p class="result-meta">The Moscow Times • 2021-12-10 • civic protests</p>
-          <p class="result-summary">Ten years after Bolotnaya, the 2011 protest wave looks like political learning rather than simple defeat. A generation that entered the streets naively left with a clearer understanding of the state, repression, and civic action.</p>
-          <p class="result-context">It offers a concise entry point into the debate around civic protests.</p>
+          <p class="result-summary">What did the protesters of December 2011 learn to do together? Ten years later, Klishin looks back on what survived the dispersal of the crowds and the criminal cases that followed.</p>
+
           <p class="result-links">
-            <a href="https://www.klishin.work/posts/en-002-mass-protests-lessons-from-a-decade.html">Open card</a>
+            <a href="https://www.klishin.work/posts/en-002-mass-protests-lessons-from-a-decade.html">Open note</a>
             <a href="https://www.themoscowtimes.com/2021/12/10/russias-mass-protests-10-years-on-finding-hope-in-apparent-defeat-a75781" rel="noreferrer noopener" target="_blank">Open original source</a>
-          </p>
-        </article>
-        <article class="result-card">
-          <div class="result-head">
-            <span class="result-badge">EN</span>
-            <span class="result-badge">Post</span>
-          </div>
-          <h2><a href="https://www.klishin.work/posts/en-019-commentary-on-pressure-against-independent-media-institutions.html">The Kremlin Is Coming for Media One by One — and Society Is Helpless to Stop It</a></h2>
-          <p class="result-meta">The Moscow Times • 2021-08-24 • media freedom</p>
-          <p class="result-summary">Pressure against independent media often works through accumulation rather than a single ban. Legal risk, economic pressure, isolation, and exhaustion weaken outlets before formal censorship completes the process.</p>
-          <p class="result-context">This piece places media freedom in a concrete editorial moment in 2021.</p>
-          <p class="result-links">
-            <a href="https://www.klishin.work/posts/en-019-commentary-on-pressure-against-independent-media-institutions.html">Open card</a>
-            <a href="https://www.themoscowtimes.com/2021/08/24/the-kremlin-is-coming-for-media-one-by-one-and-society-is-helpless-to-stop-it-a74879" rel="noreferrer noopener" target="_blank">Open original source</a>
-          </p>
-        </article>
-        <article class="result-card">
-          <div class="result-head">
-            <span class="result-badge">EN</span>
-            <span class="result-badge">Post</span>
-          </div>
-          <h2><a href="https://www.klishin.work/posts/en-023-the-magic-mirror-of-russian-public-opinion.html">The Magic Mirror of Russian Public Opinion</a></h2>
-          <p class="result-meta">The Moscow Times • 2021-07-12 • public opinion</p>
-          <p class="result-summary">After VkusVill published and then deleted its story about two women hoping to marry, both supporters and opponents rushed to speak in the name of “public opinion.”</p>
-          <p class="result-context">It connects public opinion with the original text published by The Moscow Times.</p>
-          <p class="result-links">
-            <a href="https://www.klishin.work/posts/en-023-the-magic-mirror-of-russian-public-opinion.html">Open card</a>
-            <a href="https://www.themoscowtimes.com/2021/07/12/the-magic-mirror-of-public-opinion-a74492" rel="noreferrer noopener" target="_blank">Open original source</a>
           </p>
         </article>
       </section></main><footer class="footer">
@@ -936,6 +920,6 @@
         <a href="/contact/">Contact</a>
       </nav>
     </footer>
-    <script type="module" src="/search/search.1b8083c77b.js"></script>
+    <script type="module" src="/search/search.75fb30710e.js"></script>
   </body>
 </html>

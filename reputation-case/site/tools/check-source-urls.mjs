@@ -88,12 +88,14 @@ const buildReferenceMap = async () => {
   const digests = await readDigests();
   for (const item of digests) {
     if (!isPublishedStatus(item?.status)) continue;
-    addRef(item?.url, {
+    const ref = {
       kind: "digest",
       id: String(item?.id || ""),
       title: String(item?.title || ""),
       source: String(item?.source || ""),
-    });
+    };
+    addRef(item.url, ref);
+    addRef(item.translation?.url, {...ref, kind: "translation"});
   }
 
   const interviews = await readInterviews();
