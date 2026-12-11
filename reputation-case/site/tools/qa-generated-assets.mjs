@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import { TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
 import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { LOCAL_PAGES, SITE_CLUSTERS, PRACTICE_KEYS, sectionUrl } from "./site-languages.mjs";
 import path from "node:path";
 import { execFile as execFileCallback } from "node:child_process";
 import { promisify } from "node:util";
@@ -53,6 +54,7 @@ const SOCIAL_OG_IMAGE_BY_TYPE = {
   cases: `${DOMAIN}${FIXED_IMAGE_PUBLIC_DIR}/og-cases-fallback.jpg`,
 };
 const STATIC_SOCIAL_IMAGE_POLICY = new Map([
+  ...Array.from(LOCAL_PAGES, ([file, { key }]) => [file, key === "bio" ? "bio" : "default"]),
   ...Array.from(TOPIC_PAGES.keys(), (file) => [file, "selected"]),
   ...Array.from(PROFESSIONAL_PAGES.keys(), (file) => [file, "default"]),
   ["index.html", "default"],
@@ -85,6 +87,7 @@ const FINGERPRINTED_ASSET_SOURCES = [
   "styles.css",
   "home/home.css",
   "professional.css",
+  "languages.css",
   "app.js",
   "bio/bio.css",
   "cases/cases.css",
@@ -212,58 +215,6 @@ const SEARCH_DATASET_BLOCKLIST_RE =
 const SEARCH_DRAFT_MARKER_RE =
   /\b(draft|draft archive|working draft|source registry|digest dataset|rss feed|sitemap|machine-facing|utility endpoint)\b/i;
 
-const MULTILINGUAL_CLUSTERS = [
-  {
-    name: "home",
-    pages: {
-      en: "index.html",
-      fr: "fr/index.html",
-      de: "de/index.html",
-      es: "es/index.html",
-    },
-    xDefault: "index.html",
-  },
-  {
-    name: "bio",
-    pages: {
-      en: "bio/index.html",
-      fr: "bio/fr/index.html",
-      de: "bio/de/index.html",
-      es: "bio/es/index.html",
-    },
-    xDefault: "bio/index.html",
-  },
-  {
-    name: "cases",
-    pages: {
-      en: "cases/index.html",
-      fr: "cases/fr/index.html",
-      de: "cases/de/index.html",
-      es: "cases/es/index.html",
-    },
-    xDefault: "cases/index.html",
-  },
-  {
-    name: "insights",
-    pages: {
-      en: "insights/index.html",
-      fr: "insights/fr/index.html",
-      de: "insights/de/index.html",
-      es: "insights/es/index.html",
-    },
-    xDefault: "insights/index.html",
-  },
-  {
-    name: "interviews",
-    pages: {
-      en: "interviews/index.html",
-      fr: "interviews/fr/index.html",
-      de: "interviews/de/index.html",
-      es: "interviews/es/index.html",
-    },
-    xDefault: "interviews/index.html",
-  },
-];
 
 const parseArgs = (argv) => {
   const opts = {
@@ -1032,15 +983,42 @@ const checkRss = async (entryCount, issues) => {
 
 const checkProfessionalPages = async (issues) => {
   const home = await fs.readFile(path.join(SITE_DIR, "index.html"), "utf8");
+  const { items } = JSON.parse(await fs.readFile(path.join(SITE_DIR, "data/public-digests.json"), "utf8"));
+  const publications = new Map();
+  for (const item of items) {
+    if (item.role !== CONTENT_ROLE.AUTHORED || item.language !== "EN") continue;
+    publications.set(item.source_url, [item.sourcePublishedAt || item.date, item.sourceLanguage]);
+    if (item.translation) publications.set(item.translation.url, [item.translation.date, item.translation.language]);
+  }
   for (const [file, page] of PROFESSIONAL_PAGES) {
     const html = await fs.readFile(path.join(SITE_DIR, file), "utf8");
     const canonical = canonicalUrl(file);
     const nodes = flattenJsonLdNodes(extractJsonLdObjects(html));
-    const hasPage = nodes.some((node) => hasSchemaType(node, "WebPage") && node.url === canonical);
-    if (!hasPage || !home.includes(`href="${new URL(canonical).pathname}"`) ||
+    const webPage = nodes.find((node) => hasSchemaType(node, "WebPage") && node.url === canonical);
+    if (!webPage || !home.includes(`href="${new URL(canonical).pathname}"`) ||
         !html.includes('href="/contact/"') || !html.includes(`<h1>${page.title}</h1>`) ||
+        !html.includes(`href="mailto:ilyaklishin@gmail.com?subject=${encodeURIComponent(page.subject)}"`) ||
+        webPage.hasPart?.length !== page.sections.length ||
         page.sections.some(({ id }) => !html.includes(`<section id="${id}">`))) {
       pushError(issues, "professional.page", "Missing professional page, heading, section or link: " + file);
+      continue;
+    }
+    for (const [i, section] of page.sections.entries()) {
+      const part = webPage.hasPart[i];
+      const service = part.mainEntity;
+      if (part.url !== canonical + "#" + section.id || part.name !== section.heading ||
+          (section.service ? service?.provider?.["@id"] !== PERSON_ID || service?.serviceType !== section.service : service)) {
+        pushError(issues, "professional.section", "Section or service mismatch: " + part.url);
+      }
+      const expected = section.links.map(([, url]) => url).filter((url) => publications.has(url));
+      const citations = part.citation || [];
+      if (citations.length !== expected.length || citations.some((citation, index) => {
+        const [date, lang] = publications.get(citation.url) || [];
+        return citation.url !== expected[index] || citation.author?.["@id"] !== PERSON_ID ||
+          citation.datePublished !== date || citation.inLanguage !== lang || !html.includes(`href="${citation.url}"`);
+      })) {
+        pushError(issues, "professional.citations", "Authorship, edition or citation mismatch: " + part.url);
+      }
     }
   }
 };
@@ -1453,7 +1431,7 @@ const checkHtmlSeoSemantics = async (items, issues) => {
     }
   }
 
-  for (const cluster of MULTILINGUAL_CLUSTERS) {
+  for (const cluster of SITE_CLUSTERS) {
     const expected = {
       ...Object.fromEntries(
         Object.entries(cluster.pages).map(([lang, section]) => [lang, canonicalUrl(section)])
@@ -1466,7 +1444,43 @@ const checkHtmlSeoSemantics = async (items, issues) => {
       const htmlPath = path.join(SITE_DIR, section);
       const rel = section;
       const html = await fs.readFile(htmlPath, "utf8");
+      if (!html.includes(`<html lang="${lang}"`) || extractCanonical(html) !== expected[lang]) {
+        pushError(issues, "html.locale", "Wrong language or canonical: " + section);
+      }
       const links = extractHreflangLinks(html);
+      if (links.length !== requiredLangs.length) {
+        pushError(issues, "html.locale.count", "Duplicate or unexpected alternates: " + section);
+      }
+      if (LOCAL_PAGES.has(section)) {
+        const nav = html.match(/<nav class="site-lang-switch"[^>]*>([\s\S]*?)<\/nav>/)?.[1] || "";
+        const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || "";
+        const nodes = flattenJsonLdNodes(extractJsonLdObjects(html));
+        const page = nodes.find(n => n.url === expected[lang] && n.inLanguage === lang);
+        if (!page || !main || Object.values(cluster.pages).some(file =>
+          !nav.includes(`href="/${file.replace(/index\.html$/, "")}"`))) {
+          pushError(issues, "html.locale.navigation", "Missing local page schema, content or language link: " + section);
+        }
+        if (/<h[1-3]\b[^>]*>\s*<\/h[1-3]>|\b(?:undefined|NaN)\b|\[object Object\]/i.test(main)) {
+          pushError(issues, "html.locale.text", "Empty heading or missing translation: " + section);
+        }
+        if (PRACTICE_KEYS.includes(cluster.name)) {
+          const source = PROFESSIONAL_PAGES.get(cluster.pages.en);
+          const parts = page?.hasPart || [];
+          if (parts.length !== source.sections.length || source.sections.some(({ id, service }, i) =>
+            !main.includes(`id="${id}"`) || parts[i]?.url !== expected[lang] + "#" + id ||
+            (service && parts[i]?.mainEntity?.provider?.["@id"] !== PERSON_ID)) ||
+            !main.includes('href="mailto:') || !main.includes(`href="${sectionUrl("contact", lang)}"`)) {
+            pushError(issues, "professional.locale", "Missing section, service or contact: " + section);
+          }
+          if (cluster.name === "research") {
+            const works = parts.flatMap(part => part.citation || []);
+            if (new Set(works.map(work => work.url)).size !== 6 ||
+                works.some(work => work.author?.["@id"] !== PERSON_ID || !main.includes(`href="${work.url}"`))) {
+              pushError(issues, "professional.reading", "Expected six linked authored works: " + section);
+            }
+          }
+        }
+      }
       const map = new Map(links.map((link) => [link.hreflang, link.href]));
 
       for (const hreflang of requiredLangs) {

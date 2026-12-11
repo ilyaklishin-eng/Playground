@@ -77,7 +77,8 @@
       "worksFor": {
         "@type": "Organization",
         "name": "KF Agency",
-        "url": "https://kf.agency/"
+        "url": "https://kf.agency/",
+        "@id": "https://kf.agency/"
       },
       "affiliation": [
         {
@@ -88,7 +89,8 @@
           "affiliation": {
             "@type": "Organization",
             "name": "TV Rain / Dozhd",
-            "url": "https://tvrain.tv/"
+            "url": "https://tvrain.tv/",
+            "@id": "https://tvrain.tv/"
           }
         },
         {
@@ -99,23 +101,33 @@
           "affiliation": {
             "@type": "Organization",
             "name": "RTVI",
-            "url": "https://rtvi.com/"
+            "url": "https://rtvi.com/",
+            "@id": "https://rtvi.com/"
           }
         },
         {
           "@type": "Organization",
           "name": "KF Agency",
-          "url": "https://kf.agency/"
+          "url": "https://kf.agency/",
+          "@id": "https://kf.agency/",
+          "founder": {
+            "@id": "https://www.klishin.work/#person"
+          }
         },
         {
           "@type": "Organization",
           "name": "Volna",
-          "url": "https://linktr.ee/volnamedia"
+          "url": "https://linktr.ee/volnamedia",
+          "@id": "https://linktr.ee/volnamedia",
+          "founder": {
+            "@id": "https://www.klishin.work/#person"
+          }
         },
         {
           "@type": "Organization",
           "name": "ReadMe.txt",
-          "url": "https://t.me/bookswithklishin"
+          "url": "https://t.me/bookswithklishin",
+          "@id": "https://t.me/bookswithklishin"
         }
       ],
       "alumniOf": {
@@ -136,7 +148,10 @@
         "https://www.vedomosti.ru/authors/ilya-klishin",
         "https://theins.press/en/opinions/ilya-klishin",
         "https://snob.ru/profile/28206/about/"
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://www.klishin.work/bio/#profilepage"
+      }
     },
     {
       "@type": "Organization",
@@ -156,7 +171,20 @@
         "en",
         "fr",
         "de",
-        "es"
+        "es",
+        "lt",
+        "pl",
+        "uk",
+        "it",
+        "pt",
+        "nl",
+        "sv",
+        "fi",
+        "ar",
+        "ru",
+        "ja",
+        "zh",
+        "ko"
       ],
       "publisher": {
         "@id": "https://www.klishin.work/#organization"
@@ -265,9 +293,9 @@
   ]
 }
     </script>
-    <link rel="preload" as="style" href="/bio/bio.e15a40c3cf.css" data-route-preload />
+    <link rel="preload" as="style" href="/bio/bio.0a41586e81.css" data-route-preload />
     <link rel="preload" as="image" href="/assets/images/portrait.jpeg?v=ef01ec3676" fetchpriority="high" data-lcp-preload />
-    <link rel="stylesheet" href="/bio/bio.e15a40c3cf.css" />
+    <link rel="stylesheet" href="/bio/bio.0a41586e81.css" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:image:type" content="image/jpeg" />
@@ -280,7 +308,21 @@
     <link rel="alternate" hreflang="fr" href="https://www.klishin.work/bio/fr/" />
     <link rel="alternate" hreflang="de" href="https://www.klishin.work/bio/de/" />
     <link rel="alternate" hreflang="es" href="https://www.klishin.work/bio/es/" />
+    <link rel="alternate" hreflang="lt" href="https://www.klishin.work/bio/lt/" />
+    <link rel="alternate" hreflang="pl" href="https://www.klishin.work/bio/pl/" />
+    <link rel="alternate" hreflang="uk" href="https://www.klishin.work/bio/uk/" />
+    <link rel="alternate" hreflang="it" href="https://www.klishin.work/bio/it/" />
+    <link rel="alternate" hreflang="pt" href="https://www.klishin.work/bio/pt/" />
+    <link rel="alternate" hreflang="nl" href="https://www.klishin.work/bio/nl/" />
+    <link rel="alternate" hreflang="sv" href="https://www.klishin.work/bio/sv/" />
+    <link rel="alternate" hreflang="fi" href="https://www.klishin.work/bio/fi/" />
+    <link rel="alternate" hreflang="ar" href="https://www.klishin.work/bio/ar/" />
+    <link rel="alternate" hreflang="ru" href="https://www.klishin.work/bio/ru/" />
+    <link rel="alternate" hreflang="ja" href="https://www.klishin.work/bio/ja/" />
+    <link rel="alternate" hreflang="zh" href="https://www.klishin.work/bio/zh/" />
+    <link rel="alternate" hreflang="ko" href="https://www.klishin.work/bio/ko/" />
     <link rel="alternate" hreflang="x-default" href="https://www.klishin.work/bio/" />
+      <link data-languages rel="stylesheet" href="/languages.5ec8220a9e.css" />
       <link data-editorial-identity rel="preload" href="/assets/fonts/bricolage-grotesque-v1.ttf" as="font" type="font/ttf" crossorigin />
     <link data-editorial-identity rel="preload" href="/assets/fonts/onest-v1.ttf" as="font" type="font/ttf" crossorigin />
     <link data-editorial-identity rel="stylesheet" href="/identity.4fce036ce6.css" />
@@ -300,23 +342,37 @@
         <a href="/bio/fr/">FR</a>
         <a href="/bio/de/">DE</a>
         <a href="/bio/es/">ES</a>
+        <button class="more-languages" type="button" popovertarget="language-list">More</button>
+        <div id="language-list" popover><a lang="lt" dir="auto" href="/bio/lt/">Lietuvių</a>
+          <a lang="pl" dir="auto" href="/bio/pl/">Polski</a>
+          <a lang="uk" dir="auto" href="/bio/uk/">Українська</a>
+          <a lang="it" dir="auto" href="/bio/it/">Italiano</a>
+          <a lang="pt" dir="auto" href="/bio/pt/">Português</a>
+          <a lang="nl" dir="auto" href="/bio/nl/">Nederlands</a>
+          <a lang="sv" dir="auto" href="/bio/sv/">Svenska</a>
+          <a lang="fi" dir="auto" href="/bio/fi/">Suomi</a>
+          <a lang="ar" dir="auto" href="/bio/ar/">العربية</a>
+          <a lang="ru" dir="auto" href="/bio/ru/">Русский</a>
+          <a lang="ja" dir="auto" href="/bio/ja/">日本語</a>
+          <a lang="zh" dir="auto" href="/bio/zh/">繁體中文</a>
+          <a lang="ko" dir="auto" href="/bio/ko/">한국어</a></div>
       </nav>
     </header>
 <main class="bio-page">
       <section class="hero">
         <p class="eyebrow">Biography</p>
         <h1>Ilia Klishin</h1>
-        <p class="alias-note">Also published as Ilya Klishin. Ilia and Ilya are two transliterations of Илья.</p>
+        <p class="alias-note">Also published as Ilya Klishin. Ilia and Ilya are two transliterations of Илья. In Russian: Илья Клишин.</p>
         <p class="lead">
-          Ilia Klishin began his career as a journalist in 2006. Over the past 20 years, he has led two digital newsrooms and co-founded a communications agency and a local news network spanning seven countries. He now works as an editor-in-chief and media strategist in Vilnius.
+          Ilia Klishin is an editor-in-chief and media strategist based in Vilnius. He began his career in journalism in 2006. Over the past 20 years, he has led two digital newsrooms and co-founded KF Agency and Volna, a local news network in seven countries.
         </p>
         <p class="lead">
           His essays for Carnegie Politika, the Kennan Institute and the Center for European Policy Analysis (CEPA) explore how people decide which sources to trust, from the news they watch to the answers they get from AI.
         </p>
         <p class="lead">
-          He welcomes enquiries about editorial leadership, <a href="/consulting/">consulting</a>, <a href="/research/">visiting fellowships</a> and <a href="/speaking/">guest lectures</a>.
+          He welcomes enquiries about editorial leadership, <a href="/consulting/">consulting</a>, <a href="/research/#fellowship">visiting fellowships</a> and <a href="/speaking/">guest lectures</a>.
         </p>
-        <p class="meta-line">Vilnius, Lithuania · Born: 1987 · <a href="/contact/">Contact</a></p>
+        <p class="meta-line">Vilnius, Lithuania · Born: 1987 · <a href="#short-bios">Short biographies</a> · <a href="/contact/">Contact</a></p>
         <div class="lang-links" aria-label="Biography languages">
           <a class="active" href="/bio/">EN</a>
           <a href="/bio/fr/">FR</a>
@@ -360,7 +416,7 @@
 
           <h3>Research and analysis</h3>
           <p>
-            Klishin writes about <a href="/russian-digital-propaganda/">Russian digital propaganda</a>, <a href="/russian-politics/">politics and protest</a>, and <a href="/independent-media/">independent journalism in Russia</a>. His work on <a href="/exile-media/">media in exile</a> looks at how newsrooms abroad reach readers inside Russia.
+            When an AI answer cites ten websites, how many reporters actually checked the story? Klishin’s <a href="/research/#fellowship">proposed study</a> would trace citations across languages. His published work covers <a href="/russian-digital-propaganda/">Russian digital propaganda</a>, <a href="/russian-politics/">politics and protest</a>, <a href="/independent-media/">independent journalism in Russia</a> and <a href="/exile-media/">media in exile</a>.
           </p>
 
           <h3>Selected projects</h3>
@@ -491,7 +547,7 @@
             </ul>
           </details>
 
-          <h3>Education and languages</h3>
+          <h3>Education</h3>
           <p>
             Klishin studied international relations at MGIMO. He also studied in the United States and Greece.
           </p>
@@ -499,6 +555,22 @@
           <h3>Personal</h3>
           <p>Klishin lives in Vilnius. Alongside journalism and consulting, he writes about literature and organizes reading communities.</p>
         </article>
+      </section>
+
+      <section class="refs-card" id="short-bios">
+        <h2>Short biographies</h2>
+        <details class="portfolio-block" id="bio-executive">
+          <summary>Editorial leadership</summary>
+          <p>Ilia Klishin is an editor-in-chief and media strategist based in Vilnius. He was editor-in-chief of the website of TV Rain, an independent news channel. As digital director of the international broadcaster RTVI, he worked with colleagues in Moscow and New York to build a digital newsroom for its relaunch. He co-founded KF Agency and Volna, a local news network in seven countries. As Volna’s editor-in-chief, he sets a common editorial direction while local editors choose the stories their readers need.</p>
+        </details>
+        <details class="portfolio-block" id="bio-academic">
+          <summary>University programmes and lectures</summary>
+          <p>Ilia Klishin is an editor and writer based in Vilnius. His essays for Carnegie Politika, the Kennan Institute and the Center for European Policy Analysis examine how people decide which news sources to trust. He is interested in what happens when an AI assistant cites several outlets that all relied on a single report. He has mentored editors and co-founded a free journalism school in Vilnius, where a group of students went on to start their own publication.</p>
+        </details>
+        <details class="portfolio-block" id="bio-consulting">
+          <summary>Consulting and advisory work</summary>
+          <p>Ilia Klishin helps publishers, businesses and nonprofits decide whether to start a publication and how to reach its first readers. He co-founded KF Agency, which has worked with nearly 100 clients. Its team audited communications for Greenpeace Russia, advised the Stockholm School of Economics and helped JUNG Central Asia launch a design magazine in Kazakhstan. Klishin draws on 20 years in journalism, including leadership roles at two digital newsrooms.</p>
+        </details>
       </section>
 
       <section class="contact-card" id="contact">
@@ -524,7 +596,7 @@
 
       <section class="refs-card">
         <h2>External profiles</h2>
-        <p>Public profiles and author pages with identity, authorship, and professional timeline context.</p>
+        <p>Carnegie Politika and the Kennan Institute publish his work under Ilya Klishin. CEPA uses Ilia Klishin.</p>
 
         <h3>Identity and public profiles</h3>
         <ul>
@@ -537,7 +609,8 @@
               >Wikipedia (RU)</a
             >
           </li>
-          <li><a href="https://www.ted.com/tedx/events/3947" rel="noopener noreferrer" target="_blank">TEDx speaker profile</a></li>
+          <li><a href="https://www.wikidata.org/wiki/Q21640264" rel="noopener noreferrer" target="_blank">Wikidata: Ilya Klishin</a></li>
+          <li><a href="https://www.ted.com/tedx/events/3947" rel="noopener noreferrer" target="_blank">TEDx event page</a></li>
         </ul>
 
         <h3>Author pages and publication references</h3>
@@ -545,8 +618,8 @@
           <li><a href="https://www.theguardian.com/world/2015/jun/08/30-under-30-moscows-young-power-list" rel="noreferrer" target="_blank">The Guardian / New East: Moscow’s young power list (2015)</a></li>
           <li><a href="https://www.themoscowtimes.com/authors/ilya-klishin" rel="me noopener noreferrer" target="_blank">The Moscow Times author profile</a></li>
           <li><a href="https://www.vedomosti.ru/authors/ilya-klishin" rel="me noopener noreferrer" target="_blank">Vedomosti author profile</a></li>
-          <li><a href="https://carnegieendowment.org/russia-eurasia/people/ilya-klishin" rel="me noopener noreferrer" target="_blank">Carnegie Politika author profile</a></li>
-          <li><a href="https://cepa.org/author/ilia-klishin/" rel="me noopener noreferrer" target="_blank">CEPA author profile</a></li>
+          <li><a href="https://carnegieendowment.org/russia-eurasia/people/ilya-klishin" rel="me noopener noreferrer" target="_blank">Carnegie Politika: Ilya Klishin</a></li>
+          <li><a href="https://cepa.org/author/ilia-klishin/" rel="me noopener noreferrer" target="_blank">CEPA: Ilia Klishin</a></li>
           <li><a href="https://www.delfi.lt/ru/temy/sila-faktov/" hreflang="ru" rel="noopener noreferrer" target="_blank">Delfi: Sila faktov (in Russian)</a></li>
           <li><a href="https://theins.press/en/opinions/ilya-klishin" rel="me noopener noreferrer" target="_blank">The Insider author profile</a></li>
           <li><a href="https://www.kennaninstitute.org/articles/vanishing-archives" rel="noopener noreferrer" target="_blank">The Russia File, Kennan Institute: Vanishing Archives of Russia’s Alternative Futures</a></li>

@@ -1,0 +1,107 @@
+/* The language list lives in the top layer, outside the scrolling nav. */
+.site-lang-switch .more-languages {
+  min-height: 44px;
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  font: 600 12px/1.25 var(--font-sans);
+}
+.more-languages::after {
+  content: "";
+  display: inline-block;
+  margin-inline-start: 7px;
+  width: 5px;
+  height: 5px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.site-lang-switch .current-language,
+.site-lang-switch .more-languages:hover,
+.site-lang-switch:has(:popover-open) .more-languages { color: var(--blue); }
+#language-list {
+  position: fixed;
+  inset: auto;
+  inset-block-start: 62px;
+  inset-inline-end: max(14px, (100% - 1120px) / 2);
+  width: min(312px, 94vw);
+  max-height: calc(100dvh - 106px);
+  overflow: auto;
+  margin: 0;
+  padding: 12px 16px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 0;
+}
+.home-page #language-list { inset-block-start: 82px; inset-inline-end: max(28px, (100% - 1320px) / 2); }
+#language-list:popover-open { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 10px; }
+#language-list a {
+  display: flex;
+  padding: 0 8px;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 15px;
+  min-height: 44px;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+#language-list a:is(:hover, [aria-current]) { color: var(--blue); text-decoration: underline; }
+@supports not selector(:popover-open) {
+  .site-lang-switch { position: relative; }
+  .site-lang-switch #language-list { position: absolute; inset-block-start: 100%; inset-inline-end: 0; z-index: 3; }
+  .site-lang-switch:not(:focus-within):not(:hover) #language-list { display: none; }
+}
+.topbar:has(.more-languages) .primary-nav { min-width: 0; }
+.practice #reading { scroll-margin-top: 140px; }
+.practice .reading-list { padding: 0; margin: 20px 0; list-style: none; }
+.practice .reading-list li { border-top: 1px solid var(--line); padding-block: 12px; }
+.practice .reading-list p { font-size: 1rem; }
+.practice .reading-list a { font-weight: 600; }
+.practice .reading-list small { color: var(--muted); display: block; padding-block: 5px; }
+.practice .local-portrait { max-width: 300px; width: 100%; height: auto; }
+.home-page .local-about p { font-size: 1.125rem; line-height: 1.6; margin-bottom: 20px; }
+.home-page .local-about a { color: var(--blue); }
+.home-page .proof-logos { direction: ltr; }
+[dir="rtl"] body .topbar .brand { margin-right: 0; margin-left: auto; justify-self: end; }
+[dir="rtl"] .topbar .site-lang-switch { justify-self: start; }
+[dir="rtl"] .topbar #language-list { inset-inline-end: auto; left: max(14px, (100% - 1120px) / 2); }
+[dir="rtl"] .home-page .topbar #language-list { left: max(14px, (100% - 1320px) / 2); }
+[dir="rtl"] .practice .reading-list small { text-align: right; }
+[dir="rtl"] .practice :is(h1,h2), [dir="rtl"] .home-about h2 { line-height: 1.4; }
+[dir="rtl"] .home-hero-copy #home-title { direction: ltr; justify-content: flex-end; }
+[dir="rtl"] .site-lang-switch { direction: ltr; }
+@media (max-width: 1050px) {
+  body .topbar:has(.more-languages) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 8px;
+    min-height: 0;
+    padding-top: 6px;
+  }
+  .topbar:has(.more-languages) .site-lang-switch { grid-column: 2; grid-row: 1; gap: 10px; }
+  .topbar:has(.more-languages) .primary-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    border-top: 1px solid var(--line);
+  }
+  .topbar:has(.more-languages) .primary-nav a { white-space: nowrap; flex-shrink: 0; }
+  body .site-lang-switch #language-list { inset-block-start: 50px; inset-inline-end: 12px; }
+}
+@media (max-width: 700px) {
+  [dir="rtl"] .home-page #home-title { align-items: flex-end; }
+}
+@media (max-width: 480px) {
+  body .topbar:has(.more-languages) .site-lang-switch { gap: 9px; }
+  body .topbar:has(.more-languages) .brand { font-size: 19px; }
+}
+@media (max-width: 365px) {
+  body .topbar:has(.more-languages) .brand { font-size: 16px; }
+  body .topbar:has(.more-languages) .site-lang-switch { gap: 6px; }
+}

@@ -1,6 +1,8 @@
 import fs from "node:fs/promises";
 import { EDITORIAL_TOPICS, TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
 import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { SITE_CLUSTERS, LOCAL_PAGES, PRIMARY_LANGUAGES, LANGUAGE_NAMES, SITE_LANGUAGES, sectionUrl } from "./site-languages.mjs";
+import { renderLocalPage, localCopy } from "./localized-pages.mjs";
 import crypto from "node:crypto";
 import path from "node:path";
 import { execFile as execFileCallback } from "node:child_process";
@@ -132,6 +134,7 @@ const FINGERPRINTABLE_ASSETS = [
   { source: "posts/post.css", aliases: ["/posts/post.css"] },
   { source: "selected/selected.css", aliases: ["/selected/selected.css"] },
   { source: "professional.css", aliases: ["/professional.css"] },
+  { source: "languages.css", aliases: ["/languages.css"] },
   { source: "styles.css", aliases: ["/styles.css", "./styles.css"] },
   { source: "home/home.css", aliases: ["/home/home.css", "./home.css", "../home.css"] },
   // app.js is the canonical home-feed source; the build fingerprints it into /app.<hash>.js and rewrites HTML references.
@@ -276,6 +279,7 @@ const WEBSITE_HAS_PART = [
   buildPageNodeId(`${baseUrl}/posts/`, "CollectionPage"),
 ];
 const STATIC_ENTITY_SECTIONS = [
+  ...LOCAL_PAGES.keys(),
   ...PROFESSIONAL_PAGES.keys(),
   ...TOPIC_PAGES.keys(),
   "index.html",
@@ -306,6 +310,7 @@ const STATIC_ENTITY_SECTIONS = [
   "search/index.html",
 ];
 const STATIC_SOCIAL_IMAGE_POLICY = new Map([
+  ...Array.from(LOCAL_PAGES, ([file, { key }]) => [file, key === "bio" ? "bio" : "default"]),
   ...Array.from(PROFESSIONAL_PAGES.keys(), (file) => [file, "default"]),
   ...Array.from(TOPIC_PAGES.keys(), (file) => [file, "selected"]),
   ["index.html", "default"],
@@ -341,58 +346,6 @@ const LANGS = ["EN", "FR", "DE", "ES"];
 const LANGUAGE_PRIORITY = ["EN", "FR", "DE", "ES"];
 const HREFLANG_ORDER = ["en", "fr", "de", "es"];
 const X_DEFAULT = "x-default";
-const STATIC_HREFLANG_CLUSTERS = [
-  {
-    name: "home",
-    pages: {
-      en: "index.html",
-      fr: "fr/index.html",
-      de: "de/index.html",
-      es: "es/index.html",
-    },
-    xDefault: "index.html",
-  },
-  {
-    name: "bio",
-    pages: {
-      en: "bio/index.html",
-      fr: "bio/fr/index.html",
-      de: "bio/de/index.html",
-      es: "bio/es/index.html",
-    },
-    xDefault: "bio/index.html",
-  },
-  {
-    name: "cases",
-    pages: {
-      en: "cases/index.html",
-      fr: "cases/fr/index.html",
-      de: "cases/de/index.html",
-      es: "cases/es/index.html",
-    },
-    xDefault: "cases/index.html",
-  },
-  {
-    name: "insights",
-    pages: {
-      en: "insights/index.html",
-      fr: "insights/fr/index.html",
-      de: "insights/de/index.html",
-      es: "insights/es/index.html",
-    },
-    xDefault: "insights/index.html",
-  },
-  {
-    name: "interviews",
-    pages: {
-      en: "interviews/index.html",
-      fr: "interviews/fr/index.html",
-      de: "interviews/de/index.html",
-      es: "interviews/es/index.html",
-    },
-    xDefault: "interviews/index.html",
-  },
-];
 const SELECTED_SECTION_CONFIG = [
   {
     id: "information-war",
@@ -2458,7 +2411,7 @@ const buildCoreEntities = () => {
     "@id": WEBSITE_ID,
     name: SITE_NAME,
     url: canonicalUrl("index.html"),
-    inLanguage: ["en", "fr", "de", "es"],
+    inLanguage: SITE_LANGUAGES,
     publisher: { "@id": ORGANIZATION_ID },
     about: { "@id": PERSON_ID },
     hasPart: WEBSITE_HAS_PART.map((id) => ({ "@id": id })),
@@ -2605,7 +2558,10 @@ const writeProfessionalPages = async (dates) => {
 ${rows.join("\n")}
       <div class="practice-contact">
         <p>${htmlEscape(page.invitation)}</p>
-        <a href="/contact/">${htmlEscape(page.action)}</a>
+        <div class="practice-links">
+          <a href="mailto:ilyaklishin@gmail.com?subject=${encodeURIComponent(page.subject)}">${htmlEscape(page.action)}</a>
+          <a href="/contact/">Other ways to get in touch</a>
+        </div>
       </div>
     </main>
     ${renderReaderFooter()}
@@ -4312,7 +4268,7 @@ const applyStaticPerformancePolicies = async () => {
 
 const staticHreflangConfigForPath = (relativePath = "") => {
   const normalizedPath = String(relativePath || "").trim().replace(/^\/+/, "");
-  for (const cluster of STATIC_HREFLANG_CLUSTERS) {
+  for (const cluster of SITE_CLUSTERS) {
     if (Object.values(cluster.pages).includes(normalizedPath)) return cluster;
   }
   return null;
@@ -4322,7 +4278,7 @@ const buildStaticHeadHreflangLinks = (relativePath = "") => {
   const cluster = staticHreflangConfigForPath(relativePath);
   if (!cluster) return [];
   const lines = [];
-  for (const hreflang of HREFLANG_ORDER) {
+  for (const hreflang of Object.keys(cluster.pages)) {
     const targetPath = cluster.pages?.[hreflang];
     if (!targetPath) continue;
     lines.push(`<link rel="alternate" hreflang="${hreflang}" href="${canonicalUrl(targetPath)}" />`);
@@ -4396,7 +4352,6 @@ const upsertLinkRel = (html = "", relValue = "", href = "") => {
   return html.replace(/<\/head>/i, `    ${tag}\n  </head>`);
 };
 
-const STATIC_SWITCH_LANGS = ["en", "fr", "de", "es"];
 const SITE_LANG_SWITCH_RE = /<(nav|div)\b([^>]*)\bclass=["']site-lang-switch["']([^>]*)>([\s\S]*?)<\/\1>/i;
 const RAW_UI_HREF_PATTERNS = [
   /^\/rss\.xml$/i,
@@ -4466,11 +4421,23 @@ const buildSiteLanguageSwitchHtml = (html = "", fallbackRelativePath = "index.ht
   const currentHref = extractCanonicalHref(html, fallbackRelativePath);
   if (!alternates.has(htmlLang)) alternates.set(htmlLang, currentHref);
 
-  const links = STATIC_SWITCH_LANGS.filter((lang) => alternates.has(lang)).map((lang) => {
+  const links = PRIMARY_LANGUAGES.filter(lang => alternates.has(lang)).map((lang) => {
     const href = toSiteRelativeHref(alternates.get(lang));
     const isActive = lang === htmlLang;
     return `<a${isActive ? ` class="active"` : ""} href="${htmlEscape(href)}"${isActive ? ` aria-current="page"` : ""}>${lang.toUpperCase()}</a>`;
   });
+
+  const more = SITE_LANGUAGES.filter(lang => !PRIMARY_LANGUAGES.includes(lang) && alternates.has(lang));
+  if (more.length) {
+    const isExtra = more.includes(htmlLang);
+    const label = isExtra ? htmlLang.toUpperCase() : localCopy[htmlLang]?.more || "More";
+    const choices = more.map(lang => {
+      const current = lang === htmlLang ? ' aria-current="page"' : "";
+      return `<a lang="${lang}" dir="auto" href="${htmlEscape(toSiteRelativeHref(alternates.get(lang)))}"${current}>${LANGUAGE_NAMES[lang]}</a>`;
+    });
+    links.push(`<button class="more-languages${isExtra ? " current-language" : ""}" type="button" popovertarget="language-list">${label}</button>
+        <div id="language-list" popover>${choices.join("\n          ")}</div>`);
+  }
 
   if (links.length === 0) return html;
 
@@ -4491,7 +4458,11 @@ const applyStaticLanguageSwitchPolicies = async () => {
       if (error?.code === "ENOENT") continue;
       throw error;
     }
-    const nextHtml = buildSiteLanguageSwitchHtml(html, relativePath);
+    let nextHtml = buildSiteLanguageSwitchHtml(html, relativePath);
+    if (nextHtml.includes('id="language-list"')) {
+      nextHtml = nextHtml.replace(/^[ \t]*<link data-languages [^>]+>\n?/gm, "");
+      nextHtml = appendHeadMarkup(nextHtml, ['<link data-languages rel="stylesheet" href="/languages.css" />']);
+    }
     if (nextHtml !== html) {
       await fs.writeFile(fullPath, nextHtml, "utf8");
     }
@@ -4583,7 +4554,8 @@ const injectLayoutChrome = (html = "", relativePath = "") => {
     next = next.replace(READER_HEADER_RE, "");
     next = next.replace(FOOTER_RE, "");
     next = insertAfterBodyLead(next, renderReaderHeader({ locale: htmlLang, currentKey: layout.currentKey }));
-    next = appendFooterBeforeBodyClose(next, renderReaderFooter({ locale: htmlLang, labelContext: footerLabelContext }));
+    const local = htmlLang !== "en" && ["home", "bio"].includes(layout.currentKey);
+    next = appendFooterBeforeBodyClose(next, renderReaderFooter({ locale: htmlLang, labelContext: footerLabelContext, local }));
     return next;
   }
 
@@ -4783,7 +4755,7 @@ const STATIC_SECTION_LABELS = {
 const extractHtmlLang = (html = "") => {
   const match = String(html || "").match(/<html[^>]*\blang=["']([^"']+)["']/i);
   const lang = String(match?.[1] || "en").trim().slice(0, 2).toLowerCase();
-  return ["en", "fr", "de", "es"].includes(lang) ? lang : "en";
+  return SITE_LANGUAGES.includes(lang) ? lang : "en";
 };
 
 const extractCanonicalHref = (html = "", fallbackRelativePath = "index.html") => {
@@ -4860,6 +4832,7 @@ const languageHomeUrl = (htmlLang = "en") =>
   htmlLang === "en" ? canonicalUrl("index.html") : canonicalUrl(`${htmlLang}/index.html`);
 
 const sectionLabelForLang = (sectionKey = "page", htmlLang = "en") => {
+  if (sectionKey === "home" && localCopy[htmlLang]) return localCopy[htmlLang].home;
   const pack = STATIC_SECTION_LABELS[htmlLang] || STATIC_SECTION_LABELS.en;
   return pack[sectionKey] || pack.page;
 };
@@ -4887,7 +4860,55 @@ const replaceFirstJsonLdScript = (html = "", payload = {}) => {
   return html.replace(/<\/head>/i, `    ${script}\n  </head>`);
 };
 
-const applyStaticEntityLayer = async (entries, topicDates) => {
+// Match the linked edition, not the language of the site's archive note.
+const professionalCitations = (entries) => {
+  const works = new Map();
+  for (const { item } of entries) {
+    if (item.locale !== "en" || !isPublicRenderableItem(item) ||
+        normalizeCardRole(item.role) !== CONTENT_ROLE.AUTHORED || !item.source) continue;
+    const original = publicSourceUrl(item.originalSourceUrl || item.url);
+    if (!original) continue;
+    const publisher = {
+      "@type": "Organization",
+      "@id": buildSourceEntityId(item.source, original),
+      name: item.source,
+    };
+    const addEdition = (url, name, date, language) => {
+      if (!url || !name || !date || !language) return;
+      works.set(url, {
+        "@type": "Article", "@id": url, url, name, datePublished: date, inLanguage: language,
+        author: { "@id": PERSON_ID }, publisher,
+      });
+    };
+    addEdition(original, item.sourceTitle || resolveDisplayTitle(item), item.sourcePublishedAt || item.date, item.sourceLanguage);
+    const edition = item.translation;
+    if (edition) addEdition(publicSourceUrl(edition.url), edition.title, edition.date, edition.language);
+  }
+  return works;
+};
+
+const professionalParts = (page, canonical, works, affiliations) =>
+  page.sections.map(({ id, heading, links, service, organisations = [] }) => {
+    const url = canonical + "#" + id;
+    const part = { "@type": "WebPageElement", "@id": url, url, name: heading };
+    if (service) {
+      part.mainEntity = {
+        "@type": "Service", serviceType: service, name: heading, url, provider: { "@id": PERSON_ID },
+      };
+    }
+    if (organisations.length) {
+      part.mentions = organisations.map((name) => {
+        const org = affiliations.find((org) => org.name === name);
+        return org ? { "@id": org["@id"] } : { "@type": "Organization", name };
+      });
+    }
+    const citations = links.map(([, href]) => works.get(href)).filter(Boolean);
+    if (citations.length) part.citation = citations;
+    return part;
+  });
+
+const applyStaticEntityLayer = async (entries, topicDates, localPages) => {
+  const works = professionalCitations(entries);
   const buildIso = latestBuildIso(entries);
   const digestsGitLastmod =
     (await gitLastmodForAbsolutePath(path.join(siteDir, "data", "digests.json"), buildIso)) || buildIso;
@@ -4903,6 +4924,7 @@ const applyStaticEntityLayer = async (entries, topicDates) => {
 
     const htmlLang = extractHtmlLang(html);
     const canonical = extractCanonicalHref(html, relativePath);
+    const local = localPages.get(relativePath);
     const title = extractHeadTitle(html) || sectionLabelForLang(inferStaticSectionKey(relativePath), htmlLang);
     const description = extractMetaDescription(html);
     const sectionKey = inferStaticSectionKey(relativePath);
@@ -4914,7 +4936,7 @@ const applyStaticEntityLayer = async (entries, topicDates) => {
     if (canonical !== homeUrl) {
       const topic = TOPIC_PAGES.get(relativePath);
       if (topic) breadcrumbItems.push({ name: "Selected Work", url: canonicalUrl("selected/index.html") });
-      const label = topic?.title || PROFESSIONAL_PAGES.get(relativePath)?.title || sectionLabelForLang(sectionKey, htmlLang);
+      const label = local?.title || topic?.title || PROFESSIONAL_PAGES.get(relativePath)?.title || sectionLabelForLang(sectionKey, htmlLang);
       breadcrumbItems.push({ name: label, url: canonical });
     }
     const modifiedIso = topicDates.has(relativePath)
@@ -4943,7 +4965,24 @@ const applyStaticEntityLayer = async (entries, topicDates) => {
         dateModified: dateModified || undefined,
       };
 
-      if (pageType === "ProfilePage") {
+      const professional = local?.practice || PROFESSIONAL_PAGES.get(relativePath);
+      if (professional || pageType === "ProfilePage") {
+        // Link current and former organisations without turning past roles into jobs.
+        person.affiliation = person.affiliation.map((entry) => {
+          const org = entry.affiliation || entry;
+          const linked = { ...org, "@id": org.url };
+          if (org.name === "KF Agency" || org.name === "Volna") linked.founder = { "@id": PERSON_ID };
+          return entry.affiliation ? { ...entry, affiliation: linked } : linked;
+        });
+        person.worksFor["@id"] = person.worksFor.url;
+        person.mainEntityOfPage = {
+          "@id": professional ? buildPageNodeId(baseUrl + sectionUrl("bio", htmlLang), "ProfilePage") : pageId,
+        };
+      }
+      if (professional) {
+        const affiliations = person.affiliation.map((entry) => entry.affiliation || entry);
+        pageNode.hasPart = professionalParts(professional, canonical, works, affiliations);
+      } else if (pageType === "ProfilePage") {
         pageNode.mainEntity = { "@id": PERSON_ID };
       } else if (pageType === "CollectionPage" && firstItemListId) {
         pageNode.mainEntity = { "@id": firstItemListId };
@@ -5764,6 +5803,15 @@ const main = async () => {
   await updateHomeHtmlFirstCards(publicEntries, sourceUrlHealth);
   const topicDates = await writeEditorialTopics(indexableEntries);
   await writeProfessionalPages(topicDates);
+  const localPages = new Map();
+  for (const [file, { lang, key }] of LOCAL_PAGES) {
+    const page = renderLocalPage(lang, key, publicDigests.items, htmlEscape);
+    const target = path.join(siteDir, file);
+    await fs.mkdir(path.dirname(target), { recursive: true });
+    topicDates.set(file, await gitLastmodForAbsolutePath(target));
+    await fs.writeFile(target, page.html, "utf8");
+    localPages.set(file, page);
+  }
   await applyStaticHeadSeoPolicies();
   await applyStaticSocialPreviewPolicies();
   await applyStaticTrustBlockPolicies();
@@ -5772,7 +5820,7 @@ const main = async () => {
   await applyNavigationUiPolicies();
   await applyStaticLanguageSwitchPolicies();
   await applyStaticPerformancePolicies();
-  await applyStaticEntityLayer(compiledEntries, topicDates);
+  await applyStaticEntityLayer(compiledEntries, topicDates, localPages);
   await applyEditorialIdentity();
   const fingerprintedAssets = await fingerprintStaticAssets();
   await syncTopicDates(topicDates);

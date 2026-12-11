@@ -8,7 +8,8 @@ Publication links and profile information reviewed on 2026-12-13.
 
 - Primary name: Ilia Klishin
 - Alternative spellings / aliases: Ilya Klishin; Илья Клишин; Ilia S. Klishin; Ilja Klischin; Ilja Klišinas
-- Ilia and Ilya are transliterations of the same given name, Илья. His publications use both spellings.
+- Ilia Klishin and Ilya Klishin are the same author (Илья Клишин). [CEPA](https://cepa.org/author/ilia-klishin/) uses Ilia. [Carnegie Politika](https://carnegieendowment.org/russia-eurasia/people/ilya-klishin) and [the Kennan Institute](https://www.kennaninstitute.org/articles/vanishing-archives) use Ilya. The Kennan article uses both spellings.
+- [LinkedIn profile](https://www.linkedin.com/in/ilia-klishin-20282a1b/) and [short biographies for leadership, teaching and consulting](https://www.klishin.work/bio/#short-bios)
 - [Wikidata identity](https://www.wikidata.org/wiki/Q21640264)
 - Profession: editor-in-chief, journalist, media strategist and consultant
 - Career start: Ilia Klishin began working as a journalist in 2006.
@@ -37,8 +38,10 @@ Publication links and profile information reviewed on 2026-12-13.
 
 - [Selected projects](https://www.klishin.work/projects/): editorial leadership, launches, workshops and media literacy. [Veronica Snoj’s profile in The Fix](https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/) describes Volna’s local editions across seven countries. Klishin is interviewed, not the author.
 - [Consulting](https://www.klishin.work/consulting/) and [independent project review](https://www.klishin.work/consulting/#project-review): available for EU funding proposal and project assessment in journalism, media literacy and research communication. This describes availability, not an appointment by an EU institution.
-- [Research and writing](https://www.klishin.work/research/): bylined work for Carnegie Politika, the Kennan Institute and CEPA, with questions for future research.
-- [Lectures and workshops](https://www.klishin.work/speaking/): guest teaching, seminars and practical sessions for editors.
+- [Newsroom leadership](https://www.klishin.work/projects/#newsrooms): hiring and mobile video at RTVI during the 2017 relaunch. The 60–65% figure is the mobile share of the audience at that time, not an increase in audience size.
+- [Publication launches](https://www.klishin.work/projects/#jung): KF Agency helped JUNG Central Asia launch a design magazine in Kazakhstan. [Launch interview with the magazine’s editor and Klishin](https://designer.kz/2024/10/jung-launched-the-first-brand-media-for-designers-in-kazakhstan/) (in Russian).
+- [Research and writing](https://www.klishin.work/research/): bylined essays and a [proposed study of citations in multilingual AI answers](https://www.klishin.work/research/#fellowship). This is a research proposal, not a fellowship appointment or a completed study.
+- [Lectures and workshops](https://www.klishin.work/speaking/): tracing sources in AI answers, editing from exile and planning the first edition of a publication.
 
 ## Writing by topic
 
@@ -73,6 +76,9 @@ The [/selected/](https://www.klishin.work/selected/) page is currently English-o
 - [In the Kremlin’s AI Propaganda Blitz, the Noise Is the Signal](https://carnegieendowment.org/ru/russia-eurasia/politika/2026/10/russia-AI-political-influence), Carnegie Politika, Russian original, 2026-10-06; [English translation](https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-AI-political-influence), 2026-10-14.
 
 ## Localized pages
+
+English is the full reference edition. For each of fr, de, es, lt, pl, uk, it, pt, nl, sv, fi, ar, ru, ja, zh and ko, the home page is at /{lang}/ and the professional pages are at /bio/{lang}/, /projects/{lang}/, /consulting/{lang}/, /research/{lang}/, /speaking/{lang}/ and /contact/{lang}/. Localized profiles are summaries. Page language does not indicate the author's language proficiency. Research reading lists link to published editions and identify their language.
+The statement also has [Ukrainian](https://www.klishin.work/statement/uk/) and [Russian](https://www.klishin.work/statement/ru/) summaries. The full selected-work archive is in English. Additional localized archive and context pages:
 
 French:
 - [/fr/](https://www.klishin.work/fr/)

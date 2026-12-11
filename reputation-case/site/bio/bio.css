@@ -806,6 +806,10 @@ body {
   padding: 0.8rem 0;
 }
 
+.bio-page [id] {
+  scroll-margin-top: 5rem;
+}
+
 .portfolio-block:last-of-type {
   border-bottom: 1px solid var(--line);
 }
@@ -817,6 +821,10 @@ body {
 }
 
 @media (max-width: 860px) {
+  .bio-page [id] {
+    scroll-margin-top: 7rem;
+  }
+
   .topbar {
     position: sticky;
     top: 0;

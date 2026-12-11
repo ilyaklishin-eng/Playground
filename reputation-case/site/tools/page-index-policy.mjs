@@ -1,5 +1,6 @@
 import { TOPIC_PAGES } from "./editorial-topics.mjs";
 import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { LOCAL_PAGES } from "./site-languages.mjs";
 
 const RAW_PUBLISHED_STATUS = "ready";
 const NORMALIZED_PUBLISHED_STATUS = "published";
@@ -101,6 +102,7 @@ const buildStaticRecord = (locale, surface, pageClass, role = CONTENT_ROLE.REFER
 export const STATIC_PAGE_VISIBILITY = new Map([
   ...Array.from(TOPIC_PAGES.keys(), (file) => [file, buildStaticRecord("en", CONTENT_SURFACE.PUBLIC, PAGE_CLASS.INDEXABLE)]),
   ...Array.from(PROFESSIONAL_PAGES.keys(), (file) => [file, buildStaticRecord("en", CONTENT_SURFACE.PUBLIC, PAGE_CLASS.INDEXABLE)]),
+  ...Array.from(LOCAL_PAGES, ([file, { lang }]) => [file, buildStaticRecord(lang, CONTENT_SURFACE.PUBLIC, PAGE_CLASS.INDEXABLE)]),
   ["index.html", buildStaticRecord("en", CONTENT_SURFACE.PUBLIC, PAGE_CLASS.INDEXABLE)],
   ["fr/index.html", buildStaticRecord("fr", CONTENT_SURFACE.PUBLIC, PAGE_CLASS.INDEXABLE)],
   ["de/index.html", buildStaticRecord("de", CONTENT_SURFACE.PUBLIC, PAGE_CLASS.INDEXABLE)],

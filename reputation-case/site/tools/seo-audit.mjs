@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { shouldCompileItem } from "./page-index-policy.mjs";
+import { SITE_CLUSTERS } from "./site-languages.mjs";
 
 const ROOT = path.resolve(process.cwd());
 const SITE_DIR = process.env.SEO_AUDIT_SITE_DIR
@@ -21,53 +22,6 @@ const REQUIRED_SITEMAPS = [
   "sitemap-fr.xml",
   "sitemap-de.xml",
   "sitemap-es.xml",
-];
-const KEY_ROUTE_CLUSTERS = [
-  {
-    name: "home",
-    pages: {
-      en: "/",
-      fr: "/fr/",
-      de: "/de/",
-      es: "/es/",
-    },
-  },
-  {
-    name: "bio",
-    pages: {
-      en: "/bio/",
-      fr: "/bio/fr/",
-      de: "/bio/de/",
-      es: "/bio/es/",
-    },
-  },
-  {
-    name: "cases",
-    pages: {
-      en: "/cases/",
-      fr: "/cases/fr/",
-      de: "/cases/de/",
-      es: "/cases/es/",
-    },
-  },
-  {
-    name: "interviews",
-    pages: {
-      en: "/interviews/",
-      fr: "/interviews/fr/",
-      de: "/interviews/de/",
-      es: "/interviews/es/",
-    },
-  },
-  {
-    name: "insights",
-    pages: {
-      en: "/insights/",
-      fr: "/insights/fr/",
-      de: "/insights/de/",
-      es: "/insights/es/",
-    },
-  },
 ];
 
 async function walkHtml(dir) {
@@ -430,16 +384,12 @@ async function main() {
 
   const rowByPath = new Map(rows.map((row) => [row.path, row]));
   const keyRouteHreflangIssues = [];
-  for (const cluster of KEY_ROUTE_CLUSTERS) {
-    const expectedMap = new Map([
-      ["en", `${CANONICAL_DOMAIN}${cluster.pages.en}`],
-      ["fr", `${CANONICAL_DOMAIN}${cluster.pages.fr}`],
-      ["de", `${CANONICAL_DOMAIN}${cluster.pages.de}`],
-      ["es", `${CANONICAL_DOMAIN}${cluster.pages.es}`],
-      [X_DEFAULT, `${CANONICAL_DOMAIN}${cluster.pages.en}`],
-    ]);
+  for (const cluster of SITE_CLUSTERS) {
+    const paths = Object.entries(cluster.pages).map(([lang, file]) => [lang, "/" + file.slice(0, -"index.html".length)]);
+    const expectedMap = new Map(paths.map(([lang, href]) => [lang, CANONICAL_DOMAIN + href]));
+    expectedMap.set(X_DEFAULT, expectedMap.get("en"));
 
-    for (const [lang, pagePath] of Object.entries(cluster.pages)) {
+    for (const [lang, pagePath] of paths) {
       const row = rowByPath.get(pagePath);
       if (!row) {
         keyRouteHreflangIssues.push({

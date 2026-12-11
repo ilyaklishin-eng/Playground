@@ -1,0 +1,208 @@
+import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { PRACTICE_KEYS, PRIMARY_LANGUAGES, sectionUrl } from "./site-languages.mjs";
+import { renderReaderHeader, renderReaderFooter } from "./site-layout-config.mjs";
+import fr from "./locales/fr.mjs";
+import de from "./locales/de.mjs";
+import es from "./locales/es.mjs";
+import lt from "./locales/lt.mjs";
+import pl from "./locales/pl.mjs";
+import uk from "./locales/uk.mjs";
+import it from "./locales/it.mjs";
+import pt from "./locales/pt.mjs";
+import ru from "./locales/ru.mjs";
+import nl from "./locales/nl.mjs";
+import sv from "./locales/sv.mjs";
+import fi from "./locales/fi.mjs";
+import ar from "./locales/ar.mjs";
+import ja from "./locales/ja.mjs";
+import zh from "./locales/zh.mjs";
+import ko from "./locales/ko.mjs";
+
+export const localCopy = { fr, de, es, lt, pl, uk, it, pt, ru, nl, sv, fi, ar, ja, zh, ko };
+
+const bySection = {
+  ai: ["en-154", "en-156"],
+  archives: ["en-155", "en-138"],
+  audiences: ["en-157", "en-032"],
+};
+
+const proofGroups = {
+  projects: [
+    ["greenpeace","Greenpeace","greenpeace.svg"],
+    ["gwu","George Washington University","gwu.svg"],
+    ["sse","Stockholm School of Economics","sse.svg"],
+  ],
+  writing: [
+    ["carnegie","Carnegie","carnegie.svg","https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-AI-political-influence"],
+    ["kennan","Kennan Institute","kennan.png","https://www.kennaninstitute.org/articles/vanishing-archives"],
+    ["cepa","CEPA","cepa.svg","https://cepa.org/article/the-firewall-of-the-russian-popular-mind/"],
+  ],
+  editorial: [
+    ["volna","Volna","volna.png","https://linktr.ee/volnamedia"],
+    ["rain","TV Rain","rain.svg"],
+    ["rtvi","RTVI","rtvi.png"],
+  ],
+  references: [
+    ["guardian","The Guardian","guardian.svg","https://www.theguardian.com/world/2015/jun/08/30-under-30-moscows-young-power-list"],
+    ["bloomberg","Bloomberg","bloomberg.svg","https://www.bloomberg.com/news/articles/2021-03-10/russia-takes-aim-at-twitter-over-content-in-unprecedented-crackdown"],
+    ["atlantic","The Atlantic","atlantic-wordmark.svg","https://www.theatlantic.com/international/archive/2015/04/how-the-media-became-putins-most-powerful-weapon/391062/"],
+  ],
+};
+
+function proof(copy, bio, esc) {
+  return Object.entries(proofGroups).map(([key, logos]) => {
+    const rows = logos.map(([id, name, file, link]) => {
+      const src = "/assets/logos/" + file;
+      const href = link || (key === "projects" ? "/bio/#collaborations" : bio);
+      let art = `<img src="${src}" alt="${esc(name)}" />`;
+      if (id === "volna") art = `<span class="proof-volna-art">${art}</span>`;
+      if (id === "rain") art = `<img src="${src}" alt="" /><span>TV Rain</span>`;
+      const note = name + (href.startsWith("/bio/#") ? " (EN)" : "");
+      return `<li><a href="${esc(href)}" class="proof-logo proof-${id}" data-note="${esc(note)}">${art}</a></li>`;
+    });
+    return `<section class="proof-group"><h2>${esc(key === "editorial" ? copy.roles : copy[key])}</h2>
+          <ul class="proof-logos proof-logos-${key}">${rows.join("\n          ")}</ul></section>`;
+  }).join("\n        ");
+}
+
+function authoredEdition(items, id, lang, copy) {
+  const item = items.find(row => row.id === id);
+  if (!item || item.role !== "authored") throw new Error("Missing authored article: " + id);
+  const edition = lang !== "ru" && item.translation;
+  const href = edition ? edition.url : (item.originalSourceUrl || item.url);
+  const language = edition ? edition.language : item.sourceLanguage;
+  const date = edition ? edition.date : item.date;
+  return [copy.readings[id], href, item.source + " · " + date.slice(0, 4) + " · " + language.toUpperCase()];
+}
+
+function practiceData(key, lang, copy, items) {
+  const original = PROFESSIONAL_PAGES.get(key + "/index.html");
+  const content = copy[key + "Page"];
+  return {
+    intro: content.intro,
+    sections: original.sections.map(({ id, service, organisations, links }) => {
+      const { heading, text } = content.sections[id];
+      // Preserve source attribution, but never send a local section link to a missing fragment.
+      const sources = key === "research"
+        ? (bySection[id] || []).map(article => authoredEdition(items, article, lang, copy))
+        : links.filter(([, href]) => href.startsWith("https://")).map(([, href]) => {
+          const host = new URL(href).hostname.replace(/^www\./, "");
+          return [host, href];
+        });
+      return { id, heading, text, organisations, service: service && heading, links: sources };
+    }),
+  };
+}
+
+export function renderLocalPage(lang, key, items, esc) {
+  const c = localCopy[lang];
+  const url = section => sectionUrl(section, lang);
+  const a = (href, label, active = false) =>
+    `<a href="${esc(href)}"${active ? ' aria-current="page"' : ""}>${esc(label)}</a>`;
+  const sharedNav = PRIMARY_LANGUAGES.includes(lang);
+  const nav = keys => keys.map(k => a(url(k), c[k], k === key)).join("\n          ");
+  const reading = url("research") + "#reading";
+  const archive = a("/selected/", c.archive + " (EN)");
+  const mail = "ilyaklishin@gmail.com";
+  const social = a("https://www.linkedin.com/in/ilia-klishin-20282a1b/", "LinkedIn") +
+    " " + a("https://t.me/vorewig", "Telegram");
+  const links = content => `<p class="practice-links">${content}</p>`;
+  const portrait = `<img class="local-portrait" src="/assets/images/portrait.jpeg" alt="Ilia Klishin" width="632" height="732" loading="lazy" />`;
+  const practice = PRACTICE_KEYS.includes(key) ? practiceData(key, lang, c, items) : null;
+  const home = key === "home";
+  const statement = key === "statement";
+  const title = statement ? c.statement.title : c[key];
+  const heading = home ? "Ilia Klishin | " + c.role : title + " | Ilia Klishin";
+  const intro = practice?.intro || (home ? c.lead : statement ? c.statement.intro : key === "bio" ? c.background : c.contactIntro);
+  const region = (id, name, body) => `<section id="${id}"><h2>${esc(name)}</h2><div>${body}</div></section>`;
+  const contact = `<div class="practice-contact">
+        <p>${esc(c.invitation)}</p>
+        <div class="practice-links">${a("mailto:" + mail + "?subject=" + encodeURIComponent(heading), c.email)} ${a(url("contact"), c.contact)}</div>
+      </div>`;
+  const context = c.statement ? a(url("statement"), c.statement.title) : "";
+  let body;
+  if (home) {
+    const routes = [[reading, c.reading], [url("projects"), c.projects], [url("bio"), c.bio], [url("contact"), c.contact]];
+    body = `<section class="home-hero" aria-labelledby="home-title">
+      <div class="home-hero-grid">
+        <div class="home-hero-copy">
+          <p class="eyebrow">${esc(c.role)}</p>
+          <h1 id="home-title" dir="ltr"><span>Ilia</span> <span class="name-highlight">Klishin</span></h1>
+          <p class="home-name-note">${esc(c.alias)}</p>
+          <p class="lead role-line">${esc(intro)}</p>
+          <p class="home-focus">${esc(c.focus)}</p>
+          <nav class="practice-routes">${nav(PRACTICE_KEYS)}
+          ${a(url("consulting") + "#project-review", c.consultingPage.sections["project-review"].heading)}</nav>
+        </div>
+        <aside class="home-proof">${proof(c, url("bio"), esc)}</aside>
+      </div>
+    </section>
+    <section class="home-about local-about">
+      <div class="home-about-copy">
+        <h2 id="home-about-title">${esc(c.bio)}</h2>
+        <p>${esc(c.background)}</p><p>${esc(c.now)}</p>
+        <p>${a(url("bio"), c.bio)} · ${a(reading, c.reading)}</p>
+        <p>${a("mailto:" + mail, c.email)}</p>
+      </div>
+      <aside class="home-hero-aside"><figure class="hero-portrait">${portrait}</figure></aside>
+    </section>
+    <nav class="hero-routes">
+      ${routes.map(([path, label], i) => `<a href="${path}"><span class="hero-route-number">0${i+1}</span><span class="hero-route-label">${esc(label)}</span></a>`).join("\n      ")}
+    </nav>`;
+  } else {
+    let details;
+    if (practice) {
+      const research = key === "research";
+      details = practice.sections.map(({ id, heading, text, links: sources }) => {
+        const refs = research || !sources.length ? "" : links(sources.map(([name, href]) => a(href, name)).join(" "));
+        return region(id, heading, `<p>${esc(text)}</p>` + refs);
+      }).join("\n      ");
+      if (research) {
+        const articles = practice.sections.flatMap(section => section.links).map(([name, href, source]) =>
+          `<li>${a(href, name)}<small dir="ltr">${esc(source)}</small></li>`);
+        details += region("reading", c.reading, `<ol class="reading-list">${articles.join("\n")}</ol>` + links(archive));
+      }
+      details += contact;
+    } else if (statement) {
+      details = `<p>${esc(c.statement.explanation)}</p><p>${esc(c.statement.correction)}</p>` +
+        links(a("/statement/", c.statement.context + " (EN)") + " " + a("/cases/", "Public context notes (EN)"));
+    } else if (key === "bio") {
+      details = region("profile", c.role, `<p>${esc(c.now)}</p><p>${esc(c.portfolio)}</p><p>${esc(c.alias)}</p>` +
+        links(a("https://kf.agency/", "KF Agency") + " " + a("https://linktr.ee/volnamedia", "Volna")) + portrait) +
+        region("publications", c.writing, `<p>${esc(c.focus)}</p>` + links(a(reading, c.reading) + " " + archive + " " + a("/bio/", c.bio + " (EN)"))) + contact;
+    } else {
+      details = region("email", c.email, `<p>${esc(c.invitation)}</p>` +
+        links(a("mailto:" + mail, mail) + " " + social));
+    }
+    body = `<nav>${nav(PRACTICE_KEYS)}</nav>
+      <h1>${esc(title)}</h1>
+      <p class="practice-intro">${esc(intro)}</p>
+      ${details}`;
+  }
+  const html = `<!doctype html>
+<html lang="${lang}"${lang === "ar" ? ' dir="rtl"' : ""}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>${esc(heading)}</title>
+    <meta name="description" content="${esc(intro)}" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/${home ? "home/home" : "professional"}.css" />
+  </head>
+  <body${home ? ' class="home-page editorial-v3"' : ""}>
+    ${sharedNav ? renderReaderHeader({ locale: lang, currentKey: key, local: true }) : `<header class="topbar" id="siteTopbar">
+      <a class="brand" dir="ltr" href="${url("home")}">Ilia Klishin</a>
+      <nav class="primary-nav">${nav(["home", "bio", "projects", "research", "contact"])}</nav>
+      <nav class="site-lang-switch" aria-label="${esc(c.language)}"></nav>
+    </header>`}
+    <main class="page ${home ? "home-editorial" : "practice"}">
+      ${body}
+    </main>
+    ${sharedNav ? renderReaderFooter({ locale: lang, local: true }) : `<footer class="footer"><nav class="secondary-nav">
+      ${nav(["home", "bio", "contact"])} ${[archive, context].filter(Boolean).join(" ")}
+    </nav></footer>`}
+  </body>
+</html>
+`;
+  return { html, title, practice };
+}

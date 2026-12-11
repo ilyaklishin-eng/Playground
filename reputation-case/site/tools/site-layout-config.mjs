@@ -1,3 +1,5 @@
+import { sectionUrl } from "./site-languages.mjs";
+
 const SUPPORTED_LOCALES = new Set(["en", "fr", "de", "es"]);
 
 export const LAYOUT_FAMILY = Object.freeze({
@@ -280,6 +282,14 @@ export const buildNavItems = (keys = [], locale = "en", options = {}) =>
 const renderNavLinks = (keys = [], locale = "en", currentKey = "", className = "", options = {}) =>
   buildNavItems(keys, locale, options)
     .map((item) => {
+      if (options.local && item.key === "contact") {
+        item.href = sectionUrl("contact", locale);
+        item.label = item.label.replace(" (EN)", "");
+      }
+      if (options.local && item.key === "selected") {
+        item.href = sectionUrl("research", locale) + "#reading";
+        item.label = NAV_LABELS.selected[locale];
+      }
       const active = item.key === currentKey ? ` aria-current="page"` : "";
       const activeClass = item.key === currentKey && className ? ` class="${className}"` : "";
       return `<a${activeClass} href="${escapeHtml(item.href)}"${active}>${escapeHtml(item.label)}</a>`;
@@ -294,24 +304,24 @@ const renderLanguageSwitchPlaceholder = (locale = "en", tagName = "nav") => {
       </${tagName}>`;
 };
 
-export const renderReaderHeader = ({ locale = "en", currentKey = "", brandLabel = "Ilia Klishin", languageSwitchTag = "nav" } = {}) => {
+export const renderReaderHeader = ({ locale = "en", currentKey = "", brandLabel = "Ilia Klishin", languageSwitchTag = "nav", local = false } = {}) => {
   const lang = normalizeLocale(locale);
   const ui = UI_LABELS[lang] || UI_LABELS.en;
   return `<header class="topbar" id="siteTopbar">
       <a class="brand" href="${escapeHtml(getNavHref(NAV_KEY.HOME, lang))}" aria-label="${escapeHtml(ui.goHome)}">${escapeHtml(brandLabel)}</a>
       <nav class="primary-nav" aria-label="${escapeHtml(ui.primaryNav)}">
-        ${renderNavLinks(NAV_LAYOUTS.reader.header, lang, currentKey)}
+        ${renderNavLinks(NAV_LAYOUTS.reader.header, lang, currentKey, "", { local: local || (lang !== "en" && ["home", "bio"].includes(currentKey)) })}
       </nav>
       ${renderLanguageSwitchPlaceholder(lang, languageSwitchTag)}
     </header>`;
 };
 
-export const renderReaderFooter = ({ locale = "en", labelContext = "" } = {}) => {
+export const renderReaderFooter = ({ locale = "en", labelContext = "", local = false } = {}) => {
   const lang = normalizeLocale(locale);
   const ui = UI_LABELS[lang] || UI_LABELS.en;
   return `<footer class="footer">
       <nav class="secondary-nav" aria-label="${escapeHtml(ui.secondaryNav)}">
-        ${renderNavLinks(NAV_LAYOUTS.reader.footer, lang, "", "", { labelContext })}
+        ${renderNavLinks(NAV_LAYOUTS.reader.footer, lang, "", "", { labelContext, local })}
       </nav>
     </footer>`;
 };
