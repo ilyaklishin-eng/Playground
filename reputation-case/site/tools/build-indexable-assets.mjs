@@ -210,8 +210,8 @@ const PERSON_SAME_AS = [
   "https://snob.ru/profile/28206/about/",
 ];
 const PERSON_DESCRIPTION =
-  "Ilia Klishin is a media strategist, editor and journalist based in Vilnius, Lithuania. He co-founded KF Agency and is co-founder and editor-in-chief of Volna.";
-const PERSON_JOB_TITLES = ["Media strategist", "Editor", "Journalist", "Media consultant", "Editor-in-chief of Volna"];
+  "Ilia Klishin is an editor-in-chief, journalist and media strategist based in Vilnius, Lithuania. He co-founded KF Agency and leads Volna, a local news network in seven countries.";
+const PERSON_JOB_TITLES = ["Editor-in-chief of Volna", "Journalist", "Media strategist", "Media consultant"];
 const PERSON_KNOWS_ABOUT = [
   "Media strategy",
   "Editorial leadership",

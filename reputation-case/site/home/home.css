@@ -21,6 +21,7 @@
 .home-page .home-name-note { font-family: var(--font-sans); font-size: 13px; color: var(--muted); margin: 0; }
 .home-page .lead { font-family: var(--font-sans); font-size: 15px; line-height: 1.55; color: var(--muted); font-weight: 400; margin: 37px 0 0; max-width: 32ch; align-self: end; }
 .home-page .lead.role-line { font-size: 25px; line-height: 1.42; color: var(--ink); max-width: 57ch; }
+.home-page .home-focus { max-width: 62ch; font-size: 18px; line-height: 1.5; margin: 16px 0 0; color: var(--ink); }
 .home-page .practice-routes { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 22px; margin: 20px 0 0; font-size: 15px; color: var(--muted); }
 .home-page .practice-routes a { padding-block: 10px; color: var(--accent-strong); text-decoration: underline; text-decoration-thickness: 1px; }
 .home-page .practice-routes a:hover { color: var(--ink); }
@@ -163,6 +164,9 @@
   left: 0;
   width: max-content;
   max-width: 220px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
   padding: 8px 11px;
   background: var(--ink);
   color: var(--paper);
@@ -172,6 +176,7 @@
   pointer-events: none;
 }
 .home-page .proof-logo:is(:hover, :focus-visible)::after { display: block; }
+.home-page .proof-logos li:nth-child(2) .proof-logo::after { left: 50%; transform: translateX(-50%); }
 .home-page .proof-logos li:nth-child(3n) .proof-logo::after { left: auto; right: 0; }
 .home-page .proof-volna { width: 118px; }
 /* Frame the supplied Volna wordmark without changing the image. */
@@ -197,7 +202,7 @@
 .home-page .proof-sse img { max-height: 37px; }
 .home-page .proof-carnegie { width: 124px; }
 .home-page .proof-kennan { width: 126px; }
-.home-page .proof-delfi { width: 52px; }
+.home-page .proof-cepa { width: 52px; }
 .home-page .proof-guardian { width: 102px; max-width: 100%; }
 .home-page .proof-bloomberg { width: 105px; max-width: 100%; }
 .home-page .proof-atlantic { width: 106px; max-width: 100%; }
@@ -219,8 +224,6 @@
   .home-page .proof-logos { column-gap: 16px; }
   .home-page .proof-logos-projects .proof-logo { width: 88px; }
   .home-page .proof-logo::after { max-width: 150px; }
-  .home-page .proof-logos li:nth-child(2) .proof-logo::after { left: 50%; transform: translateX(-50%); }
-  .home-page .proof-logos li:last-child .proof-logo::after { left: auto; right: 0; }
 }
 @media (max-width: 1150px) {
   .home-page :is(.topbar, .home-hero, .home-about, .interviews-preview, .hero-routes, .footer, .digest-grid, .more-work-head) { width: calc(100% - 64px); }
@@ -257,6 +260,7 @@
   .home-page .name-highlight { padding: 0 10px 9px; }
   .home-page .home-name-note { font-size: 11px; line-height: 1.6; }
   .home-page .lead.role-line { font-size: 20px; line-height: 1.42; margin-top: 25px; }
+  .home-page .home-focus { font-size: 16px; }
   .home-page .lead { font-size: 13px; max-width: 42ch; margin-top: 22px; }
   .home-page .home-latest { padding: 20px 20px 36px; }
   .home-page .cards-intro { gap: 15px; padding-bottom: 14px; }
