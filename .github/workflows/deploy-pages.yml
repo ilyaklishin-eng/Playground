@@ -169,7 +169,8 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "${INDEXNOW_KEY:-}" ]; then
-            echo "INDEXNOW_KEY is empty; skipping IndexNow submission."
+            echo "::notice::IndexNow skipped: INDEXNOW_KEY is not configured."
+            echo "IndexNow: skipped (no key configured)." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           if printf '%s' '${{ env.PAGES_DOMAIN }}' | grep -E -q '<MY_DOMAIN>|\\.example$'; then
@@ -194,23 +195,18 @@ jobs:
               BEFORE="$(git rev-list --max-parents=0 "$AFTER")"
             fi
 
-            git diff --name-only "$BEFORE" "$AFTER" \
+            if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+              git fetch --no-tags --depth=1 origin "$BEFORE"
+            fi
+            git diff --name-only --no-renames "$BEFORE" "$AFTER" \
               | awk '/^reputation-case\/site\/.*\.(html|xml)$/ {print}' \
               | while read -r file; do
                   rel="${file#reputation-case/site/}"
-                  if [ "$rel" = "index.html" ]; then
-                    echo "$DOMAIN/"
-                  elif [ "$rel" = "posts/index.html" ]; then
-                    echo "$DOMAIN/posts/"
-                  elif [ "$rel" = "about/index.html" ]; then
-                    echo "$DOMAIN/about/"
-                  elif [ "$rel" = "insights/index.html" ]; then
-                    echo "$DOMAIN/insights/"
-                  elif [ "$rel" = "archive/index.html" ]; then
-                    echo "$DOMAIN/archive/"
-                  else
-                    echo "$DOMAIN/$rel"
-                  fi
+                  case "$rel" in
+                    index.html|*/index.html) rel="${rel%index.html}" ;;
+                    404.html) continue ;;
+                  esac
+                  printf '%s/%s\n' "$DOMAIN" "$rel"
                 done >> urls.txt
           fi
 

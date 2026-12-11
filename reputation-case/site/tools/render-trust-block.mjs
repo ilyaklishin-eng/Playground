@@ -64,12 +64,12 @@ const SECONDARY_REFERENCES = [
   },
   {
     name: "The Insider",
-    href: "https://theins.ru/en/opinion/ilya-klishin/252347",
+    href: "https://theins.press/en/opinion/ilya-klishin/252347",
     rel: "noopener noreferrer",
   },
   {
     name: "The Moscow Times",
-    href: "https://www.themoscowtimes.com/author/ilya-klishin",
+    href: "https://www.themoscowtimes.com/authors/ilya-klishin",
     rel: "me noopener noreferrer",
   },
   {

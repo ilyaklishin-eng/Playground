@@ -231,6 +231,9 @@
       "slug": "en-001-putin-macron-talks-and-the-russia-expertise-gap",
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "Some accounts traced Putin’s remark to a song by Krasnaya Plesen. Klishin remembers classmates listening to the band in the 1990s. He also remembers hearing the rhyme long before he heard the song. Finding a lyric online can settle what a band sang without telling you where a politician picked it up."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -282,6 +285,9 @@
       "slug": "en-002-mass-protests-lessons-from-a-decade",
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "Should the crowd have gone to the Kremlin instead of Bolotnaya Square? Klishin doubts that a different meeting place would have changed the outcome. He sees a more lasting change in the thousands of people across Russia who had now raised money, signed a petition or joined a demonstration."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -332,6 +338,9 @@
       "slug": "en-019-commentary-on-pressure-against-independent-media-institutions",
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "TV Rain had covered the protests in support of Alexei Navalny. It also regularly put officials and deputies from the ruling party on air. The designation surprised people who thought this mix of guests offered some protection. Klishin noticed how quickly the conversation turned to guessing which newsroom would be next."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -439,6 +448,9 @@
       "slug": "en-024-the-dilemma-of-the-great-terror-how-to-report-roman-protasevichs-confess",
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "A headline can quote a prisoner accurately and still mislead the reader. A reporter watching the broadcast could verify what Protasevich said on camera. The recording could hardly tell the reporter what had happened to him before the camera started rolling. Klishin finds an earlier version of this problem in American accounts of the Moscow show trials."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -763,6 +775,9 @@
       "slug": "en-026-luiza-rozova-and-the-helpless-intellectual",
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "The venue mattered. Rovesnik, a bar near Moscow’s Pushkin Square, was one of the few places in the city where the owners publicly took sides on political issues. The backlash soon turned to remarks Rozova made in an impromptu interview. Klishin wonders how well his own views on international politics at eighteen would have stood up to the same scrutiny."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -1044,6 +1059,9 @@
       "slug": "en-027-four-ways-the-kremlin-could-block-western-social-networks-in-russia",
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "In February 2021, one possibility seemed especially hard for a user to recognize. A video might take five attempts to load while a Russian competitor worked perfectly. The disruption might last only as long as a street protest. To the viewer it would look like a bad connection."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -1145,6 +1163,9 @@
       "slug": "en-029-warning-an-army-of-russian-trolls-has-invaded-tiktok",
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "Under videos about the protests in Khabarovsk and Belarus, Klishin found a familiar pattern. Accounts with long strings of digits for names, no videos and no followers were suddenly eager to debate politics. Other users began making fun of the accounts in the same comment threads where the campaign was supposed to win them over."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -1271,7 +1292,7 @@
       "source": "The Moscow Times",
       "topic": "platform influence",
       "title": "Anonymous Telegram Channels Are Shaping Russia's Daily Life",
-      "digest": "Anonymous Telegram channels ceased to be just rumor mills once they began shaping tone, agenda, and everyday political perception. The line between leaks, manipulation, gossip, and coordination grows harder to draw the more central these channels become.",
+      "digest": "An anonymous Telegram channel claims to have a source in the Kremlin. Who checked the story before it reached the reader?",
       "quote": "\"Anonymous Telegram Channels Are Shaping Russia's Daily Life\" - The Moscow Times",
       "url": "https://www.themoscowtimes.com/2020/09/28/anonymous-telegram-channels-are-shaping-russias-reality-a71588",
       "copies": {
@@ -1279,7 +1300,7 @@
         "DE": "de-028",
         "ES": "es-010"
       },
-      "summary": "Anonymous Telegram channels ceased to be just rumor mills once they began shaping tone, agenda, and everyday political perception. The line between leaks, manipulation, gossip, and coordination grows harder to draw the more central these channels become.",
+      "summary": "An anonymous Telegram channel claims to have a source in the Kremlin. Who checked the story before it reached the reader?",
       "key_ideas": [],
       "quotes": [
         "\"Anonymous Telegram Channels Are Shaping Russia's Daily Life\" - The Moscow Times",
@@ -1302,6 +1323,9 @@
       "slug": "en-032-anonymous-telegram-channels-are-shaping-russias-daily-life",
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "Mark Felt kept his name out of the Watergate coverage. The Washington Post reporters who checked his tips put theirs on the story. On a Russian Telegram channel, the source, the reporter and the publisher could all disappear behind the same pseudonym. A reader had no way to tell how many people had checked a purported Kremlin leak."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -1405,6 +1429,9 @@
       },
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "By April 2020, regional legislatures had already approved the amendments. Putin had also publicly promised a vote. For Klishin, the political value of that second step lay in getting people to turn out and endorse the change in person, just as the authorities were asking them to stay home."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -1495,6 +1522,9 @@
       },
       "role": "authored",
       "sourceLanguage": "ru",
+      "annotationParagraphs": [
+        "At the same meeting where Putin described Russian as an instrument of influence, he proposed a domestic alternative to Wikipedia. Klishin connects the two remarks. A dictionary or an encyclopedia compiled in Moscow claims a particular kind of authority over words that people also use every day in Kyiv, Minsk and Almaty."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -1730,6 +1760,9 @@
       },
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "In 2019, Maria Baronova and Yekaterina Vinokurova announced that they would join RT. Klishin suggests looking at the jobs that disappeared in the preceding decade. Each newsroom that closed left the next journalist looking for work with a shorter list of places to call."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -1775,6 +1808,9 @@
       },
       "role": "authored",
       "sourceLanguage": "ru",
+      "annotationParagraphs": [
+        "In 2018, even reporters sympathetic to the Kremlin were chronicling police efforts to stop the electronic duo’s concerts. Klishin points out two familiar responses that were conspicuously absent: ignoring the tour altogether and running a campaign against the musicians. Police attention gave IC3PEAK the coverage a tour announcement rarely gets."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -2368,6 +2404,9 @@
       "slug": "en-143-private-authoritarianism-how-facebook-and-google-threaten-democracy",
       "role": "authored",
       "sourceLanguage": "ru",
+      "annotationParagraphs": [
+        "One experiment discussed in the essay changed the order in which voters saw search results about candidates. A search engine could give one side an advantage without deleting a single page. Klishin distinguishes the effect of ranking from the separate question of who controls the ranking rules."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -2413,6 +2452,9 @@
       },
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "In Kotovsk, a town in the Tambov region, an explosion at a factory was followed by nearly a day without phone or internet service. Writing in 2016, Klishin used the episode to explain how the authorities could isolate a single town while people in the rest of the country noticed nothing."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -3347,6 +3389,9 @@
       "slug": "en-107-global-voices-putin-and-russian-social-media",
       "role": "authored",
       "sourceLanguage": "en",
+      "annotationParagraphs": [
+        "Twitter could spot and remove automated spam. It had a harder time with people in different Russian cities using their own accounts to push the same hashtag. Klishin describes how the Kremlin drew on regional political activists to do much of the work that software had done badly."
+      ],
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],

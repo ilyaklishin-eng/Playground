@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import { EDITORIAL_TOPICS, TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
 import crypto from "node:crypto";
 import path from "node:path";
 import { execFile as execFileCallback } from "node:child_process";
@@ -200,12 +201,10 @@ const PERSON_SAME_AS = [
   "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B8%D1%88%D0%B8%D0%BD,_%D0%98%D0%BB%D1%8C%D1%8F_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87",
   "https://carnegieendowment.org/russia-eurasia/people/ilya-klishin",
   "https://cepa.org/author/ilia-klishin/",
-  "https://www.themoscowtimes.com/author/ilya-klishin",
+  "https://www.themoscowtimes.com/authors/ilya-klishin",
   "https://www.vedomosti.ru/authors/ilya-klishin",
-  "https://theins.ru/en/opinion/ilya-klishin",
+  "https://theins.press/en/opinions/ilya-klishin",
   "https://snob.ru/profile/28206/about/",
-  "https://rtvi.com/editors-archive/ilya-klishin/",
-  "https://kf.agency/articles/biography",
 ];
 const PERSON_DESCRIPTION =
   "Ilia Klishin is a Russian journalist, media manager, and media consultant based in Vilnius, Lithuania.";
@@ -255,7 +254,7 @@ const PERSON_AFFILIATIONS = [
 const WEBSITE_HAS_PART = [
   buildPageNodeId(`${baseUrl}/`, "WebPage"),
   buildPageNodeId(`${baseUrl}/bio/`, "ProfilePage"),
-  buildPageNodeId(`${baseUrl}/cases/`, "ProfilePage"),
+  buildPageNodeId(`${baseUrl}/cases/`, "WebPage"),
   buildPageNodeId(`${baseUrl}/statement/`, "WebPage"),
   buildPageNodeId(`${baseUrl}/contact/`, "ContactPage"),
   buildPageNodeId(`${baseUrl}/interviews/`, "CollectionPage"),
@@ -266,6 +265,7 @@ const WEBSITE_HAS_PART = [
   buildPageNodeId(`${baseUrl}/posts/`, "CollectionPage"),
 ];
 const STATIC_ENTITY_SECTIONS = [
+  ...TOPIC_PAGES.keys(),
   "index.html",
   "fr/index.html",
   "de/index.html",
@@ -294,6 +294,7 @@ const STATIC_ENTITY_SECTIONS = [
   "search/index.html",
 ];
 const STATIC_SOCIAL_IMAGE_POLICY = new Map([
+  ...Array.from(TOPIC_PAGES.keys(), (file) => [file, "selected"]),
   ["index.html", "default"],
   ["fr/index.html", "default"],
   ["de/index.html", "default"],
@@ -2555,6 +2556,102 @@ const buildCuratedSectionEntries = (scopedEntries = [], section = {}, usedIds = 
   return picked;
 };
 
+const writeEditorialTopics = async (entries) => {
+  // Read dates before overwriting the finished HTML with the intermediate topic template.
+  const topicDates = new Map();
+  const byId = new Map(entries.map((entry) => [entry.item.id, entry]));
+  for (const [file, topic] of TOPIC_PAGES) {
+    const works = topic.items.map((id) => {
+      const entry = byId.get(id);
+      if (!entry || entry.item.locale !== "en" || !isPublicRenderableItem(entry.item) ||
+          normalizeCardRole(entry.item.role) !== CONTENT_ROLE.AUTHORED || !publicSourceUrl(entry.item.url)) {
+        throw new Error(`Invalid publication in ${file}: ${id}`);
+      }
+      return entry;
+    });
+    const list = {
+      "@type": "ItemList",
+      "@id": canonicalUrl(file) + "#reading",
+      name: topic.title + ": writing by Ilia Klishin",
+      numberOfItems: works.length,
+      itemListElement: works.map((entry, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: resolveDisplayTitle(entry.item),
+        url: homeEntryInternalPostUrl(entry),
+      })),
+    };
+    const articles = works.map((entry) => {
+      const { item } = entry;
+      const edition = item.translation;
+      const original = publicSourceUrl(item.url);
+      const language = item.sourceLanguage?.toUpperCase() || "EN";
+      return `        <article class="work-card">
+          <h3><a class="work-title-link" href="${htmlEscape(homeEntryInternalPostUrl(entry))}">${htmlEscape(resolveDisplayTitle(item))}</a></h3>
+          <p>${htmlEscape(previewSummary(item))}</p>
+          <p class="work-meta">${htmlEscape(item.source)} · <time datetime="${htmlEscape(item.date)}">${htmlEscape(item.date)}</time> · <a href="${htmlEscape(original)}">Original (${htmlEscape(language)})</a>${edition ? ` · <a href="${htmlEscape(edition.url)}" hreflang="${htmlEscape(edition.language)}">${htmlEscape(edition.language.toUpperCase())} translation</a>` : ""}</p>
+        </article>`;
+    });
+    const further = topic.further.map(([label, url]) =>
+      `          <li><a href="${htmlEscape(url)}">${htmlEscape(label)}</a></li>`);
+    const html = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>${htmlEscape(topic.title)} | Ilia Klishin</title>
+    <meta name="description" content="${htmlEscape(topic.description)}" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/selected/selected.css" />
+    <script type="application/ld+json">${JSON.stringify(list).replaceAll("<", "\\u003c")}</script>
+  </head>
+  <body>
+    ${renderReaderHeader()}
+    <main class="page selected-page">
+      <section class="selected-hero">
+        <h1>${htmlEscape(topic.title)}</h1>
+        <p>${htmlEscape(topic.intro)}</p>
+        <h2>${htmlEscape(topic.heading)}</h2>
+        <p>${htmlEscape(topic.context)}</p>
+      </section>
+      <section class="cluster">
+        <h2>Writing by <a href="/bio/">Ilia Klishin</a></h2>
+${articles.join("\n")}
+      </section>
+      <section class="cluster">
+        <h2>Further reading</h2>
+        <ul>
+${further.join("\n")}
+          <li><a href="/selected/#${topic.section}">Selected work by subject</a></li>
+        </ul>
+      </section>
+    </main>
+    ${renderReaderFooter()}
+  </body>
+</html>
+`;
+    const target = path.join(siteDir, file);
+    topicDates.set(file, await gitLastmodForAbsolutePath(target));
+    await fs.mkdir(path.dirname(target), { recursive: true });
+    await fs.writeFile(target, html, "utf8");
+  }
+  return topicDates;
+};
+
+// Compare only finished, fingerprinted pages to Git. A changed reading list may come from digests alone.
+const syncTopicDates = async (topicDates) => {
+  for (const [file, previous] of topicDates) {
+    const target = path.join(siteDir, file);
+    const modified = await gitLastmodForAbsolutePath(target);
+    if (!modified || modified === previous) continue;
+    const html = await fs.readFile(target, "utf8");
+    const graph = parseFirstJsonLdGraph(html);
+    const page = graph.find((node) => node["@type"] === "CollectionPage");
+    page.dateModified = modified;
+    await fs.writeFile(target, replaceFirstJsonLdScript(html, { "@context": "https://schema.org", "@graph": graph }), "utf8");
+  }
+};
+
 const buildSelectedSectionsHtml = (entries, idToPostPath = new Map()) => {
   const scoped = entries
     .filter((entry) => entry?.item?.locale === "en")
@@ -2566,6 +2663,7 @@ const buildSelectedSectionsHtml = (entries, idToPostPath = new Map()) => {
 
   const usedIds = new Set();
   const sections = SELECTED_SECTION_CONFIG.map((section) => {
+    const topic = EDITORIAL_TOPICS.find((item) => item.section === section.id);
     const cards = buildCuratedSectionEntries(scoped, section, usedIds);
     if (cards.length === 0) return "";
     const cardsHtml = cards.map((entry) => buildSelectedCardHtml(entry, idToPostPath)).join("\n\n");
@@ -2574,6 +2672,7 @@ const buildSelectedSectionsHtml = (entries, idToPostPath = new Map()) => {
         <div class="cluster-copy">
           <h2>${section.title}</h2>
           <p class="cluster-intro">${section.intro}</p>
+          <a href="/${topic.slug}/">${htmlEscape(topic.title)}</a>
         </div>
         <div class="cluster-grid">
 ${cardsHtml}
@@ -4680,7 +4779,8 @@ const inferStaticSectionKey = (relativePath = "") => {
 const inferStaticPageType = (relativePath = "") => {
   const clean = String(relativePath || "").replace(/^\/+/, "").toLowerCase();
   if (clean.startsWith("contact/")) return "ContactPage";
-  if (clean.startsWith("bio/") || clean.startsWith("cases/")) return "ProfilePage";
+  if (clean.startsWith("bio/")) return "ProfilePage";
+  if (TOPIC_PAGES.has(clean)) return "CollectionPage";
   if (
     clean.startsWith("selected/") ||
     clean.startsWith("interviews/") ||
@@ -4728,7 +4828,7 @@ const replaceFirstJsonLdScript = (html = "", payload = {}) => {
   return html.replace(/<\/head>/i, `    ${script}\n  </head>`);
 };
 
-const applyStaticEntityLayer = async (entries = []) => {
+const applyStaticEntityLayer = async (entries, topicDates) => {
   const buildIso = latestBuildIso(entries);
   const digestsGitLastmod =
     (await gitLastmodForAbsolutePath(path.join(siteDir, "data", "digests.json"), buildIso)) || buildIso;
@@ -4753,9 +4853,13 @@ const applyStaticEntityLayer = async (entries = []) => {
     const homeUrl = languageHomeUrl(htmlLang);
     const breadcrumbItems = [{ name: sectionLabelForLang("home", htmlLang), url: homeUrl }];
     if (canonical !== homeUrl) {
-      breadcrumbItems.push({ name: sectionLabelForLang(sectionKey, htmlLang), url: canonical });
+      const topic = TOPIC_PAGES.get(relativePath);
+      if (topic) breadcrumbItems.push({ name: "Selected Work", url: canonicalUrl("selected/index.html") });
+      breadcrumbItems.push({ name: topic?.title || sectionLabelForLang(sectionKey, htmlLang), url: canonical });
     }
-    const modifiedIso = await gitLastmodForAbsolutePath(fullPath, digestsGitLastmod);
+    const modifiedIso = topicDates.has(relativePath)
+      ? topicDates.get(relativePath) || digestsGitLastmod
+      : await gitLastmodForAbsolutePath(fullPath, digestsGitLastmod);
 
     const existingGraph = parseFirstJsonLdGraph(html);
     const preservedNodes = retainedStaticNodes(existingGraph);
@@ -4792,7 +4896,7 @@ const applyStaticEntityLayer = async (entries = []) => {
     };
 
     let nextHtml = replaceFirstJsonLdScript(html, buildPayload(modifiedIso));
-    if (nextHtml !== html) {
+    if (!topicDates.has(relativePath) && nextHtml !== html) {
       const intendedModifiedIso = (await resolveWorkingTreeTimestamp()) || modifiedIso;
       nextHtml = replaceFirstJsonLdScript(html, buildPayload(intendedModifiedIso));
     }
@@ -4827,6 +4931,8 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
   const htmlLang = toHtmlLang(item.language);
   const postLabels = postUiLabels(htmlLang);
   const sourceCtaLabel = sourceActionLabel(item, htmlLang);
+  const editorialTopic = EDITORIAL_TOPICS.find((topic) => topic.items.includes(itemId));
+  const topicRoute = editorialTopic ? `<li><a href="/${editorialTopic.slug}/">${htmlEscape(editorialTopic.title)}</a></li>` : "";
   const { alternates, xDefaultHref } = getAlternatesForItem(
     item,
     idToPostPath,
@@ -4938,6 +5044,7 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
         headline: displayTitle,
         description,
         abstract: summary || undefined,
+        articleBody: item.annotationParagraphs?.length ? [summary, ...item.annotationParagraphs].join("\n\n") : undefined,
         inLanguage: htmlLang,
         datePublished: publishedIso,
         dateModified: modifiedIso,
@@ -4995,7 +5102,7 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
         </section>${sourceCtaHtml}${edition ? `\n        <p class="meta"><a href="${htmlEscape(edition.url)}" hreflang="${htmlEscape(edition.language)}">${htmlEscape(new Intl.DisplayNames([htmlLang], {type: "language"}).of(edition.language))}</a> · ${htmlEscape(edition.date)}</p>` : ""}
         <section class="post-related">
           <h2>${htmlEscape(postLabels.continueOnSite)}</h2>
-          <ul class="post-routes">
+          <ul class="post-routes">${topicRoute ? `\n            ${topicRoute}` : ""}
             <li><a href="/selected/">${htmlEscape(postLabels.selectedWork)}</a></li>
             <li><a href="/posts/all.html">${htmlEscape(postLabels.fullArchive)}</a></li>
           </ul>
@@ -5380,6 +5487,7 @@ const ROBOTS_SITEMAP_FILES = ["sitemap.xml", "sitemap-core.xml", "sitemap-en.xml
 const SEARCH_BOT_UTILITY_DISALLOWS = ["/data/"];
 const GIT_LASTMOD_TIMEOUT_MS = 30000;
 const LEGACY_POST_REDIRECTS = new Map([
+  ["en-004-interview-on-creating-an-emigrant-focused-media-project.html", VOLNA_INTERVIEW],
   ["de-152-gazetaru-interview-zur-moeglichen-sperre-von-youtube-und-google.html", canonicalUrl("posts/de-152-gazeta-ru-papa-johns.html")],
   ["en-152-gazetaru-interview-on-possible-blocking-of-youtube-and-google.html", canonicalUrl("posts/en-152-gazeta-ru-papa-johns.html")],
   ["es-152-entrevista-en-gazetaru-sobre-posible-bloqueo-de-youtube-y-google.html", canonicalUrl("posts/es-152-gazeta-ru-papa-johns.html")],
@@ -5497,6 +5605,7 @@ const main = async () => {
   }
 
   for (const [legacyPath, targetUrl] of LEGACY_POST_REDIRECTS.entries()) {
+    if (compiledEntries.some((entry) => entry.postPath === legacyPath)) continue;
     await fs.writeFile(path.join(postsDir, legacyPath), buildLegacyRedirectHtml(legacyPath, targetUrl), "utf8");
   }
 
@@ -5593,6 +5702,7 @@ const main = async () => {
     if (error?.code !== "ENOENT") throw error;
   }
   await updateHomeHtmlFirstCards(publicEntries, sourceUrlHealth);
+  const topicDates = await writeEditorialTopics(indexableEntries);
   await applyStaticHeadSeoPolicies();
   await applyStaticSocialPreviewPolicies();
   await applyStaticTrustBlockPolicies();
@@ -5601,9 +5711,10 @@ const main = async () => {
   await applyNavigationUiPolicies();
   await applyStaticLanguageSwitchPolicies();
   await applyStaticPerformancePolicies();
-  await applyStaticEntityLayer(compiledEntries);
+  await applyStaticEntityLayer(compiledEntries, topicDates);
   await applyEditorialIdentity();
   const fingerprintedAssets = await fingerprintStaticAssets();
+  await syncTopicDates(topicDates);
   const sitemapFiles = await buildSitemaps(indexableEntries, idToPostPath, idToCluster, idToIndexStatus);
   for (const file of sitemapFiles) {
     await fs.writeFile(path.join(siteDir, file.name), file.content, "utf8");

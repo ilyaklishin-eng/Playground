@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import { TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
 import path from "node:path";
 import { execFile as execFileCallback } from "node:child_process";
 import { promisify } from "node:util";
@@ -51,6 +52,7 @@ const SOCIAL_OG_IMAGE_BY_TYPE = {
   cases: `${DOMAIN}${FIXED_IMAGE_PUBLIC_DIR}/og-cases-fallback.jpg`,
 };
 const STATIC_SOCIAL_IMAGE_POLICY = new Map([
+  ...Array.from(TOPIC_PAGES.keys(), (file) => [file, "selected"]),
   ["index.html", "default"],
   ["fr/index.html", "default"],
   ["de/index.html", "default"],
@@ -106,6 +108,7 @@ const BUILD_ENV = currentBuildEnv();
 const PRODUCTION_BUILD = isProductionBuild();
 const INCLUDE_DRAFT_OUTPUTS = !PRODUCTION_BUILD;
 const LEGACY_POST_REDIRECT_FILES = new Set([
+  "en-004-interview-on-creating-an-emigrant-focused-media-project.html",
   "de-152-gazetaru-interview-zur-moeglichen-sperre-von-youtube-und-google.html",
   "en-152-gazetaru-interview-on-possible-blocking-of-youtube-and-google.html",
   "es-152-entrevista-en-gazetaru-sobre-posible-bloqueo-de-youtube-y-google.html",
@@ -1024,6 +1027,28 @@ const checkRss = async (entryCount, issues) => {
   }
 };
 
+const checkEditorialTopics = async (issues) => {
+  const selected = await fs.readFile(path.join(SITE_DIR, "selected/index.html"), "utf8");
+  for (const [file, topic] of TOPIC_PAGES) {
+    const html = await fs.readFile(path.join(SITE_DIR, file), "utf8");
+    const canonical = canonicalUrl(file);
+    const nodes = flattenJsonLdNodes(extractJsonLdObjects(html));
+    const page = nodes.find((x) => x["@type"] === "CollectionPage" && x.url === canonical);
+    const list = nodes.find((x) => x["@id"] === canonical + "#reading");
+    const links = Array.from(html.matchAll(/<a class="work-title-link" href="([^"]+)"/g), (match) => match[1]);
+    if (!selected.includes('href="/' + topic.slug + '/"') || !list || page?.mainEntity?.["@id"] !== list["@id"] ||
+        !links.length || links.length !== topic.items.length || new Set(links).size !== links.length ||
+        list.numberOfItems !== links.length || list.itemListElement?.length !== links.length ||
+        links.some((url, i) => list.itemListElement[i]?.url !== url || list.itemListElement[i]?.position !== i + 1)) {
+      pushError(issues, "topic.links", "Missing topic link or reading list mismatch: " + file);
+    }
+  }
+  const redirect = await fs.readFile(path.join(POSTS_DIR, "en-004-interview-on-creating-an-emigrant-focused-media-project.html"), "utf8");
+  if (PRODUCTION_BUILD && (!redirect.includes('content="0; url=' + VOLNA_INTERVIEW + '"') || !extractRobotsMeta(redirect).includes("noindex"))) {
+    pushError(issues, "posts.volna.redirect", "Legacy Volna interview must point to the original and stay out of search.");
+  }
+};
+
 const checkSelectedLists = async (issues) => {
   const html = await fs.readFile(path.join(SITE_DIR, "selected", "index.html"), "utf8");
   const nodes = flattenJsonLdNodes(extractJsonLdObjects(html));
@@ -1499,6 +1524,10 @@ const checkHtmlSeoSemantics = async (items, issues) => {
       pushError(issues, "post.jsonld.article.missing", `Post page is missing Article JSON-LD: ${rel}`);
       continue;
     }
+    const expectedBody = item.annotationParagraphs?.length ? [article.abstract, ...item.annotationParagraphs].join("\n\n") : undefined;
+    if (article.articleBody !== expectedBody) {
+      pushError(issues, "post.jsonld.body", "Article text must match the on-site annotation: " + rel);
+    }
     const normalizedRole = normalizeContentRole(item?.role);
     const hasPersonAuthor = hasExplicitPersonAuthor(article.author);
     if (normalizedRole === CONTENT_ROLE.AUTHORED && !hasPersonAuthor) {
@@ -1849,6 +1878,7 @@ const main = async () => {
   await checkInterviewSchemaAttribution(issues);
   await checkRss(indexableItems.length, issues);
   await checkSelectedLists(issues);
+  await checkEditorialTopics(issues);
   await checkSearchIndex(issues);
   await checkRobots(issues);
   await checkHtmlSeoSemantics(items, issues);
