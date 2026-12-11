@@ -71,7 +71,6 @@
 [dir="rtl"] .home-page .topbar #language-list { left: max(14px, (100% - 1320px) / 2); }
 [dir="rtl"] .practice .reading-list small { text-align: right; }
 [dir="rtl"] .practice :is(h1,h2), [dir="rtl"] .home-about h2 { line-height: 1.4; }
-[dir="rtl"] .home-hero-copy #home-title { direction: ltr; justify-content: flex-end; }
 [dir="rtl"] .site-lang-switch { direction: ltr; }
 @media (max-width: 1050px) {
   body .topbar:has(.more-languages) {
@@ -93,9 +92,6 @@
   }
   .topbar:has(.more-languages) .primary-nav a { white-space: nowrap; flex-shrink: 0; }
   body .site-lang-switch #language-list { inset-block-start: 50px; inset-inline-end: 12px; }
-}
-@media (max-width: 700px) {
-  [dir="rtl"] .home-page #home-title { align-items: flex-end; }
 }
 @media (max-width: 480px) {
   body .topbar:has(.more-languages) .site-lang-switch { gap: 9px; }

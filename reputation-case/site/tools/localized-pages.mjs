@@ -133,13 +133,14 @@ export function renderLocalPage(lang, key, items, esc) {
   let body;
   if (home) {
     const [given, family] = c.displayName || ["Ilia", "Klishin"];
+    const separator = lang === "ja" ? '<span class="name-separator">・</span>' : " ";
     const routes = [[reading, c.reading], [url("projects"), c.projects], [url("bio"), c.bio], [url("contact"), c.contact]];
     body = `<section class="home-hero" aria-labelledby="home-title">
       <div class="home-hero-grid">
         <div class="home-hero-copy">
           <p class="eyebrow">${esc(c.role)}</p>
-          <h1 id="home-title" dir="ltr"><span>${esc(given)}</span> <span class="name-highlight">${esc(family)}</span></h1>
-          <p class="home-name-note">${esc(c.alias)}</p>
+          <h1 id="home-title" dir="${lang === "ar" ? "rtl" : "ltr"}"><span>${esc(given)}</span>${separator}<span class="name-highlight">${esc(family)}</span></h1>
+          <p class="home-name-note">${esc(c.homeAlias || c.alias)}</p>
           <p class="lead role-line">${esc(intro)}</p>
           <p class="home-focus">${esc(c.focus)}</p>
           <nav class="practice-routes">${nav(PRACTICE_KEYS)}

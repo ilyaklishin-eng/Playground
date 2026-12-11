@@ -17,7 +17,10 @@
 .home-page .eyebrow { font-size: 13px; font-weight: 400; line-height: 1.6; padding: 0; }
 .home-page .eyebrow::before { display: none; }
 .home-page #home-title { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 132px; line-height: 1.05; font-weight: 800; padding-block: 30px 18px; max-width: none; }
-.home-page:lang(zh) #home-title { font-size: 84px; line-height: 1.16; }
+.home-page:is(:lang(zh), :lang(ko), :lang(ja)) #home-title { font-size: 84px; line-height: 1.16; }
+.home-page:is(:lang(ja), :lang(ko)) .name-highlight { padding-block: 0.08em 0.04em; }
+.home-page:lang(ja) #home-title { gap: 0; font-size: 76px; }
+.home-page:lang(ar) #home-title { font-size: 106px; line-height: 1.35; }
 .home-page .name-highlight { background: var(--blue); color: var(--paper); padding: 0 18px 11px; }
 .home-page .home-name-note { font-family: var(--font-sans); font-size: 13px; color: var(--muted); margin: 0; }
 .home-page .lead { font-family: var(--font-sans); font-size: 15px; line-height: 1.55; color: var(--muted); font-weight: 400; margin: 37px 0 0; max-width: 32ch; align-self: end; }
@@ -209,6 +212,7 @@
 .home-page .proof-atlantic { width: 106px; max-width: 100%; }
 .home-page .proof-kennan img { filter: grayscale(1); mix-blend-mode: multiply; }
 @media (max-width: 1200px) {
+  .home-page:lang(ja) #home-title { font-size: 68px; }
   .home-page .home-hero-grid { gap: 45px; grid-template-columns: minmax(0,1.75fr) minmax(0,1fr); }
   .home-page .proof-logos { column-gap: 18px; }
   .home-page .proof-rain { font-size: 18px; gap: 5px; }
@@ -258,7 +262,9 @@
   .home-page .home-hero-copy { display: block; }
   .home-page .eyebrow { font-size: 11px; }
   .home-page #home-title { flex-direction: column; align-items: flex-start; gap: 5px; font-size: 68px; padding-block: 25px 18px; line-height: .99; }
-  .home-page:lang(zh) #home-title { font-size: 60px; }
+  .home-page:is(:lang(zh), :lang(ko), :lang(ja)) #home-title { font-size: 60px; gap: 5px; }
+  .home-page .name-separator { display: none; }
+  .home-page:lang(ar) #home-title { font-size: 68px; }
   .home-page .name-highlight { padding: 0 10px 9px; }
   .home-page .home-name-note { font-size: 11px; line-height: 1.6; }
   .home-page .lead.role-line { font-size: 20px; line-height: 1.42; margin-top: 25px; }
