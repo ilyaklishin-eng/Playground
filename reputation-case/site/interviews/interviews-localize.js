@@ -1,4 +1,22 @@
 const CONTENT_BY_URL = {
+  "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/": {
+    en: {
+      title: "Volna, the news network built for the new Russian diaspora",
+      description: "Four years after Volna’s launch in Lithuania, Veronica Snoj of The Fix asks Ilia Klishin how local editors in seven countries decide what to cover.",
+    },
+    fr: {
+      title: "Volna, un réseau de médias locaux pour la nouvelle diaspora russe",
+      description: "Quatre ans après le lancement de Volna en Lituanie, Veronica Snoj (The Fix) demande à Ilia Klishin comment les rédactions locales de sept pays choisissent leurs sujets.",
+    },
+    de: {
+      title: "Volna: Lokaljournalismus für die neue russische Diaspora",
+      description: "Vier Jahre nach dem Start von Volna in Litauen fragt Veronica Snoj von The Fix Ilia Klishin, wie die Lokalredaktionen in sieben Ländern ihre Themen auswählen.",
+    },
+    es: {
+      title: "Volna, una red de medios locales para la nueva diáspora rusa",
+      description: "Cuatro años después del lanzamiento de Volna en Lituania, Veronica Snoj, de The Fix, pregunta a Ilia Klishin cómo eligen sus temas las redacciones locales de siete países.",
+    },
+  },
   "https://www.youtube.com/watch?v=Bx8Mv4fW2XI": {
     en: {
       title:

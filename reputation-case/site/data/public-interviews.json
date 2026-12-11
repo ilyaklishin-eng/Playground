@@ -1,9 +1,32 @@
 {
-  "generated_at": "2025-09-23T00:00:00.000Z",
+  "generated_at": "2026-09-14T00:00:00.000Z",
   "counts": {
-    "total": 60
+    "total": 64
   },
   "items": [
+    {
+      "date": "2026-09-14",
+      "displayDate": "September 14, 2026",
+      "language": "EN",
+      "format": "Feature",
+      "section": "features",
+      "role": "reference",
+      "title": "Volna, the news network built for the new Russian diaspora",
+      "description": "Four years after Volna’s launch in Lithuania, Veronica Snoj of The Fix asks Ilia Klishin how local editors in seven countries decide what to cover.",
+      "url": "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/",
+      "languageCode": "en",
+      "languageLabel": "English",
+      "formatLabel": "Feature",
+      "status": "published",
+      "surface": "public",
+      "locale": "en",
+      "outlet": "The Fix",
+      "isoDate": "2026-09-14",
+      "formatTokens": [
+        "text"
+      ],
+      "ts": 1789344000000
+    },
     {
       "date": "2025-09-23",
       "displayDate": "September 23, 2025",
@@ -349,6 +372,29 @@
         "video"
       ],
       "ts": 1326153600000
+    },
+    {
+      "date": "2026-09-14",
+      "displayDate": "14 septembre 2026",
+      "language": "FR",
+      "format": "Feature",
+      "section": "features",
+      "role": "reference",
+      "title": "Volna, un réseau de médias locaux pour la nouvelle diaspora russe",
+      "description": "Quatre ans après le lancement de Volna en Lituanie, Veronica Snoj (The Fix) demande à Ilia Klishin comment les rédactions locales de sept pays choisissent leurs sujets.",
+      "url": "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/",
+      "languageCode": "en",
+      "languageLabel": "Anglais",
+      "formatLabel": "Grand format",
+      "status": "published",
+      "surface": "public",
+      "locale": "fr",
+      "outlet": "The Fix",
+      "isoDate": "2026-09-14",
+      "formatTokens": [
+        "text"
+      ],
+      "ts": 1789344000000
     },
     {
       "date": "2025-09-23",
@@ -697,6 +743,29 @@
       "ts": 1326153600000
     },
     {
+      "date": "2026-09-14",
+      "displayDate": "14. September 2026",
+      "language": "DE",
+      "format": "Feature",
+      "section": "features",
+      "role": "reference",
+      "title": "Volna: Lokaljournalismus für die neue russische Diaspora",
+      "description": "Vier Jahre nach dem Start von Volna in Litauen fragt Veronica Snoj von The Fix Ilia Klishin, wie die Lokalredaktionen in sieben Ländern ihre Themen auswählen.",
+      "url": "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/",
+      "languageCode": "en",
+      "languageLabel": "Englisch",
+      "formatLabel": "Feature",
+      "status": "published",
+      "surface": "public",
+      "locale": "de",
+      "outlet": "The Fix",
+      "isoDate": "2026-09-14",
+      "formatTokens": [
+        "text"
+      ],
+      "ts": 1789344000000
+    },
+    {
       "date": "2025-09-23",
       "displayDate": "23. September 2025",
       "language": "DE",
@@ -1041,6 +1110,29 @@
         "video"
       ],
       "ts": 1326153600000
+    },
+    {
+      "date": "2026-09-14",
+      "displayDate": "14 de septiembre de 2026",
+      "language": "ES",
+      "format": "Feature",
+      "section": "features",
+      "role": "reference",
+      "title": "Volna, una red de medios locales para la nueva diáspora rusa",
+      "description": "Cuatro años después del lanzamiento de Volna en Lituania, Veronica Snoj, de The Fix, pregunta a Ilia Klishin cómo eligen sus temas las redacciones locales de siete países.",
+      "url": "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/",
+      "languageCode": "en",
+      "languageLabel": "Inglés",
+      "formatLabel": "Reportaje",
+      "status": "published",
+      "surface": "public",
+      "locale": "es",
+      "outlet": "The Fix",
+      "isoDate": "2026-09-14",
+      "formatTokens": [
+        "text"
+      ],
+      "ts": 1789344000000
     },
     {
       "date": "2025-09-23",

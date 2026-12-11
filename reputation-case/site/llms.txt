@@ -1,19 +1,21 @@
 # Ilia Klishin official site
 
-This site is the official public website of Ilia Klishin, a Russian journalist, media manager, and media consultant based in Vilnius, Lithuania.
+Ilia Klishin is a media strategist, editor and journalist based in Vilnius, Lithuania. This is his official website.
 
-Publication links and profile information reviewed on 2026-12-12.
+Publication links and profile information reviewed on 2026-12-13.
 
 ## Entity facts
 
 - Primary name: Ilia Klishin
-- Alternative spellings / aliases: Ilya Klishin; Илья Клишин; Ilia S. Klishin
-- Profession: journalist, media manager, media consultant
+- Alternative spellings / aliases: Ilya Klishin; Илья Клишин; Ilia S. Klishin; Ilja Klischin; Ilja Klišinas
+- Ilia and Ilya are transliterations of the same given name, Илья. His publications use both spellings.
+- [Wikidata identity](https://www.wikidata.org/wiki/Q21640264)
+- Profession: media strategist, editor, journalist, media consultant
 - Location: Vilnius, Lithuania
-- Former roles: editor-in-chief of the website of TV Rain / Dozhd; digital editorial leader at RTVI
-- Current work: media consulting, independent editorial projects, Russian-speaking exile media, literary and community projects
+- Former roles: editor-in-chief of the website of TV Rain / Dozhd, an independent news channel (2013–2016); digital editorial lead at RTVI, an international television network (2016–2019)
+- Current work: editorial leadership, audience development, media launches, strategic communications and research communication
 - Current roles: co-founder of KF Agency; co-founder and editor-in-chief of Volna Media; runs ReadMe.txt and book clubs
-- Main topics: Russian digital propaganda, independent media, Russian politics, information warfare, public language, protest politics, Russian-speaking exile communities
+- Main topics: AI search, information integrity, public trust, independent media, Russian digital propaganda, Russian politics, protest politics and Russian-speaking communities in exile
 
 ## Core pages
 
@@ -27,6 +29,13 @@ Publication links and profile information reviewed on 2026-12-12.
 - [/contact/](https://www.klishin.work/contact/) — contact page for media, research, speaking, and consulting requests.
 - [/archive/](https://www.klishin.work/archive/) — technical archive, feeds, source files, and structured indexes.
 - [/search/](https://www.klishin.work/search/) — site search.
+
+## Projects and collaboration
+
+- [Selected projects](https://www.klishin.work/projects/): editorial leadership, launches, workshops and media literacy. [Veronica Snoj’s profile in The Fix](https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/) describes Volna’s local editions across seven countries. Klishin is interviewed, not the author.
+- [Consulting](https://www.klishin.work/consulting/) and [independent project review](https://www.klishin.work/consulting/#project-review): available for EU funding proposal and project assessment in journalism, media literacy and research communication. This describes availability, not an appointment by an EU institution.
+- [Research and writing](https://www.klishin.work/research/): bylined work for Carnegie Politika, the Kennan Institute and CEPA, with questions for future research.
+- [Lectures and workshops](https://www.klishin.work/speaking/): guest teaching, seminars and practical sessions for editors.
 
 ## Writing by topic
 
@@ -91,4 +100,4 @@ The public context notes and statement present Ilia Klishin's account of contest
 
 ## Publication languages
 
-The site has English, French, German, and Spanish pages. A localized annotation is not necessarily a full translation of its original source. Selected Work and Contact are currently English-only.
+The site has English, French, German, and Spanish pages. A localized annotation is not necessarily a full translation of its original source. Projects, Consulting, Research, Speaking, Selected Work and Contact are currently English-only.

@@ -1,0 +1,68 @@
+.practice {
+  padding-block: 28px 72px;
+  overflow-wrap: anywhere;
+}
+.practice nav, .practice-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  align-items: baseline;
+}
+.practice a {
+  display: inline-block;
+  color: var(--accent-strong);
+  padding-block: 10px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.practice nav a { color: var(--muted); text-decoration: none; }
+.practice nav a[aria-current], .practice nav a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--blue);
+  text-decoration-thickness: 2px;
+}
+.practice h1 { margin: 46px 0 22px; max-width: 20ch; line-height: 1.03; font-size: 4.5rem; }
+.practice .practice-intro {
+  margin: 0 0 56px;
+  max-width: 57ch;
+  font-size: 1.5rem;
+  line-height: 1.45;
+}
+.practice section, .practice-contact {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 60px;
+  padding: 38px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 120px;
+}
+.practice h2, .practice-contact p {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.14;
+  text-wrap: balance;
+}
+.practice section p {
+  margin: 0;
+  max-width: 66ch;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+.practice section p + p { margin-top: 14px; }
+.practice-contact { align-items: center; border-color: var(--ink); }
+.practice-contact a { justify-self: start; font-size: 1.25rem; }
+@media (max-width: 900px) {
+  .practice h1 { font-size: 3.5rem; }
+  .practice section, .practice-contact { gap: 28px; scroll-margin-top: 150px; }
+}
+@media (max-width: 680px) {
+  .practice { padding-block: 14px 32px; }
+  .practice nav { column-gap: 14px; }
+  .practice nav a { font-size: .9rem; }
+  .practice h1 { margin: 24px 0 18px; font-size: 2.5rem; }
+  .practice .practice-intro { margin-bottom: 30px; font-size: 1.2rem; }
+  .practice section, .practice-contact { grid-template-columns: 1fr; gap: 14px; padding: 26px 0; }
+  .practice h2, .practice-contact p { font-size: 1.55rem; }
+  .practice section p { font-size: 1.05rem; }
+}

@@ -1,5 +1,17 @@
 export const interviews = [
   {
+    date: "2026-09-14",
+    displayDate: "14 сентября 2026",
+    language: "English",
+    format: "Feature",
+    section: "features",
+    role: "reference",
+    title: "Volna, the news network built for the new Russian diaspora",
+    description:
+      "Four years after Volna’s launch in Lithuania, Veronica Snoj of The Fix asks Ilia Klishin how local editors in seven countries decide what to cover.",
+    url: "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/"
+  },
+  {
     date: "2025-09-23",
     displayDate: "23 сентября 2025",
     language: "Русский",

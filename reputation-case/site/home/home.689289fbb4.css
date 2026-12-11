@@ -21,6 +21,9 @@
 .home-page .home-name-note { font-family: var(--font-sans); font-size: 13px; color: var(--muted); margin: 0; }
 .home-page .lead { font-family: var(--font-sans); font-size: 15px; line-height: 1.55; color: var(--muted); font-weight: 400; margin: 37px 0 0; max-width: 32ch; align-self: end; }
 .home-page .lead.role-line { font-size: 25px; line-height: 1.42; color: var(--ink); max-width: 57ch; }
+.home-page .practice-routes { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 22px; margin: 20px 0 0; font-size: 15px; color: var(--muted); }
+.home-page .practice-routes a { padding-block: 10px; color: var(--accent-strong); text-decoration: underline; text-decoration-thickness: 1px; }
+.home-page .practice-routes a:hover { color: var(--ink); }
 .home-page .work-section { margin: 0; padding: 0; border: 0; background: none; }
 .home-page .home-latest { background: var(--ink); color: var(--paper); padding: 42px max(60px, calc((100% - 1320px) / 2)) 54px; }
 .home-page .cards-intro { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin: 0; padding: 0 0 26px; border-bottom: 1px solid #454a46; }

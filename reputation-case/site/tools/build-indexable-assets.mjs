@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import { EDITORIAL_TOPICS, TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
+import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
 import crypto from "node:crypto";
 import path from "node:path";
 import { execFile as execFileCallback } from "node:child_process";
@@ -130,6 +131,7 @@ const FINGERPRINTABLE_ASSETS = [
   { source: "identity.css", aliases: ["/identity.css"] },
   { source: "posts/post.css", aliases: ["/posts/post.css"] },
   { source: "selected/selected.css", aliases: ["/selected/selected.css"] },
+  { source: "professional.css", aliases: ["/professional.css"] },
   { source: "styles.css", aliases: ["/styles.css", "./styles.css"] },
   { source: "home/home.css", aliases: ["/home/home.css", "./home.css", "../home.css"] },
   // app.js is the canonical home-feed source; the build fingerprints it into /app.<hash>.js and rewrites HTML references.
@@ -191,8 +193,9 @@ const pageFragmentForType = (pageType = "WebPage") =>
     }[String(pageType || "").trim()] || "webpage"
   );
 const buildPageNodeId = (canonical = "", pageType = "WebPage") => `${canonical}#${pageFragmentForType(pageType)}`;
-const PERSON_ALT_NAMES = ["Ilya Klishin", "Ilia S. Klishin", "Илья Клишин"];
+const PERSON_ALT_NAMES = ["Ilya Klishin", "Ilia S. Klishin", "Илья Клишин", "Ilja Klischin", "Ilja Klišinas"];
 const PERSON_SAME_AS = [
+  "https://www.wikidata.org/wiki/Q21640264",
   "https://www.linkedin.com/in/ilia-klishin-20282a1b/",
   "https://x.com/Vorewig",
   "https://www.instagram.com/vorewig",
@@ -207,18 +210,25 @@ const PERSON_SAME_AS = [
   "https://snob.ru/profile/28206/about/",
 ];
 const PERSON_DESCRIPTION =
-  "Ilia Klishin is a Russian journalist, media manager, and media consultant based in Vilnius, Lithuania.";
-const PERSON_JOB_TITLES = ["Journalist", "Media manager", "Media consultant"];
+  "Ilia Klishin is a media strategist, editor and journalist based in Vilnius, Lithuania. He co-founded KF Agency and is co-founder and editor-in-chief of Volna.";
+const PERSON_JOB_TITLES = ["Media strategist", "Editor", "Journalist", "Media consultant", "Editor-in-chief of Volna"];
 const PERSON_KNOWS_ABOUT = [
-  "Russian digital propaganda",
+  "Media strategy",
+  "Editorial leadership",
+  "Audience development",
+  "Strategic communications",
+  "AI search and journalism",
+  "Information integrity",
+  "Public trust",
+  "Media literacy",
+  "Research communication",
   "Independent media",
+  "Russian digital propaganda",
   "Russian politics",
   "Information warfare",
   "Public language",
   "Protest politics",
   "Russian-speaking exile communities",
-  "Media strategy",
-  "Editorial systems",
 ];
 const PERSON_AFFILIATIONS = [
   {
@@ -252,6 +262,7 @@ const PERSON_AFFILIATIONS = [
   },
 ];
 const WEBSITE_HAS_PART = [
+  ...Array.from(PROFESSIONAL_PAGES.keys(), (file) => buildPageNodeId(canonicalUrl(file), "WebPage")),
   buildPageNodeId(`${baseUrl}/`, "WebPage"),
   buildPageNodeId(`${baseUrl}/bio/`, "ProfilePage"),
   buildPageNodeId(`${baseUrl}/cases/`, "WebPage"),
@@ -265,6 +276,7 @@ const WEBSITE_HAS_PART = [
   buildPageNodeId(`${baseUrl}/posts/`, "CollectionPage"),
 ];
 const STATIC_ENTITY_SECTIONS = [
+  ...PROFESSIONAL_PAGES.keys(),
   ...TOPIC_PAGES.keys(),
   "index.html",
   "fr/index.html",
@@ -294,6 +306,7 @@ const STATIC_ENTITY_SECTIONS = [
   "search/index.html",
 ];
 const STATIC_SOCIAL_IMAGE_POLICY = new Map([
+  ...Array.from(PROFESSIONAL_PAGES.keys(), (file) => [file, "default"]),
   ...Array.from(TOPIC_PAGES.keys(), (file) => [file, "selected"]),
   ["index.html", "default"],
   ["fr/index.html", "default"],
@@ -725,7 +738,7 @@ const toIsoTimestamp = (value = "") => {
   return new Date(ts).toISOString();
 };
 
-const canonicalUrl = (relativePath = "") => {
+function canonicalUrl(relativePath = "") {
   const clean = String(relativePath || "").replace(/^\/+/, "");
   if (!clean || clean === "index.html") return `${baseUrl}/`;
   if (clean.endsWith("/index.html")) {
@@ -733,7 +746,7 @@ const canonicalUrl = (relativePath = "") => {
     return `${baseUrl}/${dir}/`;
   }
   return `${baseUrl}/${clean}`;
-};
+}
 
 const stripUrlQueryAndHash = (value = "") => String(value || "").split("#")[0].split("?")[0].trim();
 
@@ -2556,6 +2569,52 @@ const buildCuratedSectionEntries = (scopedEntries = [], section = {}, usedIds = 
   return picked;
 };
 
+const writeProfessionalPages = async (dates) => {
+  for (const [file, page] of PROFESSIONAL_PAGES) {
+    const navigation = Array.from(PROFESSIONAL_PAGES, ([target, item]) =>
+      `<a href="/${target.replace(/index\.html$/, "")}"${target === file ? ' aria-current="page"' : ""}>${htmlEscape(item.label)}</a>`);
+    const rows = page.sections.map(({ id, heading, text, detail, links }) => {
+      const reading = links.map(([label, url]) => `<a href="${htmlEscape(url)}">${htmlEscape(label)}</a>`);
+      return `      <section id="${id}">
+        <h2>${htmlEscape(heading)}</h2>
+        <div>
+          <p>${htmlEscape(text)}</p>${detail ? `\n          <p>${htmlEscape(detail)}</p>` : ""}
+          <p class="practice-links">${reading.join(" ")}</p>
+        </div>
+      </section>`;
+    });
+    const target = path.join(siteDir, file);
+    dates.set(file, await gitLastmodForAbsolutePath(target));
+    await fs.mkdir(path.dirname(target), { recursive: true });
+    await fs.writeFile(target, `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>${htmlEscape(page.title)} | Ilia Klishin</title>
+    <meta name="description" content="${htmlEscape(page.description)}" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/professional.css" />
+  </head>
+  <body>
+    ${renderReaderHeader()}
+    <main class="page practice">
+      <nav aria-label="Professional work">${navigation.join(" ")}</nav>
+      <h1>${htmlEscape(page.title)}</h1>
+      <p class="practice-intro">${htmlEscape(page.intro)}</p>
+${rows.join("\n")}
+      <div class="practice-contact">
+        <p>${htmlEscape(page.invitation)}</p>
+        <a href="/contact/">${htmlEscape(page.action)}</a>
+      </div>
+    </main>
+    ${renderReaderFooter()}
+  </body>
+</html>
+`, "utf8");
+  }
+};
+
 const writeEditorialTopics = async (entries) => {
   // Read dates before overwriting the finished HTML with the intermediate topic template.
   const topicDates = new Map();
@@ -2646,7 +2705,7 @@ const syncTopicDates = async (topicDates) => {
     if (!modified || modified === previous) continue;
     const html = await fs.readFile(target, "utf8");
     const graph = parseFirstJsonLdGraph(html);
-    const page = graph.find((node) => node["@type"] === "CollectionPage");
+    const page = graph.find((node) => node["@type"] === inferStaticPageType(file));
     page.dateModified = modified;
     await fs.writeFile(target, replaceFirstJsonLdScript(html, { "@context": "https://schema.org", "@graph": graph }), "utf8");
   }
@@ -3720,7 +3779,7 @@ const buildDirectionalRelatedLink = (label, entry) => {
 
 const homeStatusRank = (value = "") => (isPublishedStatus(value) ? 0 : 1);
 const HOME_PINNED_IDS = {
-  EN: ["en-157", "en-156", "en-155", "en-154", "en-009", "en-141", "en-107", "en-108", "en-002"],
+  EN: ["en-154", "en-155", "en-157", "en-156", "en-009", "en-141", "en-107", "en-108", "en-002"],
 };
 const HOME_EXCLUDED_IDS = {
   EN: new Set(["en-017"]),
@@ -4855,7 +4914,8 @@ const applyStaticEntityLayer = async (entries, topicDates) => {
     if (canonical !== homeUrl) {
       const topic = TOPIC_PAGES.get(relativePath);
       if (topic) breadcrumbItems.push({ name: "Selected Work", url: canonicalUrl("selected/index.html") });
-      breadcrumbItems.push({ name: topic?.title || sectionLabelForLang(sectionKey, htmlLang), url: canonical });
+      const label = topic?.title || PROFESSIONAL_PAGES.get(relativePath)?.title || sectionLabelForLang(sectionKey, htmlLang);
+      breadcrumbItems.push({ name: label, url: canonical });
     }
     const modifiedIso = topicDates.has(relativePath)
       ? topicDates.get(relativePath) || digestsGitLastmod
@@ -5703,6 +5763,7 @@ const main = async () => {
   }
   await updateHomeHtmlFirstCards(publicEntries, sourceUrlHealth);
   const topicDates = await writeEditorialTopics(indexableEntries);
+  await writeProfessionalPages(topicDates);
   await applyStaticHeadSeoPolicies();
   await applyStaticSocialPreviewPolicies();
   await applyStaticTrustBlockPolicies();

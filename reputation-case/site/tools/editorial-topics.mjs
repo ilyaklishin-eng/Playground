@@ -54,6 +54,7 @@ export const EDITORIAL_TOPICS = [
     items: ["en-157", "en-122"],
     further: [
       ["Klishin in The Insider: how the nineteenth-century émigré press reached Russia", "https://theins.press/en/opinion/ilya-klishin/252347"],
+      ["The Fix on Volna’s local editions across seven countries", "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/"],
       ["7x7 interviews Klishin about starting Volna in Lithuania (in Russian)", VOLNA_INTERVIEW],
       ["The Fix on Volna and two other publications for new arrivals", "https://thefix.media/2022/08/22/russian-media-of-the-new-diaspora-a-look-at-three-projects/"],
       ["Volna’s local editions", "https://linktr.ee/volnamedia"],

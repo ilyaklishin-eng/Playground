@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import { TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
+import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
 import path from "node:path";
 import { execFile as execFileCallback } from "node:child_process";
 import { promisify } from "node:util";
@@ -53,6 +54,7 @@ const SOCIAL_OG_IMAGE_BY_TYPE = {
 };
 const STATIC_SOCIAL_IMAGE_POLICY = new Map([
   ...Array.from(TOPIC_PAGES.keys(), (file) => [file, "selected"]),
+  ...Array.from(PROFESSIONAL_PAGES.keys(), (file) => [file, "default"]),
   ["index.html", "default"],
   ["fr/index.html", "default"],
   ["de/index.html", "default"],
@@ -82,6 +84,7 @@ const FINGERPRINTED_ASSET_SOURCES = [
   "identity.css",
   "styles.css",
   "home/home.css",
+  "professional.css",
   "app.js",
   "bio/bio.css",
   "cases/cases.css",
@@ -1027,6 +1030,21 @@ const checkRss = async (entryCount, issues) => {
   }
 };
 
+const checkProfessionalPages = async (issues) => {
+  const home = await fs.readFile(path.join(SITE_DIR, "index.html"), "utf8");
+  for (const [file, page] of PROFESSIONAL_PAGES) {
+    const html = await fs.readFile(path.join(SITE_DIR, file), "utf8");
+    const canonical = canonicalUrl(file);
+    const nodes = flattenJsonLdNodes(extractJsonLdObjects(html));
+    const hasPage = nodes.some((node) => hasSchemaType(node, "WebPage") && node.url === canonical);
+    if (!hasPage || !home.includes(`href="${new URL(canonical).pathname}"`) ||
+        !html.includes('href="/contact/"') || !html.includes(`<h1>${page.title}</h1>`) ||
+        page.sections.some(({ id }) => !html.includes(`<section id="${id}">`))) {
+      pushError(issues, "professional.page", "Missing professional page, heading, section or link: " + file);
+    }
+  }
+};
+
 const checkEditorialTopics = async (issues) => {
   const selected = await fs.readFile(path.join(SITE_DIR, "selected/index.html"), "utf8");
   for (const [file, topic] of TOPIC_PAGES) {
@@ -1878,6 +1896,7 @@ const main = async () => {
   await checkInterviewSchemaAttribution(issues);
   await checkRss(indexableItems.length, issues);
   await checkSelectedLists(issues);
+  await checkProfessionalPages(issues);
   await checkEditorialTopics(issues);
   await checkSearchIndex(issues);
   await checkRobots(issues);
