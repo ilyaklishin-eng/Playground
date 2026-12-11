@@ -1,4 +1,4 @@
-import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { PROFESSIONAL_PAGES, carnegie } from "./professional-pages.mjs";
 import { PRACTICE_KEYS, PRIMARY_LANGUAGES, sectionUrl } from "./site-languages.mjs";
 import { renderReaderHeader, renderReaderFooter } from "./site-layout-config.mjs";
 import fr from "./locales/fr.mjs";
@@ -75,12 +75,27 @@ function authoredEdition(items, id, lang, copy) {
   return [copy.readings[id], href, item.source + " · " + date.slice(0, 4) + " · " + language.toUpperCase()];
 }
 
+// Translations ship separately. Retain the source and service for sections still in those editions.
+const translationOnlySections = {
+  research: [{ id: "fellowship", links: [] }],
+  speaking: [{ id: "lectures", service: true, links: [["Carnegie Politika", carnegie]] }],
+};
+
+export function localizedSections(key, lang) {
+  const { sections } = PROFESSIONAL_PAGES.get(key + "/index.html");
+  const available = [...sections, ...(translationOnlySections[key] || [])];
+  return Object.keys(localCopy[lang][key + "Page"].sections).map(id => {
+    const section = available.find(item => item.id === id);
+    if (!section) throw new Error(`Unknown section: ${key}/${lang}/#${id}`);
+    return section;
+  });
+}
+
 function practiceData(key, lang, copy, items) {
-  const original = PROFESSIONAL_PAGES.get(key + "/index.html");
   const content = copy[key + "Page"];
   return {
     intro: content.intro,
-    sections: original.sections.map(({ id, service, organisations, links }) => {
+    sections: localizedSections(key, lang).map(({ id, service, organisations, links }) => {
       const { heading, text } = content.sections[id];
       // Preserve source attribution, but never send a local section link to a missing fragment.
       const sources = key === "research"

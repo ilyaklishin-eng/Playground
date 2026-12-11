@@ -16,8 +16,8 @@ Publication links and profile information reviewed on 2026-12-13.
 - Location: Vilnius, Lithuania
 - Former roles: editor-in-chief of the website of TV Rain / Dozhd, an independent news channel (2013–2016); digital editorial lead at RTVI, an international television network (2016–2019)
 - Current work: editorial leadership, audience development, media launches, strategic communications and research communication
-- Current roles: co-founder of KF Agency; co-founder and editor-in-chief of Volna Media; runs ReadMe.txt and book clubs
-- [Agency work](https://www.klishin.work/consulting/): KF Agency has worked with nearly 100 clients, including businesses, nonprofits and media outlets. This is an agency-wide figure.
+- Current roles: co-founder of KF Agency; co-founder and editor-in-chief of Volna Media; runs ReadMe.txt and a book club in Vilnius
+- [Agency work](https://www.klishin.work/consulting/): KF Agency has worked with nearly 100 clients, including businesses, nonprofits and media outlets. This is an agency-wide figure. Its team audited communications for Greenpeace Russia. Klishin contributed to Stockholm School of Economics projects as a guest lecturer and consultant.
 - [Teaching](https://www.klishin.work/speaking/): co-founded a free journalism school for teenagers in Vilnius and led workshops. [Klishin’s account of the school](https://www.linkedin.com/feed/update/urn:li:activity:7518583736146493440/).
 - Main topics: AI search, information integrity, public trust, independent media, Russian digital propaganda, Russian politics, protest politics and Russian-speaking communities in exile
 
@@ -36,12 +36,12 @@ Publication links and profile information reviewed on 2026-12-13.
 
 ## Projects and collaboration
 
-- [Selected projects](https://www.klishin.work/projects/): editorial leadership, launches, workshops and media literacy. [Veronica Snoj’s profile in The Fix](https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/) describes Volna’s local editions across seven countries. Klishin is interviewed, not the author.
-- [Consulting](https://www.klishin.work/consulting/) and [independent project review](https://www.klishin.work/consulting/#project-review): available for EU funding proposal and project assessment in journalism, media literacy and research communication. This describes availability, not an appointment by an EU institution.
+- [Selected projects](https://www.klishin.work/projects/): editorial leadership, launches, workshops and media literacy. [Veronica Snoj’s profile in The Fix](https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/) describes Volna’s local editions in seven countries across Europe and Central Asia. Klishin is interviewed, not the author.
+- [Consulting](https://www.klishin.work/consulting/) and [audits](https://www.klishin.work/consulting/#project-review): diagnosing stalled audience growth, improving communications within existing budgets, organizational and product audits, strategy sessions, content distribution, hiring, staff training, launches and relaunches.
 - [Newsroom leadership](https://www.klishin.work/projects/#newsrooms): hiring and mobile video at RTVI during the 2017 relaunch. The 60–65% figure is the mobile share of the audience at that time, not an increase in audience size.
 - [Publication launches](https://www.klishin.work/projects/#jung): KF Agency helped JUNG Central Asia launch a design magazine in Kazakhstan. [Launch interview with the magazine’s editor and Klishin](https://designer.kz/2024/10/jung-launched-the-first-brand-media-for-designers-in-kazakhstan/) (in Russian).
-- [Research and writing](https://www.klishin.work/research/): bylined essays and a [proposed study of citations in multilingual AI answers](https://www.klishin.work/research/#fellowship). This is a research proposal, not a fellowship appointment or a completed study.
-- [Lectures and workshops](https://www.klishin.work/speaking/): tracing sources in AI answers, editing from exile and planning the first edition of a publication.
+- [Research and writing](https://www.klishin.work/research/): essays on Russian influence campaigns, television archives and the audiences for independent journalism.
+- [Lectures and workshops](https://www.klishin.work/speaking/): editing from exile and planning the first edition of a publication.
 
 ## Writing by topic
 
@@ -109,4 +109,4 @@ The public context notes and statement present Ilia Klishin's account of contest
 
 ## Publication languages
 
-The site has English, French, German, and Spanish pages. A localized annotation is not necessarily a full translation of its original source. Projects, Consulting, Research, Speaking, Selected Work and Contact are currently English-only.
+Professional pages are available in 17 languages. The full Selected Work archive is in English. A localized annotation is not necessarily a full translation of its original source.

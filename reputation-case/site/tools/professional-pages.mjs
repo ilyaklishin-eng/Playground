@@ -1,6 +1,6 @@
 const theFix = "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/";
 const mentoring = "https://lr.semnasem.org/mediamarker/";
-const carnegie = "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-AI-political-influence";
+export const carnegie = "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-AI-political-influence";
 const kennan = "https://www.kennaninstitute.org/articles/vanishing-archives";
 const cepa = "https://cepa.org/article/the-firewall-of-the-russian-popular-mind/";
 
@@ -32,7 +32,7 @@ export const PROFESSIONAL_PAGES = new Map([
         heading: "One daily briefing, seven countries",
         organisations: ["Volna"],
         text: "How do you enrol a child in a local school? The question travels well. The answer changes as soon as you cross a border.",
-        detail: "We started Volna in Lithuania in 2022 as a daily briefing for Russian-speaking newcomers. As co-founder and editor-in-chief, I work with editors in seven countries. I’m responsible for the shared format and editorial voice. Local editors decide what makes the news each day.",
+        detail: "We started Volna in Lithuania in 2022 as a daily briefing for Russian-speaking newcomers. As co-founder and editor-in-chief, I work with editors in seven countries across Europe and Central Asia. I’m responsible for the shared format and editorial voice. Local editors decide what makes the news each day.",
         links: [["The Fix on Volna, four years on", theFix], ["Find a local edition", "https://linktr.ee/volnamedia"]],
       },
       {
@@ -45,8 +45,8 @@ export const PROFESSIONAL_PAGES = new Map([
         id: "media-literacy",
         heading: "Media literacy and independent journalism",
         organisations: ["People in Need", "Internews Central Asia"],
-        text: "I worked with People in Need on strategy sessions for independent media and with Internews Central Asia on Tri Tochki, a media literacy project in Kazakhstan. Both experiences inform the questions I would ask when reviewing a proposal: who will use the work, and how will the team find out whether it helped?",
-        links: [["Further collaborations", "/bio/#collaborations"], ["Independent project review", "/consulting/#project-review"]],
+        text: "I worked with People in Need on strategy sessions for independent media and with Internews Central Asia on Tri Tochki, a media literacy project in Kazakhstan.",
+        links: [["Further collaborations", "/bio/#collaborations"], ["Communications and product audits", "/consulting/#project-review"]],
       },
     ],
     invitation: "What are you trying to launch or change? A few lines about your readers and your team are enough to start.",
@@ -55,9 +55,9 @@ export const PROFESSIONAL_PAGES = new Map([
   }],
   ["consulting/index.html", {
     label: "Consulting",
-    title: "Media consulting and project review",
-    description: "Ilia Klishin advises newsrooms and research teams on launches and audience development and is available to review EU funding proposals and media projects.",
-    intro: "If you dropped one format tomorrow, which one would your readers miss? I help publishers, businesses, universities and nonprofits decide what to keep, what to launch and what to stop funding.",
+    title: "Media strategy and consulting",
+    description: "Ilia Klishin helps publishers, companies and nonprofits diagnose stalled audience growth and improve communications without increasing their budget.",
+    intro: "Most of my consulting starts with an existing project. Why has the audience stopped growing? Why aren’t we reaching the people we set out to reach? I look at the product, how the team works and how it communicates with its audience. Then we decide what to change and what to stop doing so we can put the same budget to better use.",
     sections: [
       {
         id: "newsrooms",
@@ -65,16 +65,16 @@ export const PROFESSIONAL_PAGES = new Map([
         service: "Editorial strategy and audience development",
         organisations: ["KF Agency", "Greenpeace Russia", "Stockholm School of Economics"],
         text: "I talk to editors and compare a sample of their work with the audience figures and production costs. You get a short list of changes and a way to test each one. Would a weekly briefing bring more readers back than a daily roundup that takes an editor two hours every morning?",
-        detail: "KF Agency, which I co-founded, has worked with nearly 100 clients. We audited communications for Greenpeace Russia, advised the Stockholm School of Economics and gave lectures there.",
+        detail: "I co-founded KF Agency, which has worked with nearly 100 clients. Our team audited communications for Greenpeace Russia. I’ve also worked as a guest lecturer and consultant on projects run by the Stockholm School of Economics.",
         links: [["Agency portfolio", "https://kf.agency/"], ["Newsroom experience", "/projects/#newsrooms"], ["Local editions at Volna", "/projects/#volna"]],
       },
       {
         id: "project-review",
-        heading: "Independent review of EU funding proposals and projects",
-        service: "Independent project review",
-        text: "I’m available for independent expert assignments through the EU Funding & Tenders Portal in journalism, media literacy and research communication. I can assess proposals and review work in progress. I look at whether the team has identified a real need, whether the budget fits the work and how the team will measure its impact.",
-        detail: "For example, a project may promise to reach teachers. A download count tells us little about classroom use. I would ask how the team plans to find out which lessons teachers tried and what they changed. I only take on reviews where I have no conflict of interest.",
-        links: [["Media literacy projects", "/projects/#media-literacy"], ["Teaching and mentoring", "/projects/#mentoring"], ["Discuss a review", "/contact/"]],
+        heading: "Communications, organizational and product audits",
+        service: "Communications, organizational and product audits",
+        text: "If a team asks how to launch a podcast or a YouTube channel, I ask what prompted the idea, what they want to achieve and why this particular format would help. Sometimes a single strategy session is enough. Other times I work with the team on a communications and distribution strategy that fits its existing budget.",
+        detail: "I also take responsibility for putting the strategy into practice. I hire and train teams, design in-house courses and lead the launch or relaunch of a publication. At KF Agency we managed communications for JUNG in Central Asia, including the launch of a design magazine in Kazakhstan.",
+        links: [["JUNG Media", "/projects/#jung"], ["Teaching and mentoring", "/projects/#mentoring"], ["Discuss an audit", "/contact/"]],
       },
       {
         id: "launches",
@@ -100,21 +100,14 @@ export const PROFESSIONAL_PAGES = new Map([
   ["research/index.html", {
     label: "Research",
     title: "Research on AI, journalism and public trust",
-    description: "Ilia Klishin on AI search, news archives and public trust. Essays for Carnegie Politika, the Kennan Institute and CEPA, and a proposed study of AI citations.",
-    intro: "I write about how people decide which sources to trust. For an editor, the question has become more complicated. What happens when an AI assistant reads the article and the reader sees only the answer?",
+    description: "Ilia Klishin on AI search, news archives and public trust. Essays for Carnegie Politika, the Kennan Institute and CEPA.",
+    intro: "I write about how people decide which sources to trust.",
     sections: [
       {
         id: "ai",
-        heading: "When do ten sources amount to one?",
-        text: "A chatbot can cite several websites that all repeat a single planted story. In Carnegie Politika, I looked at how Russian influence networks exploit gaps in online coverage. The question for researchers is how far a claim travels before its origins become invisible.",
+        heading: "Russian influence campaigns online",
+        text: "For Carnegie Politika, I wrote about how Russian influence networks exploit gaps in news coverage and how bot farms operate across borders.",
         links: [["In the Kremlin’s AI Propaganda Blitz, the Noise Is the Signal", carnegie], ["Bots Without Borders: Russia’s Propaganda Machine Is an International Web", "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-bot-farms-structure"], ["More on digital propaganda", "/russian-digital-propaganda/"]],
-      },
-      {
-        id: "fellowship",
-        heading: "A proposed visiting fellowship",
-        text: "Does the evidence change when you ask the same news question in another language? I’d like to work with a university or journalism school to compare answers in English and Russian. We would record the questions, dates and answers, then follow each citation back to the earliest report we could find.",
-        detail: "I’d separate independent reporting from translation, syndication and unattributed copying, and mark uncertain cases as unresolved. The result would be an annotated set of examples and a verification exercise that students and editors could repeat.",
-        links: [["The classroom exercise", "/speaking/#lectures"], ["More of my writing", "/selected/"]],
       },
       {
         id: "archives",
@@ -136,17 +129,9 @@ export const PROFESSIONAL_PAGES = new Map([
   ["speaking/index.html", {
     label: "Teaching",
     title: "Guest lectures and workshops in journalism",
-    description: "Invite Ilia Klishin to give a guest lecture on AI search and verification, lead a seminar on journalism in exile or run a workshop on launching a publication.",
-    intro: "I teach with material people can check for themselves: a chatbot’s citations, an archived news report, a draft front page. I’ve mentored editors and co-founded a free journalism school in Vilnius, where a group of teenagers went on to launch their own publication.",
+    description: "Invite Ilia Klishin to lead a seminar on journalism in exile or run a workshop on launching a publication.",
+    intro: "I’ve mentored editors and co-founded a free journalism school in Vilnius, where a group of teenagers went on to launch their own publication.",
     sections: [
-      {
-        id: "lectures",
-        heading: "Tracing a planted story",
-        service: "Guest lecture on AI search and verification",
-        text: "A guest lecture for journalism and public policy students. We start with an AI answer that looks well sourced and work backwards through its citations. Using a case from my writing on Russian propaganda, we ask which outlets checked the claim and which simply repeated it.",
-        detail: "By the end, students have a source map they can use to distinguish independent reporting from repetition.",
-        links: [["Reading for the lecture: Carnegie Politika", carnegie], ["Proposed research on multilingual search", "/research/#fellowship"]],
-      },
       {
         id: "seminar",
         heading: "Editing from exile",

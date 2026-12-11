@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import { TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
 import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { localizedSections } from "./localized-pages.mjs";
 import { LOCAL_PAGES, SITE_CLUSTERS, PRACTICE_KEYS, sectionUrl } from "./site-languages.mjs";
 import path from "node:path";
 import { execFile as execFileCallback } from "node:child_process";
@@ -1464,9 +1465,9 @@ const checkHtmlSeoSemantics = async (items, issues) => {
           pushError(issues, "html.locale.text", "Empty heading or missing translation: " + section);
         }
         if (PRACTICE_KEYS.includes(cluster.name)) {
-          const source = PROFESSIONAL_PAGES.get(cluster.pages.en);
+          const sections = localizedSections(cluster.name, lang);
           const parts = page?.hasPart || [];
-          if (parts.length !== source.sections.length || source.sections.some(({ id, service }, i) =>
+          if (!sections.length || parts.length !== sections.length || sections.some(({ id, service }, i) =>
             !main.includes(`id="${id}"`) || parts[i]?.url !== expected[lang] + "#" + id ||
             (service && parts[i]?.mainEntity?.provider?.["@id"] !== PERSON_ID)) ||
             !main.includes('href="mailto:') || !main.includes(`href="${sectionUrl("contact", lang)}"`)) {
