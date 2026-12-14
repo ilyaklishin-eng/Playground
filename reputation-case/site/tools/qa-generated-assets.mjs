@@ -4,8 +4,9 @@ import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
 import { localizedSections } from "./localized-pages.mjs";
 import { LOCAL_PAGES, SITE_CLUSTERS, PRACTICE_KEYS, sectionUrl } from "./site-languages.mjs";
 import path from "node:path";
-import { execFile as execFileCallback } from "node:child_process";
-import { promisify } from "node:util";
+import { PERSON_ALT_NAMES, PERSON_LOCALES } from "./person-locales.mjs";
+import { inspectPage, readRevisions } from "./page-revisions.mjs";
+import { checkFacts } from "./qa-localized-facts.mjs";
 import {
   CONTENT_ROLE,
   currentBuildEnv,
@@ -20,8 +21,6 @@ import {
   shouldCompileItem,
   staticPageClass,
 } from "./page-index-policy.mjs";
-
-const execFile = promisify(execFileCallback);
 
 const SITE_DIR = path.resolve(process.cwd(), "reputation-case", "site");
 const POSTS_DIR = path.join(SITE_DIR, "posts");
@@ -110,7 +109,6 @@ const FIXED_VERSIONED_IMAGE_OUTPUTS = [
 ];
 const LANGS = ["en", "fr", "de", "es"];
 const EPOCH_ISO = "1970-01-01T00:00:00.000Z";
-const GIT_LASTMOD_TIMEOUT_MS = 30000;
 const BUILD_ENV = currentBuildEnv();
 const PRODUCTION_BUILD = isProductionBuild();
 const INCLUDE_DRAFT_OUTPUTS = !PRODUCTION_BUILD;
@@ -145,6 +143,8 @@ const REQUIRED_BOTS = [
   "GPTBot",
   "ChatGPT-User",
   "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
   "anthropic-ai",
   "PerplexityBot",
   "Perplexity-User",
@@ -152,19 +152,11 @@ const REQUIRED_BOTS = [
 ];
 const CLEAN_ALLOW_BOTS = ["Google-Extended", "DuckDuckBot", "DuckAssistBot", "Applebot", "Yandex"];
 const ROBOTS_SITEMAP_FILES = ["sitemap.xml", "sitemap-core.xml", "sitemap-en.xml", "sitemap-fr.xml", "sitemap-de.xml", "sitemap-es.xml"];
-const GENERATED_CORE_GIT_LASTMOD_EXEMPT = new Set([
-  "reputation-case/site/index.html",
-  "reputation-case/site/fr/index.html",
-  "reputation-case/site/de/index.html",
-  "reputation-case/site/es/index.html",
-  "reputation-case/site/bio/index.html",
-  "reputation-case/site/selected/index.html",
-]);
 const POST_SOURCE_REQUIRED_EXEMPT = new Set(["posts/en-005-how-this-digest-is-built.html"]);
 
 const INDEXABLE_CORE_SECTIONS = [
   "index.html",
-  ...INDEXABLE_STATIC_SECTIONS.filter((section) => !section.startsWith("interviews/")),
+  ...INDEXABLE_STATIC_SECTIONS,
 ];
 const NO_DRAFT_LEAK_TARGETS = [
   ...INDEXABLE_CORE_SECTIONS,
@@ -332,116 +324,6 @@ const hasVersionQuery = (value = "") => {
 };
 const isAllowedVersionedImageRef = (value = "") => stripUrlQueryAndHash(value).includes(FIXED_IMAGE_PUBLIC_DIR);
 
-const gitState = {
-  repoRoot: null,
-  disabled: false,
-  cache: new Map(),
-  workingTreeTimestamp: null,
-  workingTreeTimestampResolved: false,
-};
-
-const resolveGitRepoRoot = async () => {
-  if (gitState.disabled) return null;
-  if (gitState.repoRoot) return gitState.repoRoot;
-  try {
-    const { stdout } = await execFile("git", ["rev-parse", "--show-toplevel"], { cwd: process.cwd() });
-    const root = String(stdout || "").trim();
-    if (!root) {
-      gitState.disabled = true;
-      return null;
-    }
-    gitState.repoRoot = root;
-    return root;
-  } catch {
-    gitState.disabled = true;
-    return null;
-  }
-};
-
-const resolveWorkingTreeTimestamp = async () => {
-  if (gitState.workingTreeTimestampResolved) return gitState.workingTreeTimestamp;
-  gitState.workingTreeTimestampResolved = true;
-
-  const explicit = String(process.env.SITE_BUILD_TIMESTAMP || "").trim();
-  if (explicit) {
-    const iso = toIsoTimestamp(explicit);
-    if (!iso) throw new Error(`Invalid SITE_BUILD_TIMESTAMP: ${explicit}`);
-    gitState.workingTreeTimestamp = iso;
-    return iso;
-  }
-
-  const repoRoot = await resolveGitRepoRoot();
-  if (!repoRoot) return null;
-  try {
-    const { stdout } = await execFile("git", ["log", "-1", "--format=%cI", "HEAD"], {
-      cwd: repoRoot,
-      timeout: GIT_LASTMOD_TIMEOUT_MS,
-    });
-    gitState.workingTreeTimestamp = toIsoTimestamp(String(stdout || "").trim());
-  } catch {
-    gitState.workingTreeTimestamp = null;
-  }
-  return gitState.workingTreeTimestamp;
-};
-
-const gitPathHasWorkingTreeChanges = async (repoRoot, key) => {
-  try {
-    const { stdout } = await execFile(
-      "git",
-      ["status", "--porcelain=v1", "--untracked-files=all", "--", key],
-      { cwd: repoRoot, timeout: GIT_LASTMOD_TIMEOUT_MS }
-    );
-    return Boolean(String(stdout || "").trim());
-  } catch {
-    return false;
-  }
-};
-
-const gitLastmodByRepoPath = async (repoRelativePath = "") => {
-  const key = toPosixPath(repoRelativePath).replace(/^\/+/, "");
-  if (!key) return null;
-  if (gitState.disabled) return null;
-
-  const repoRoot = await resolveGitRepoRoot();
-  if (!repoRoot) return null;
-
-  const workingTreeTimestamp = await resolveWorkingTreeTimestamp();
-  if (workingTreeTimestamp && (await gitPathHasWorkingTreeChanges(repoRoot, key))) {
-    return workingTreeTimestamp;
-  }
-
-  if (gitState.cache.has(key)) return gitState.cache.get(key);
-
-  try {
-    const { stdout } = await execFile("git", ["log", "-1", "--format=%cI", "--", key], {
-      cwd: repoRoot,
-      timeout: GIT_LASTMOD_TIMEOUT_MS,
-    });
-    const iso = toIsoTimestamp(String(stdout || "").trim());
-    const value = iso || null;
-    gitState.cache.set(key, value);
-    return value;
-  } catch {
-    gitState.cache.set(key, null);
-    return null;
-  }
-};
-
-const canonicalLocToRepoPath = (loc = "") => {
-  try {
-    const parsed = new URL(loc);
-    if (parsed.protocol !== "https:" || parsed.host !== HOST) return null;
-    if (parsed.search || parsed.hash) return null;
-    let pathname = parsed.pathname;
-    if (!pathname || pathname === "/") return "reputation-case/site/index.html";
-    if (pathname.endsWith("/")) pathname = `${pathname}index.html`;
-    const rel = pathname.replace(/^\/+/, "");
-    return rel ? `reputation-case/site/${rel}` : "reputation-case/site/index.html";
-  } catch {
-    return null;
-  }
-};
-
 const listHtmlFiles = async (dir) => {
   const out = [];
   const entries = await fs.readdir(dir, { withFileTypes: true });
@@ -608,7 +490,13 @@ const checkPosts = async (items, issues) => {
   }
 };
 
-const checkSitemaps = async (indexableItems, issues) => {
+const checkSitemaps = async (indexableItems, issues, dates) => {
+  const checkModified = (loc, actual) => {
+    const expected = dates.get(loc);
+    if (!expected || expected !== actual) {
+      pushError(issues, "sitemap.page.date", "Sitemap and page dateModified disagree.", { loc, expected, actual });
+    }
+  };
   const requiredChildren = ["sitemap-core.xml", ...LANGS.map((l) => `sitemap-${l}.xml`)];
   const childLatestLastmod = new Map();
   const coreExpected = INDEXABLE_CORE_SECTIONS.map((section) => canonicalUrl(section));
@@ -631,6 +519,9 @@ const checkSitemaps = async (indexableItems, issues) => {
   }
   const coreEntries = extractUrlEntries(coreXml);
   const coreLocs = coreEntries.map((entry) => entry.loc);
+  if (new Set(coreLocs).size !== coreLocs.length || coreLocs.length !== coreExpected.length) {
+    pushError(issues, "sitemap.core.count", "Duplicate or unexpected pages in sitemap-core.xml.");
+  }
   for (const loc of coreExpected) {
     if (!coreLocs.includes(loc)) {
       pushError(issues, "sitemap.core.missing-url", `Core sitemap missing URL: ${loc}`);
@@ -655,27 +546,7 @@ const checkSitemaps = async (indexableItems, issues) => {
         loc,
       });
     }
-    const repoPath = canonicalLocToRepoPath(loc);
-    // These core pages are generated composite outputs, so comparing sitemap lastmod to the tracked HTML file
-    // creates a self-referential git-lastmod loop. For them we enforce sitemap consistency, not output-file git equality.
-    if (repoPath && GENERATED_CORE_GIT_LASTMOD_EXEMPT.has(repoPath)) {
-      continue;
-    }
-    const gitLastmod = repoPath ? await gitLastmodByRepoPath(repoPath) : null;
-    if (!gitLastmod) {
-      pushWarn(issues, "sitemap.core.lastmod.git-missing", "Cannot resolve git lastmod for core URL.", {
-        loc,
-        repoPath,
-      });
-      continue;
-    }
-    if (normalizedLastmod !== gitLastmod) {
-      pushError(issues, "sitemap.core.lastmod.git-mismatch", "Core sitemap lastmod is not git-derived.", {
-        loc,
-        expected: gitLastmod,
-        actual: normalizedLastmod,
-      });
-    }
+    checkModified(loc, normalizedLastmod);
   }
   childLatestLastmod.set("sitemap-core.xml", latestIso(coreEntries.map((entry) => entry.lastmod), EPOCH_ISO));
 
@@ -710,11 +581,11 @@ const checkSitemaps = async (indexableItems, issues) => {
         .filter((item) => String(item?.language || "").trim().toLowerCase() === lang)
         .map((item) => expectedPostFilename(item))
     );
-    if (locs.length !== expectedLangCount) {
+    if (locs.length !== expectedLangCount || new Set(locs).size !== locs.length) {
       pushError(
         issues,
         "sitemap.lang.count.mismatch",
-        `${name} has ${locs.length} URLs, expected ${expectedLangCount} indexable URLs.`
+        `${name} has ${locs.length} URLs (${new Set(locs).size} distinct), expected ${expectedLangCount} indexable URLs.`
       );
     }
     for (const entry of entries) {
@@ -751,22 +622,7 @@ const checkSitemaps = async (indexableItems, issues) => {
           { loc, fileName }
         );
       }
-      const repoPath = canonicalLocToRepoPath(loc);
-      const gitLastmod = repoPath ? await gitLastmodByRepoPath(repoPath) : null;
-      if (!gitLastmod) {
-        pushWarn(issues, "sitemap.lang.lastmod.git-missing", `${name} URL has no git lastmod match.`, {
-          loc,
-          repoPath,
-        });
-        continue;
-      }
-      if (normalizedLastmod !== gitLastmod) {
-        pushError(issues, "sitemap.lang.lastmod.git-mismatch", `${name} lastmod is not git-derived.`, {
-          loc,
-          expected: gitLastmod,
-          actual: normalizedLastmod,
-        });
-      }
+      checkModified(loc, normalizedLastmod);
     }
     childLatestLastmod.set(name, latestIso(entries.map((entry) => entry.lastmod), EPOCH_ISO));
   }
@@ -836,46 +692,6 @@ const checkSitemaps = async (indexableItems, issues) => {
         "sitemap.index.lastmod.child-mismatch",
         `sitemap.xml child lastmod does not match child sitemap content max lastmod.`,
         { child: childName, expected: expectedLastmod, actual: indexEntry.normalizedLastmod }
-      );
-    }
-  }
-};
-
-const checkStaticEntityDates = async (issues) => {
-  const coreXml = await fs.readFile(path.join(SITE_DIR, "sitemap-core.xml"), "utf8");
-  const sitemapLastmodByUrl = new Map(
-    extractUrlEntries(coreXml).map((entry) => [entry.loc, toIsoTimestamp(entry.lastmod)])
-  );
-
-  for (const section of INDEXABLE_CORE_SECTIONS) {
-    const canonical = canonicalUrl(section);
-    const expectedLastmod = sitemapLastmodByUrl.get(canonical);
-    const html = await fs.readFile(path.join(SITE_DIR, section), "utf8");
-    const pageNode = flattenJsonLdNodes(extractJsonLdObjects(html)).find(
-      (node) =>
-        ["WebPage", "ProfilePage", "CollectionPage", "ContactPage"].some((type) => hasSchemaType(node, type)) &&
-        String(node?.url || "").trim() === canonical
-    );
-    const actualLastmod = toIsoTimestamp(pageNode?.dateModified);
-
-    if (!pageNode) {
-      pushError(issues, "static.jsonld.page.missing", `Static page JSON-LD node is missing: ${section}`);
-      continue;
-    }
-    if (!actualLastmod) {
-      pushError(issues, "static.jsonld.date-modified.missing", `Static page JSON-LD dateModified is missing: ${section}`);
-      continue;
-    }
-    if (!expectedLastmod) {
-      pushError(issues, "static.jsonld.date-modified.sitemap-missing", `Static page is missing from sitemap-core.xml: ${section}`);
-      continue;
-    }
-    if (actualLastmod !== expectedLastmod) {
-      pushError(
-        issues,
-        "static.jsonld.date-modified.mismatch",
-        `Static page JSON-LD dateModified does not match sitemap lastmod: ${section}`,
-        { expected: expectedLastmod, actual: actualLastmod }
       );
     }
   }
@@ -1307,6 +1123,18 @@ const checkRobots = async (issues) => {
 };
 
 const checkHtmlSeoSemantics = async (items, issues) => {
+  const revisions = await readRevisions();
+  const remaining = new Set(Object.keys(revisions));
+  const errorPage = await fs.readFile(path.join(SITE_DIR, "404.html"), "utf8");
+  if (!extractRobotsMeta(errorPage).includes("noindex") || extractCanonical(errorPage) !== DOMAIN + "/404.html") {
+    pushError(issues, "error-page.indexing", "404.html must be noindex and self-canonical.");
+  }
+  const dates = new Map();
+  const guide = await fs.readFile(path.join(SITE_DIR, "llms.txt"), "utf8");
+  const aliases = guide.match(/^- Alternative spellings .*$/m)?.[0] || "";
+  if (PERSON_ALT_NAMES.some(name => !aliases.includes(name))) {
+    pushError(issues, "identity.guide", "Missing alternate name in llms.txt.");
+  }
   const htmlPaths = [...new Set([...STATIC_PAGE_CLASSES.keys()].map((section) => path.join(SITE_DIR, section)))];
   const itemByFile = new Map(items.map((item) => [expectedPostFilename(item), item]));
 
@@ -1315,7 +1143,7 @@ const checkHtmlSeoSemantics = async (items, issues) => {
     htmlPaths.push(path.join(POSTS_DIR, file));
   }
 
-  for (const htmlPath of htmlPaths) {
+  for (const htmlPath of new Set(htmlPaths)) {
     const rel = path.relative(SITE_DIR, htmlPath).replaceAll(path.sep, "/");
     let html;
     try {
@@ -1325,6 +1153,34 @@ const checkHtmlSeoSemantics = async (items, issues) => {
         continue;
       }
       throw error;
+    }
+
+    if (!rel.startsWith("posts/") || !LEGACY_POST_REDIRECT_FILES.has(path.basename(rel))) {
+      const nodes = flattenJsonLdNodes(extractJsonLdObjects(html));
+      const persons = nodes.filter(node => hasSchemaType(node, "Person") && node["@id"] === PERSON_ID);
+      const lang = html.match(/<html[^>]*\blang="([^"]+)"/i)?.[1];
+      const local = PERSON_LOCALES[lang];
+      const person = persons[0];
+      if (!local || persons.length !== 1 || person?.name !== "Ilia Klishin" ||
+          person.description !== local.description || JSON.stringify(person.jobTitle) !== JSON.stringify(local.jobTitle) ||
+          JSON.stringify(person.alternateName) !== JSON.stringify(PERSON_ALT_NAMES)) {
+        pushError(issues, "identity.locale", "Incorrect Person, aliases, description or job titles: " + rel);
+      }
+      if (rel !== "posts/drafts.html") {
+        remaining.delete(rel);
+        try {
+          const { digest, page } = inspectPage(html);
+          const revision = revisions[rel];
+          if (page.url !== canonicalUrl(rel) || !toIsoTimestamp(page.dateModified) ||
+              Date.parse(page.dateModified) > Date.now() + 300000 ||
+              (PRODUCTION_BUILD && (revision?.digest !== digest || revision.modified !== page.dateModified))) {
+            pushError(issues, "page.revision", "Stale content digest, URL or page date: " + rel);
+          }
+          dates.set(page.url, page.dateModified);
+        } catch (error) {
+          pushError(issues, "page.revision.invalid", rel + ": " + error.message);
+        }
+      }
     }
 
     if (/github\.io/i.test(html)) {
@@ -1432,6 +1288,10 @@ const checkHtmlSeoSemantics = async (items, issues) => {
     }
   }
 
+  if (PRODUCTION_BUILD && remaining.size) {
+    pushError(issues, "page.revision.stale", "Stale page revisions: " + [...remaining].join(", "));
+  }
+  await checkSitemaps(items.filter(isIndexablePost), issues, dates);
   for (const cluster of SITE_CLUSTERS) {
     const expected = {
       ...Object.fromEntries(
@@ -1445,6 +1305,10 @@ const checkHtmlSeoSemantics = async (items, issues) => {
       const htmlPath = path.join(SITE_DIR, section);
       const rel = section;
       const html = await fs.readFile(htmlPath, "utf8");
+      const person = flattenJsonLdNodes(extractJsonLdObjects(html)).find(node => node["@id"] === PERSON_ID);
+      for (const fact of checkFacts(cluster.name, lang, html, person || {})) {
+        pushError(issues, "html.locale.fact", section + ": " + fact);
+      }
       if (!html.includes(`<html lang="${lang}"`) || extractCanonical(html) !== expected[lang]) {
         pushError(issues, "html.locale", "Wrong language or canonical: " + section);
       }
@@ -1906,8 +1770,6 @@ const main = async () => {
   const minimumHomeCards = Math.min(8, Math.max(1, indexableItems.length));
 
   await checkPosts(items, issues);
-  await checkSitemaps(indexableItems, issues);
-  await checkStaticEntityDates(issues);
   await checkInterviewSchemaAttribution(issues);
   await checkRss(indexableItems.length, issues);
   await checkSelectedLists(issues);

@@ -1,6 +1,6 @@
 # Content, indexing and release policy
 
-Reviewed locally: 2026-09-17. This document is not published by the production
+Reviewed locally: 2026-12-14. This document is not published by the production
 allowlist. It describes the current source contracts, not a claim about crawler
 indexing or live deployment.
 
@@ -10,6 +10,9 @@ indexing or live deployment.
   selected archive HTML, sitemaps and asset fingerprints.
 - `site-layout-config.mjs`: locale navigation labels/routes and layout families.
 - `page-index-policy.mjs`: publication eligibility and indexing classification.
+- `person-locales.mjs`: shared aliases, translated descriptions and job titles for one Person.
+- `qa-localized-facts.mjs`: test the English original and all translations against
+  the same fact checks. Review the checks alongside deliberate factual changes.
 - `render-trust-block.mjs`: visible roles and independent-reference labels.
 - `../data/digests.json`: original record content, role and source provenance.
 - Static page HTML: editorial copy not replaced by a generated block.
@@ -22,8 +25,8 @@ the same reviewed change. Preserve existing URLs and authored/reference roles.
 
 | Page type | Robots | Canonical | Sitemap |
 | --- | --- | --- | --- |
-| Home, bio, cases, interviews, including EN/FR/DE/ES equivalents | index,follow,max-image-preview:large | Own public URL | Yes |
-| Statement, Selected Work, Contact | index,follow,max-image-preview:large | Own public URL | Yes |
+| Home, bio, projects, consulting, research, speaking, contact (17 languages) | index,follow,max-image-preview:large | Own public URL | Yes |
+| Cases, interviews (EN/FR/DE/ES), statement (EN/UK/RU), selected (EN) | index,follow,max-image-preview:large | Own public URL | Yes |
 | Selected filter/query/page combinations | Inherit base-page policy | `/selected/`, without query | Base URL only |
 | Insights hubs, archive, about, search, posts indexes | noindex,follow,max-image-preview:large | Own utility URL | No |
 | Eligible public post | index,follow,max-image-preview:large | Own on-site note URL | Yes |
@@ -37,10 +40,8 @@ checks verify that sitemap destinations exist and match indexing policy; live
 HTTP 200/404 behavior must be checked separately after deployment.
 
 The generated asset QA checks canonical/hreflang consistency and singleton title,
-description, canonical and primary OG/Twitter fields. Keep five homepage
-alternates, including x-default. Do not invent localized selected/archive/search
-or contact routes. Shared localized Contact labels explicitly identify EN;
-some static body links still need the same treatment.
+description, canonical and primary OG/Twitter fields. Use the language sets in `site-languages.mjs`
+plus x-default. Do not invent localized selected/archive/search routes.
 
 ## Original sources and archive annotations
 
@@ -61,17 +62,28 @@ some static body links still need the same treatment.
 - Person authorship is present only for normalized authored records. Reference
   and expert-comment notes use the existing subject/source relationships.
 
-Sitemap lastmod still follows the existing Git-based timestamp mechanism. It is
-not a new verified annotation date. Before release, run the generator and QA on
-the actual intended commit state and check build idempotence; do not claim that
-preserving a commit date alone guarantees CI stability.
+## Page revisions
+
+The production build maintains `tools/page-revisions.json` alongside the HTML.
+Commit this internal ledger with the generated pages. Its hashes cover main text,
+links, page metadata, primary schema and, on biographies, Person. Cosmetic and
+global shell changes do not redate the archive. A changed hash receives the
+build time (or a newer explicit ISO `SITE_BUILD_TIMESTAMP`); identical content
+retains its last revision regardless of Git dates. A development build does
+not save revisions. Never backdate a commit to make a build pass.
+
+Initial revisions were recovered by comparing page content across the nine
+successful Pages releases fbccb11d through cc93fc44, using their completion
+times. These are page revisions, not publication dates. WebPage.dateModified
+and sitemap lastmod agree. Article and original source dates stay independent.
 
 ## Crawler policy
 
-The current robots.txt is unchanged: public paths are allowed and `/data/` is
-disallowed. Named search crawlers and the wildcard policy permit public HTML.
-Claude-SearchBot is covered by the wildcard group. Existing GPTBot/ClaudeBot
-permissions are a separate training-policy decision and were not changed.
+Public paths are allowed and /data/ is disallowed. Claude-SearchBot and
+Claude-User have explicit rules separate from ClaudeBot. Existing GPTBot
+and ClaudeBot permissions did not change. The endpoint monitor checks HTTPS
+language, canonical and indexing for all seven professional routes across the
+17 languages, while retaining the legacy HTTP and HTTPS checks.
 
 All selected archive items are now ordinary HTML links, including without JS.
 Do not remove the `/data/` restriction wholesale. A User-Agent curl test is not
@@ -90,13 +102,14 @@ node reputation-case/site/tools/qa-public-content.mjs
 node reputation-case/site/tools/qa-card-language.mjs
 node reputation-case/site/tools/qa-generated-assets.mjs
 node --check reputation-case/site/tools/build-indexable-assets.mjs
+node --test reputation-case/site/tools/aeo.test.mjs
 ```
 
 Also parse the public JSON files, check modified JS syntax, and review generated
 diffs for content/URL/attribution changes. Use a production allowlist build into
 a temporary directory; do not deploy source data, tools or reports.
 
-Browser checks: 390/768/1440 widths; home in four languages; bio, cases, contact,
+Browser checks: 390/768/1440 widths; home in all 17 languages; bio, cases, contact,
 selected, 404, authored and reference posts. Verify URL restoration, Back,
 role/format/search/pagination, empty results, JSON failure and JS-disabled HTML.
 Confirm keyboard focus, source CTA order, internal URLs and original-source

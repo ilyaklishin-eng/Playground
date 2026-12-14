@@ -302,7 +302,7 @@ async function main() {
   const noindexPages = rows.filter((r) => r.noindex).map((r) => r.path);
   const githubRefs = rows.filter((r) => r.githubRef).map((r) => r.path);
   const entityConsistencyIssues = rows
-    .filter((r) => !r.isLegacyRedirect)
+    .filter((r) => !r.isLegacyRedirect && !(r.path === "/404.html" && r.noindex))
     .filter((r) => !r.hasPersonEntityId || !r.hasWebSiteEntityId || !r.hasOrganizationEntityId)
     .map((r) => ({
       path: r.path,
@@ -538,6 +538,7 @@ async function main() {
       sitemap_index_all_entries_canonical: sitemapIndexLocs.every((loc) => isCanonicalUrl(loc)),
       sitemap_index_has_required_children: missingSitemapsInIndex.length === 0,
       core_entity_ids_on_all_pages: entityConsistencyIssues.length === 0,
+      error_page_noindex: rows.some(r => r.path === "/404.html" && r.noindex),
       key_routes_hreflang_consistent: keyRouteHreflangIssues.length === 0,
     },
     issues: {

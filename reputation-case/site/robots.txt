@@ -30,6 +30,14 @@ User-agent: ClaudeBot
 Allow: /
 Disallow: /data/
 
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /data/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /data/
+
 User-agent: anthropic-ai
 Allow: /
 Disallow: /data/

@@ -1,10 +1,20 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
+import { PRACTICE_KEYS, SITE_CLUSTERS } from "./site-languages.mjs";
 
 const ROOT = path.resolve(process.cwd());
 const REPORT_PATH = path.join(ROOT, "reputation-case", "site", "seo-endpoint-check-report.json");
 
 const DEFAULT_DOMAIN = "https://www.klishin.work";
+const localeByPath = new Map();
+for (const { name, pages } of SITE_CLUSTERS) {
+  if (!["home", "bio", ...PRACTICE_KEYS, "contact"].includes(name)) continue;
+  for (const [lang, file] of Object.entries(pages)) {
+    localeByPath.set("/" + file.replace(/index\.html$/, ""), lang);
+  }
+}
+
 const IMPORTANT_PATHS = [
   "/",
   "/fr/",
@@ -30,6 +40,7 @@ const IMPORTANT_PATHS = [
   "/posts/index.html",
   "/posts/all.html",
   "/robots.txt",
+  "/llms.txt",
   "/rss.xml",
   "/sitemap.xml",
   "/sitemap-core.xml",
@@ -80,12 +91,19 @@ const USER_AGENTS_BASE = [
     id: "claude_bot",
     value: "ClaudeBot/1.0 (+https://www.anthropic.com/)",
   },
+  { id: "claude_searchbot", value: "Claude-SearchBot/1.0 (+https://www.anthropic.com/)" },
+  { id: "claude_user", value: "Claude-User/1.0 (+https://www.anthropic.com/)" },
   {
     id: "anthropic_ai",
     value: "anthropic-ai/1.0 (+https://www.anthropic.com/)",
   },
 ];
 const USER_AGENTS = USER_AGENTS_BASE;
+// Retain the full redirect/status matrix for established paths. Probe every
+// other professional edition over HTTPS with search and retrieval agents.
+const DISCOVERY = new Set(["googlebot", "oai_searchbot", "claude_searchbot", "perplexity_bot",
+  "chatgpt_user", "claude_user", "perplexity_user"]);
+export const monitoredPaths = [...new Set([...IMPORTANT_PATHS, ...localeByPath.keys()])];
 const BOT_USER_AGENT_IDS = USER_AGENTS.filter((ua) => ua.id !== "browser").map((ua) => ua.id);
 
 const ALLOWED_STATUS = new Set([200, 301, 302, 303, 307, 308]);
@@ -126,7 +144,7 @@ const normalizeDomain = (input) => {
 const shortBody = async (response) => {
   try {
     const text = await response.text();
-    return String(text || "").slice(0, 3000);
+    return String(text || "").slice(0, 16384);
   } catch {
     return "";
   }
@@ -140,6 +158,7 @@ const requestWithRedirects = async (url, ua, maxHops = 5) => {
     const response = await fetch(current, {
       method: "GET",
       redirect: "manual",
+      signal: AbortSignal.timeout(15000),
       headers: {
         "user-agent": ua,
         accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -154,7 +173,7 @@ const requestWithRedirects = async (url, ua, maxHops = 5) => {
     const isRedirect = status >= 300 && status < 400;
     if (!isRedirect) {
       const bodySample = await shortBody(response);
-      return { hops, final: record, bodySample };
+      return { hops, final: record, bodySample, robots: response.headers.get("x-robots-tag") };
     }
 
     if (!location || i === maxHops) {
@@ -162,13 +181,14 @@ const requestWithRedirects = async (url, ua, maxHops = 5) => {
       return { hops, final: record, bodySample };
     }
 
+    await response.body?.cancel();
     current = new URL(location, current).toString();
   }
 
   return { hops, final: hops[hops.length - 1], bodySample: "" };
 };
 
-const validateResult = ({ scheme, pathName, uaId, result }) => {
+export const validateResult = ({ scheme, pathName, uaId, result }) => {
   const issues = [];
   const finalStatus = Number(result?.final?.status || 0);
   const sample = String(result?.bodySample || "");
@@ -185,6 +205,18 @@ const validateResult = ({ scheme, pathName, uaId, result }) => {
 
   if (scheme === "https" && finalStatus !== 200) {
     issues.push(`https final status should be 200, got ${finalStatus}`);
+  }
+  const lang = localeByPath.get(pathName);
+  if (lang && finalStatus === 200) {
+    const final = new URL(result.final.url);
+    const canonical = sample.match(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)/i)?.[1];
+    const actualLang = sample.match(/<html\b[^>]*\blang=["']([^"']+)/i)?.[1];
+    if (final.protocol !== "https:" || final.pathname !== pathName || canonical !== DEFAULT_DOMAIN + pathName) {
+      issues.push("unexpected redirect or canonical for " + pathName);
+    }
+    if (actualLang !== lang) issues.push("expected HTML language " + lang);
+    if (/\bnoindex\b/i.test(sample.match(/<meta[^>]*name=["']robots["'][^>]*>/i)?.[0] || "") ||
+        /\bnoindex\b/i.test(result.robots || "")) issues.push("unexpected noindex");
   }
 
   for (const pattern of CHALLENGE_PATTERNS) {
@@ -206,23 +238,30 @@ const validateResult = ({ scheme, pathName, uaId, result }) => {
   };
 };
 
-const runChecks = async (domain) => {
-  const checks = [];
-  const bases = [
-    { scheme: "https", base: domain.replace(/^http:\/\//i, "https://") },
-    { scheme: "http", base: domain.replace(/^https:\/\//i, "http://") },
-  ];
-
-  for (const { scheme, base } of bases) {
-    for (const p of IMPORTANT_PATHS) {
-      for (const ua of USER_AGENTS) {
-        const url = `${base}${p}`;
-        const result = await requestWithRedirects(url, ua.value);
-        checks.push(validateResult({ scheme, pathName: p, uaId: ua.id, result }));
+export const runChecks = async (domain, paths = monitoredPaths) => {
+  const jobs = [];
+  for (const pathName of paths) {
+    const full = IMPORTANT_PATHS.includes(pathName);
+    for (const ua of USER_AGENTS) {
+      if (!full && !DISCOVERY.has(ua.id)) continue;
+      for (const scheme of full ? ["https", "http"] : ["https"]) {
+        const url = domain.replace(/^https?:/i, scheme + ":") + pathName;
+        jobs.push({ scheme, pathName, ua, url });
       }
     }
   }
 
+  const checks = [];
+  let cursor = 0;
+  async function worker() {
+    while (cursor < jobs.length) {
+      const index = cursor++;
+      const { scheme, pathName, ua, url } = jobs[index];
+      const result = await requestWithRedirects(url, ua.value);
+      checks[index] = validateResult({ scheme, pathName, uaId: ua.id, result });
+    }
+  }
+  await Promise.all([worker(), worker(), worker()]);
   return checks;
 };
 
@@ -295,7 +334,7 @@ const main = async () => {
   const report = {
     generated_at: new Date().toISOString(),
     domain,
-    paths: IMPORTANT_PATHS,
+    paths: monitoredPaths,
     user_agents: USER_AGENTS.map((x) => x.id),
     totals: {
       checks: checks.length,
@@ -318,11 +357,13 @@ const main = async () => {
   }
 
   console.log(
-    `Endpoint access check passed (${domain}): ${checks.length} checks across ${IMPORTANT_PATHS.length} paths and ${USER_AGENTS.length} user-agents.`
+    `Endpoint access check passed (${domain}): ${checks.length} checks across ${monitoredPaths.length} paths and ${USER_AGENTS.length} user-agents.`
   );
 };
 
-main().catch((error) => {
-  console.error(error);
-  process.exit(1);
-});
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((error) => {
+    console.error(error);
+    process.exit(1);
+  });
+}

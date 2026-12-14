@@ -5,8 +5,8 @@ import { SITE_CLUSTERS, LOCAL_PAGES, PRIMARY_LANGUAGES, LANGUAGE_NAMES, SITE_LAN
 import { renderLocalPage, localCopy } from "./localized-pages.mjs";
 import crypto from "node:crypto";
 import path from "node:path";
-import { execFile as execFileCallback } from "node:child_process";
-import { promisify } from "node:util";
+import { PERSON_ALT_NAMES, PERSON_LOCALES } from "./person-locales.mjs";
+import { syncPageRevisions } from "./page-revisions.mjs";
 import interviewsData from "../data/interviews-data.js";
 import { localizeInterviewItem } from "../interviews/interviews-localize.js";
 import {
@@ -42,7 +42,6 @@ import {
   resolveStaticLayout,
 } from "./site-layout-config.mjs";
 
-const execFile = promisify(execFileCallback);
 
 const siteDir = path.resolve(process.cwd(), "reputation-case", "site");
 const dataPath = path.join(siteDir, "data", "digests.json");
@@ -196,7 +195,6 @@ const pageFragmentForType = (pageType = "WebPage") =>
     }[String(pageType || "").trim()] || "webpage"
   );
 const buildPageNodeId = (canonical = "", pageType = "WebPage") => `${canonical}#${pageFragmentForType(pageType)}`;
-const PERSON_ALT_NAMES = ["Ilya Klishin", "Ilia S. Klishin", "Илья Клишин", "Ilja Klischin", "Ilja Klišinas"];
 const PERSON_SAME_AS = [
   "https://www.wikidata.org/wiki/Q21640264",
   "https://www.linkedin.com/in/ilia-klishin-20282a1b/",
@@ -212,9 +210,6 @@ const PERSON_SAME_AS = [
   "https://theins.press/en/opinions/ilya-klishin",
   "https://snob.ru/profile/28206/about/",
 ];
-const PERSON_DESCRIPTION =
-  "Ilia Klishin is an editor-in-chief, journalist and media strategist based in Vilnius, Lithuania. He co-founded KF Agency and leads Volna, a local news network in seven countries.";
-const PERSON_JOB_TITLES = ["Editor-in-chief of Volna", "Journalist", "Media strategist", "Media consultant"];
 const PERSON_KNOWS_ABOUT = [
   "Media strategy",
   "Editorial leadership",
@@ -942,14 +937,6 @@ const buildSourceEntityId = (sourceName = "", sourceUrl = "") =>
 
 const toPosixPath = (value = "") => String(value || "").replaceAll(path.sep, "/").replace(/^\.\/+/, "");
 
-const gitMetaState = {
-  repoRoot: null,
-  disabled: false,
-  cache: new Map(),
-  workingTreeTimestamp: null,
-  workingTreeTimestampResolved: false,
-};
-
 const latestIso = (values = [], fallback = EPOCH_ISO) => {
   let best = null;
   for (const value of values) {
@@ -958,102 +945,6 @@ const latestIso = (values = [], fallback = EPOCH_ISO) => {
     if (!best || iso > best) best = iso;
   }
   return best || fallback;
-};
-
-const resolveGitRepoRoot = async () => {
-  if (gitMetaState.disabled) return null;
-  if (gitMetaState.repoRoot) return gitMetaState.repoRoot;
-  try {
-    const { stdout } = await execFile("git", ["rev-parse", "--show-toplevel"], { cwd: process.cwd() });
-    const repoRoot = String(stdout || "").trim();
-    if (!repoRoot) {
-      gitMetaState.disabled = true;
-      return null;
-    }
-    gitMetaState.repoRoot = repoRoot;
-    return repoRoot;
-  } catch {
-    gitMetaState.disabled = true;
-    return null;
-  }
-};
-
-const resolveWorkingTreeTimestamp = async () => {
-  if (gitMetaState.workingTreeTimestampResolved) return gitMetaState.workingTreeTimestamp;
-  gitMetaState.workingTreeTimestampResolved = true;
-
-  const explicit = String(process.env.SITE_BUILD_TIMESTAMP || "").trim();
-  if (explicit) {
-    const iso = toIsoTimestamp(explicit);
-    if (!iso) throw new Error(`Invalid SITE_BUILD_TIMESTAMP: ${explicit}`);
-    gitMetaState.workingTreeTimestamp = iso;
-    return iso;
-  }
-
-  const repoRoot = await resolveGitRepoRoot();
-  if (!repoRoot) return null;
-  try {
-    const { stdout } = await execFile("git", ["log", "-1", "--format=%cI", "HEAD"], {
-      cwd: repoRoot,
-      timeout: GIT_LASTMOD_TIMEOUT_MS,
-    });
-    gitMetaState.workingTreeTimestamp = toIsoTimestamp(String(stdout || "").trim());
-  } catch {
-    gitMetaState.workingTreeTimestamp = null;
-  }
-  return gitMetaState.workingTreeTimestamp;
-};
-
-const gitPathHasWorkingTreeChanges = async (repoRoot, cleanRelative) => {
-  try {
-    const { stdout } = await execFile(
-      "git",
-      ["status", "--porcelain=v1", "--untracked-files=all", "--", cleanRelative],
-      { cwd: repoRoot, timeout: GIT_LASTMOD_TIMEOUT_MS }
-    );
-    return Boolean(String(stdout || "").trim());
-  } catch {
-    return false;
-  }
-};
-
-const gitLastmodByRepoRelativePath = async (repoRelativePath = "") => {
-  const cleanRelative = toPosixPath(repoRelativePath).replace(/^\/+/, "");
-  if (!cleanRelative) return null;
-  if (gitMetaState.disabled) return null;
-
-  const repoRoot = await resolveGitRepoRoot();
-  if (!repoRoot) return null;
-
-  const workingTreeTimestamp = await resolveWorkingTreeTimestamp();
-  if (workingTreeTimestamp && (await gitPathHasWorkingTreeChanges(repoRoot, cleanRelative))) {
-    return workingTreeTimestamp;
-  }
-
-  if (gitMetaState.cache.has(cleanRelative)) return gitMetaState.cache.get(cleanRelative);
-
-  try {
-    const { stdout } = await execFile("git", ["log", "-1", "--format=%cI", "--", cleanRelative], {
-      cwd: repoRoot,
-      timeout: GIT_LASTMOD_TIMEOUT_MS,
-    });
-    const raw = String(stdout || "").trim();
-    const iso = toIsoTimestamp(raw);
-    const value = iso || null;
-    gitMetaState.cache.set(cleanRelative, value);
-    return value;
-  } catch {
-    gitMetaState.cache.set(cleanRelative, null);
-    return null;
-  }
-};
-
-const gitLastmodForAbsolutePath = async (absolutePath, fallback = null) => {
-  const repoRoot = await resolveGitRepoRoot();
-  if (!repoRoot) return fallback;
-  const rel = toPosixPath(path.relative(repoRoot, absolutePath));
-  if (!rel || rel.startsWith("..")) return fallback;
-  return (await gitLastmodByRepoRelativePath(rel)) || fallback;
 };
 
 const escapeRegExpSafe = (value = "") => String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -2364,7 +2255,7 @@ const buildHeadHreflangLinks = (alternates, xDefaultHref) => {
   return out.join("\n    ");
 };
 
-const buildCoreEntities = () => {
+const buildCoreEntities = (lang = "en") => {
   const person = {
     "@type": "Person",
     "@id": PERSON_ID,
@@ -2380,8 +2271,8 @@ const buildCoreEntities = () => {
       height: Number(SOCIAL_IMAGE_HEIGHT),
       caption: "Portrait of Ilia Klishin",
     },
-    description: PERSON_DESCRIPTION,
-    jobTitle: PERSON_JOB_TITLES,
+    description: PERSON_LOCALES[lang].description,
+    jobTitle: PERSON_LOCALES[lang].jobTitle,
     homeLocation: {
       "@type": "Place",
       name: "Vilnius, Lithuania",
@@ -2522,7 +2413,7 @@ const buildCuratedSectionEntries = (scopedEntries = [], section = {}, usedIds = 
   return picked;
 };
 
-const writeProfessionalPages = async (dates) => {
+const writeProfessionalPages = async () => {
   for (const [file, page] of PROFESSIONAL_PAGES) {
     const navigation = Array.from(PROFESSIONAL_PAGES, ([target, item]) =>
       `<a href="/${target.replace(/index\.html$/, "")}"${target === file ? ' aria-current="page"' : ""}>${htmlEscape(item.label)}</a>`);
@@ -2537,7 +2428,6 @@ const writeProfessionalPages = async (dates) => {
       </section>`;
     });
     const target = path.join(siteDir, file);
-    dates.set(file, await gitLastmodForAbsolutePath(target));
     await fs.mkdir(path.dirname(target), { recursive: true });
     await fs.writeFile(target, `<!doctype html>
 <html lang="en">
@@ -2572,8 +2462,6 @@ ${rows.join("\n")}
 };
 
 const writeEditorialTopics = async (entries) => {
-  // Read dates before overwriting the finished HTML with the intermediate topic template.
-  const topicDates = new Map();
   const byId = new Map(entries.map((entry) => [entry.item.id, entry]));
   for (const [file, topic] of TOPIC_PAGES) {
     const works = topic.items.map((id) => {
@@ -2646,24 +2534,8 @@ ${further.join("\n")}
 </html>
 `;
     const target = path.join(siteDir, file);
-    topicDates.set(file, await gitLastmodForAbsolutePath(target));
     await fs.mkdir(path.dirname(target), { recursive: true });
     await fs.writeFile(target, html, "utf8");
-  }
-  return topicDates;
-};
-
-// Compare only finished, fingerprinted pages to Git. A changed reading list may come from digests alone.
-const syncTopicDates = async (topicDates) => {
-  for (const [file, previous] of topicDates) {
-    const target = path.join(siteDir, file);
-    const modified = await gitLastmodForAbsolutePath(target);
-    if (!modified || modified === previous) continue;
-    const html = await fs.readFile(target, "utf8");
-    const graph = parseFirstJsonLdGraph(html);
-    const page = graph.find((node) => node["@type"] === inferStaticPageType(file));
-    page.dateModified = modified;
-    await fs.writeFile(target, replaceFirstJsonLdScript(html, { "@context": "https://schema.org", "@graph": graph }), "utf8");
   }
 };
 
@@ -4907,11 +4779,8 @@ const professionalParts = (page, canonical, works, affiliations) =>
     return part;
   });
 
-const applyStaticEntityLayer = async (entries, topicDates, localPages) => {
+const applyStaticEntityLayer = async (entries, localPages) => {
   const works = professionalCitations(entries);
-  const buildIso = latestBuildIso(entries);
-  const digestsGitLastmod =
-    (await gitLastmodForAbsolutePath(path.join(siteDir, "data", "digests.json"), buildIso)) || buildIso;
   for (const relativePath of STATIC_ENTITY_SECTIONS) {
     const fullPath = path.join(siteDir, relativePath);
     let html;
@@ -4939,66 +4808,54 @@ const applyStaticEntityLayer = async (entries, topicDates, localPages) => {
       const label = local?.title || topic?.title || PROFESSIONAL_PAGES.get(relativePath)?.title || sectionLabelForLang(sectionKey, htmlLang);
       breadcrumbItems.push({ name: label, url: canonical });
     }
-    const modifiedIso = topicDates.has(relativePath)
-      ? topicDates.get(relativePath) || digestsGitLastmod
-      : await gitLastmodForAbsolutePath(fullPath, digestsGitLastmod);
 
     const existingGraph = parseFirstJsonLdGraph(html);
     const preservedNodes = retainedStaticNodes(existingGraph);
     const firstItemListId = preservedNodes.find((node) => node?.["@type"] === "ItemList" && node?.["@id"])?.["@id"];
 
-    const buildPayload = (dateModified) => {
-      const { person, organization, website } = buildCoreEntities();
-      const breadcrumb = buildBreadcrumbList(breadcrumbId, breadcrumbItems);
-      const pageNode = {
-        "@type": pageType,
-        "@id": pageId,
-        url: canonical,
-        name: title,
-        description: description || undefined,
-        inLanguage: htmlLang,
-        isPartOf: { "@id": WEBSITE_ID },
-        about: { "@id": PERSON_ID },
-        author: { "@id": PERSON_ID },
-        publisher: { "@id": ORGANIZATION_ID },
-        breadcrumb: { "@id": breadcrumbId },
-        dateModified: dateModified || undefined,
-      };
-
-      const professional = local?.practice || PROFESSIONAL_PAGES.get(relativePath);
-      if (professional || pageType === "ProfilePage") {
-        // Link current and former organisations without turning past roles into jobs.
-        person.affiliation = person.affiliation.map((entry) => {
-          const org = entry.affiliation || entry;
-          const linked = { ...org, "@id": org.url };
-          if (org.name === "KF Agency" || org.name === "Volna") linked.founder = { "@id": PERSON_ID };
-          return entry.affiliation ? { ...entry, affiliation: linked } : linked;
-        });
-        person.worksFor["@id"] = person.worksFor.url;
-        person.mainEntityOfPage = {
-          "@id": professional ? buildPageNodeId(baseUrl + sectionUrl("bio", htmlLang), "ProfilePage") : pageId,
-        };
-      }
-      if (professional) {
-        const affiliations = person.affiliation.map((entry) => entry.affiliation || entry);
-        pageNode.hasPart = professionalParts(professional, canonical, works, affiliations);
-      } else if (pageType === "ProfilePage") {
-        pageNode.mainEntity = { "@id": PERSON_ID };
-      } else if (pageType === "CollectionPage" && firstItemListId) {
-        pageNode.mainEntity = { "@id": firstItemListId };
-      }
-
-      return {
-        "@context": "https://schema.org",
-        "@graph": [person, organization, website, breadcrumb, pageNode, ...preservedNodes],
-      };
+    const { person, organization, website } = buildCoreEntities(htmlLang);
+    const breadcrumb = buildBreadcrumbList(breadcrumbId, breadcrumbItems);
+    const pageNode = {
+      "@type": pageType,
+      "@id": pageId,
+      url: canonical,
+      name: title,
+      description: description || undefined,
+      inLanguage: htmlLang,
+      isPartOf: { "@id": WEBSITE_ID },
+      about: { "@id": PERSON_ID },
+      author: { "@id": PERSON_ID },
+      publisher: { "@id": ORGANIZATION_ID },
+      breadcrumb: { "@id": breadcrumbId },
     };
 
-    let nextHtml = replaceFirstJsonLdScript(html, buildPayload(modifiedIso));
-    if (!topicDates.has(relativePath) && nextHtml !== html) {
-      const intendedModifiedIso = (await resolveWorkingTreeTimestamp()) || modifiedIso;
-      nextHtml = replaceFirstJsonLdScript(html, buildPayload(intendedModifiedIso));
+    const professional = local?.practice || PROFESSIONAL_PAGES.get(relativePath);
+    if (professional || pageType === "ProfilePage") {
+      // Link current and former organisations without turning past roles into jobs.
+      person.affiliation = person.affiliation.map((entry) => {
+        const org = entry.affiliation || entry;
+        const linked = { ...org, "@id": org.url };
+        if (org.name === "KF Agency" || org.name === "Volna") linked.founder = { "@id": PERSON_ID };
+        return entry.affiliation ? { ...entry, affiliation: linked } : linked;
+      });
+      person.worksFor["@id"] = person.worksFor.url;
+      person.mainEntityOfPage = {
+        "@id": professional ? buildPageNodeId(baseUrl + sectionUrl("bio", htmlLang), "ProfilePage") : pageId,
+      };
     }
+    if (professional) {
+      const affiliations = person.affiliation.map((entry) => entry.affiliation || entry);
+      pageNode.hasPart = professionalParts(professional, canonical, works, affiliations);
+    } else if (pageType === "ProfilePage") {
+      pageNode.mainEntity = { "@id": PERSON_ID };
+    } else if (pageType === "CollectionPage" && firstItemListId) {
+      pageNode.mainEntity = { "@id": firstItemListId };
+    }
+
+    const nextHtml = replaceFirstJsonLdScript(html, {
+      "@context": "https://schema.org",
+      "@graph": [person, organization, website, breadcrumb, pageNode, ...preservedNodes],
+    });
     await fs.writeFile(fullPath, nextHtml, "utf8");
   }
 };
@@ -5055,7 +4912,7 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
   const localizedBioHref = htmlLang === "en" ? "/bio/" : `/bio/${htmlLang}/`;
   const localizedInterviewsHref = htmlLang === "en" ? "/interviews/" : `/interviews/${htmlLang}/`;
   const localizedInsightsHref = htmlLang === "en" ? "/insights/" : `/insights/${htmlLang}/`;
-  const { person, organization, website } = buildCoreEntities();
+  const { person, organization, website } = buildCoreEntities(htmlLang);
   const pageId = buildPageNodeId(canonical, "WebPage");
   const articleId = `${canonical}#article`;
   const breadcrumbId = `${canonical}#breadcrumb`;
@@ -5458,20 +5315,12 @@ ${sitemaps
 </sitemapindex>
 `;
 
-const buildSitemaps = async (entries, idToPostPath, idToCluster, idToStatus = new Map()) => {
+const buildSitemaps = (entries, idToPostPath, idToCluster, idToStatus, revisions) => {
   const buildIso = latestBuildIso(entries);
-  const staticUrls = [];
-  for (const section of INDEXABLE_STATIC_SECTIONS) {
-    staticUrls.push({
-      url: canonicalUrl(section),
-      lastmod: await gitLastmodForAbsolutePath(path.join(siteDir, section), buildIso),
-    });
-  }
-  const homeLastmod = await gitLastmodForAbsolutePath(path.join(siteDir, "index.html"), buildIso);
-  const coreUrls = [
-    { url: canonicalUrl("index.html"), lastmod: homeLastmod },
-    ...staticUrls,
-  ];
+  const coreUrls = ["index.html", ...INDEXABLE_STATIC_SECTIONS].map(section => ({
+    url: canonicalUrl(section),
+    lastmod: revisions[section].modified,
+  }));
 
   const files = [
     {
@@ -5497,10 +5346,9 @@ const buildSitemaps = async (entries, idToPostPath, idToCluster, idToStatus = ne
       if (xDefaultHref) {
         hreflangs.push({ hreflang: X_DEFAULT, href: xDefaultHref });
       }
-      const postGitLastmod = await gitLastmodForAbsolutePath(path.join(postsDir, entry.postPath));
       urls.push({
         url: canonical,
-        lastmod: postGitLastmod || toIsoTimestamp(entry.item?.lastmod || entry.item?.date) || buildIso,
+        lastmod: revisions[`posts/${entry.postPath}`].modified,
         alternates: hreflangs,
       });
     }
@@ -5575,6 +5423,8 @@ const FULL_WHITELIST_BOTS = [
   "GPTBot",
   "ChatGPT-User",
   "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
   "anthropic-ai",
   "PerplexityBot",
   "Perplexity-User",
@@ -5584,7 +5434,6 @@ const FULL_WHITELIST_BOTS = [
 const EXTRA_ALLOW_BOTS = ["Google-Extended", "DuckDuckBot", "DuckAssistBot", "Applebot", "Yandex"];
 const ROBOTS_SITEMAP_FILES = ["sitemap.xml", "sitemap-core.xml", "sitemap-en.xml", "sitemap-fr.xml", "sitemap-de.xml", "sitemap-es.xml"];
 const SEARCH_BOT_UTILITY_DISALLOWS = ["/data/"];
-const GIT_LASTMOD_TIMEOUT_MS = 30000;
 const LEGACY_POST_REDIRECTS = new Map([
   ["en-004-interview-on-creating-an-emigrant-focused-media-project.html", VOLNA_INTERVIEW],
   ["de-152-gazetaru-interview-zur-moeglichen-sperre-von-youtube-und-google.html", canonicalUrl("posts/de-152-gazeta-ru-papa-johns.html")],
@@ -5801,14 +5650,13 @@ const main = async () => {
     if (error?.code !== "ENOENT") throw error;
   }
   await updateHomeHtmlFirstCards(publicEntries, sourceUrlHealth);
-  const topicDates = await writeEditorialTopics(indexableEntries);
-  await writeProfessionalPages(topicDates);
+  await writeEditorialTopics(indexableEntries);
+  await writeProfessionalPages();
   const localPages = new Map();
   for (const [file, { lang, key }] of LOCAL_PAGES) {
     const page = renderLocalPage(lang, key, publicDigests.items, htmlEscape);
     const target = path.join(siteDir, file);
     await fs.mkdir(path.dirname(target), { recursive: true });
-    topicDates.set(file, await gitLastmodForAbsolutePath(target));
     await fs.writeFile(target, page.html, "utf8");
     localPages.set(file, page);
   }
@@ -5820,11 +5668,14 @@ const main = async () => {
   await applyNavigationUiPolicies();
   await applyStaticLanguageSwitchPolicies();
   await applyStaticPerformancePolicies();
-  await applyStaticEntityLayer(compiledEntries, topicDates, localPages);
+  await applyStaticEntityLayer(compiledEntries, localPages);
   await applyEditorialIdentity();
   const fingerprintedAssets = await fingerprintStaticAssets();
-  await syncTopicDates(topicDates);
-  const sitemapFiles = await buildSitemaps(indexableEntries, idToPostPath, idToCluster, idToIndexStatus);
+  const revisions = await syncPageRevisions(siteDir, [
+    ...STATIC_ENTITY_SECTIONS, "posts/index.html", "posts/all.html",
+    ...compiledEntries.map(entry => "posts/" + entry.postPath),
+  ], PRODUCTION_BUILD);
+  const sitemapFiles = buildSitemaps(indexableEntries, idToPostPath, idToCluster, idToIndexStatus, revisions);
   for (const file of sitemapFiles) {
     await fs.writeFile(path.join(siteDir, file.name), file.content, "utf8");
   }

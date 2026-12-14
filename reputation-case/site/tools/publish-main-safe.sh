@@ -61,13 +61,12 @@ if ! git merge-base --is-ancestor origin/main HEAD; then
   exit 1
 fi
 
-HEAD_DATE="$(git log -1 --format=%cI)"
-echo "==> Deterministic build timestamp: ${HEAD_DATE}"
+echo "==> Using content revisions, not Git commit timestamps"
 
 echo "==> Building generated assets"
-SITE_BUILD_TIMESTAMP="$HEAD_DATE" BUILD_ENV=production node "$SITE_PATH/tools/build-indexable-assets.mjs"
+BUILD_ENV=production node "$SITE_PATH/tools/build-indexable-assets.mjs"
 FIRST_BUILD_HASH="$(git diff --binary -- "$SITE_PATH" | git hash-object --stdin)"
-SITE_BUILD_TIMESTAMP="$HEAD_DATE" BUILD_ENV=production node "$SITE_PATH/tools/build-indexable-assets.mjs"
+BUILD_ENV=production node "$SITE_PATH/tools/build-indexable-assets.mjs"
 SECOND_BUILD_HASH="$(git diff --binary -- "$SITE_PATH" | git hash-object --stdin)"
 
 if [[ "$FIRST_BUILD_HASH" != "$SECOND_BUILD_HASH" ]]; then
@@ -80,6 +79,7 @@ git diff --check
 node "$SITE_PATH/tools/qa-public-content.mjs"
 BUILD_ENV=production node "$SITE_PATH/tools/qa-generated-assets.mjs"
 node --check "$SITE_PATH/tools/build-indexable-assets.mjs"
+node --test "$SITE_PATH/tools/aeo.test.mjs"
 
 if [[ -z "$(git status --porcelain -- "$SITE_PATH")" ]]; then
   echo "No site changes to publish."
@@ -100,8 +100,7 @@ if [[ -n "$(git diff --cached --name-only -- . ":(exclude)${SITE_PATH}/**")" ]];
   exit 1
 fi
 
-GIT_AUTHOR_DATE="$HEAD_DATE" GIT_COMMITTER_DATE="$HEAD_DATE" \
-  git commit -m "$COMMIT_MESSAGE" --date="$HEAD_DATE"
+git commit -m "$COMMIT_MESSAGE"
 
 echo "==> Rechecking origin/main before push"
 git fetch origin main
