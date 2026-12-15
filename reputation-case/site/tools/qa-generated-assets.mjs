@@ -1,7 +1,8 @@
 import fs from "node:fs/promises";
 import { TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
-import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { PROFESSIONAL_PAGES, PROJECT_SOURCES, SCHOOL_ACCOUNT } from "./professional-pages.mjs";
 import { localizedSections } from "./localized-pages.mjs";
+import { serviceName } from "./service-names.mjs";
 import { LOCAL_PAGES, SITE_CLUSTERS, PRACTICE_KEYS, sectionUrl } from "./site-languages.mjs";
 import path from "node:path";
 import { PERSON_ALT_NAMES, PERSON_LOCALES } from "./person-locales.mjs";
@@ -798,6 +799,18 @@ const checkRss = async (entryCount, issues) => {
   }
 };
 
+const validProjectSources = (links, part, html) => {
+  const sources = links.map(([, href]) => href).filter(href => PROJECT_SOURCES.has(href) || href === SCHOOL_ACCOUNT);
+  const citations = part?.citation || [];
+  return citations.length === sources.length && citations.every((citation, index) => {
+    const href = sources[index];
+    if (citation.url !== href || citation["@id"] !== href || !html.includes('href="' + href + '"')) return false;
+    return href === SCHOOL_ACCOUNT
+      ? citation["@type"] === "SocialMediaPosting" && citation.author?.["@id"] === PERSON_ID
+      : citation.publisher?.name === PROJECT_SOURCES.get(href) && !citation.author;
+  });
+};
+
 const checkProfessionalPages = async (issues) => {
   const home = await fs.readFile(path.join(SITE_DIR, "index.html"), "utf8");
   const { items } = JSON.parse(await fs.readFile(path.join(SITE_DIR, "data/public-digests.json"), "utf8"));
@@ -826,6 +839,12 @@ const checkProfessionalPages = async (issues) => {
       if (part.url !== canonical + "#" + section.id || part.name !== section.heading ||
           (section.service ? service?.provider?.["@id"] !== PERSON_ID || service?.serviceType !== section.service : service)) {
         pushError(issues, "professional.section", "Section or service mismatch: " + part.url);
+      }
+      if (file !== "research/index.html") {
+        if (!validProjectSources(section.links, part, html)) {
+          pushError(issues, "professional.evidence", "Project evidence or attribution mismatch: " + part.url);
+        }
+        continue;
       }
       const expected = section.links.map(([, url]) => url).filter((url) => publications.has(url));
       const citations = part.citation || [];
@@ -1331,9 +1350,11 @@ const checkHtmlSeoSemantics = async (items, issues) => {
         if (PRACTICE_KEYS.includes(cluster.name)) {
           const sections = localizedSections(cluster.name, lang);
           const parts = page?.hasPart || [];
-          if (!sections.length || parts.length !== sections.length || sections.some(({ id, service }, i) =>
+          if (!sections.length || parts.length !== sections.length || sections.some(({ id, service, links }, i) =>
             !main.includes(`id="${id}"`) || parts[i]?.url !== expected[lang] + "#" + id ||
-            (service && parts[i]?.mainEntity?.provider?.["@id"] !== PERSON_ID)) ||
+            (cluster.name !== "research" && !validProjectSources(links, parts[i], main)) ||
+            (service && (parts[i]?.mainEntity?.provider?.["@id"] !== PERSON_ID ||
+              parts[i]?.mainEntity?.serviceType !== serviceName(lang, id)))) ||
             !main.includes('href="mailto:') || !main.includes(`href="${sectionUrl("contact", lang)}"`)) {
             pushError(issues, "professional.locale", "Missing section, service or contact: " + section);
           }
@@ -1453,8 +1474,14 @@ const checkHtmlSeoSemantics = async (items, issues) => {
         hasExplicitPersonAuthor(article.isBasedOn?.author) !== (normalizedRole === CONTENT_ROLE.AUTHORED))) {
       pushError(issues, "post.jsonld.original", "Source URL, language or author disagrees with the record: " + rel);
     }
+    if ((article.isBasedOn && article.isBasedOn["@id"] !== article.isBasedOn.url) ||
+        (item.republicationPublisher && (article.citation?.["@id"] !== item.url ||
+          article.citation?.isBasedOn?.["@id"] !== item.originalSourceUrl || article.citation?.author))) {
+      pushError(issues, "post.jsonld.editions", "Incorrect original or republication identity: " + rel);
+    }
     const translation = article.isBasedOn?.workTranslation;
     if (translation?.url !== item.translation?.url || translation?.datePublished !== item.translation?.date ||
+        (translation && (translation["@id"] !== translation.url || translation.translationOfWork?.["@id"] !== source)) ||
         translation?.inLanguage !== item.translation?.language ||
         (translation && !html.includes('href="' + translation.url.replaceAll("&", "&amp;") + '"'))) {
       pushError(issues, "post.translation", "Translation metadata or visible link disagrees with the record: " + rel);

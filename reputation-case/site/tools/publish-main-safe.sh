@@ -79,7 +79,7 @@ git diff --check
 node "$SITE_PATH/tools/qa-public-content.mjs"
 BUILD_ENV=production node "$SITE_PATH/tools/qa-generated-assets.mjs"
 node --check "$SITE_PATH/tools/build-indexable-assets.mjs"
-node --test "$SITE_PATH/tools/aeo.test.mjs"
+node --test "$SITE_PATH"/tools/*.test.mjs
 
 if [[ -z "$(git status --porcelain -- "$SITE_PATH")" ]]; then
   echo "No site changes to publish."

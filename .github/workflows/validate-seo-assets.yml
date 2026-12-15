@@ -42,6 +42,9 @@ jobs:
           GPTBOT_DISALLOW_PATHS: ${{ vars.GPTBOT_DISALLOW_PATHS }}
         run: node reputation-case/site/tools/build-indexable-assets.mjs
 
+      - name: Test discovery and page revisions
+        run: node --test reputation-case/site/tools/*.test.mjs
+
       - name: QA generated SEO assets (canonical/hreflang/index policy)
         env:
           BUILD_ENV: production
@@ -68,6 +71,7 @@ jobs:
 
           git diff --exit-code -- \
             reputation-case/site/posts \
+            reputation-case/site/tools/page-revisions.json \
             reputation-case/site/sitemap.xml \
             reputation-case/site/sitemap-core.xml \
             reputation-case/site/sitemap-en.xml \

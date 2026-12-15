@@ -1,4 +1,5 @@
 import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { serviceName } from "./service-names.mjs";
 import { PRACTICE_KEYS, PRIMARY_LANGUAGES, sectionUrl } from "./site-languages.mjs";
 import { renderReaderHeader, renderReaderFooter } from "./site-layout-config.mjs";
 import fr from "./locales/fr.mjs";
@@ -26,7 +27,7 @@ const bySection = {
   audiences: ["en-157", "en-032"],
 };
 
-const proofGroups = {
+export const proofGroups = {
   projects: [
     ["greenpeace","Greenpeace","greenpeace.svg"],
     ["gwu","George Washington University","gwu.svg"],
@@ -86,20 +87,59 @@ export function localizedSections(key, lang) {
   return sections;
 }
 
+// The topic archives are English-only. Translate the link label, not the destination.
+const topicLabels = {
+  fr: ["Propagande numérique russe", "Médias indépendants en Russie", "Médias russophones en exil"],
+  de: ["Russische Digitalpropaganda", "Unabhängige Medien in Russland", "Russischsprachige Medien im Exil"],
+  es: ["Propaganda digital rusa", "Medios independientes en Rusia", "Medios en lengua rusa en el exilio"],
+  lt: ["Rusijos skaitmeninė propaganda", "Nepriklausoma žiniasklaida Rusijoje", "Žiniasklaida rusų kalba emigracijoje"],
+  pl: ["Rosyjska propaganda cyfrowa", "Niezależne media w Rosji", "Media rosyjskojęzyczne na emigracji"],
+  uk: ["Російська цифрова пропаганда", "Незалежні медіа в Росії", "Російськомовні медіа в еміграції"],
+  it: ["Propaganda digitale russa", "Media indipendenti in Russia", "Media in lingua russa in esilio"],
+  pt: ["Propaganda digital russa", "Meios independentes na Rússia", "Meios de língua russa no exílio"],
+  ru: ["Российская цифровая пропаганда", "Независимые медиа в России", "Русскоязычные медиа в эмиграции"],
+  nl: ["Russische digitale propaganda", "Onafhankelijke media in Rusland", "Russischtalige media in ballingschap"],
+  sv: ["Rysk digital propaganda", "Oberoende medier i Ryssland", "Ryskspråkiga medier i exil"],
+  fi: ["Venäjän digitaalinen propaganda", "Riippumattomat tiedotusvälineet Venäjällä", "Venäjänkieliset tiedotusvälineet maanpaossa"],
+  ar: ["الدعاية الرقمية الروسية", "الإعلام المستقل في روسيا", "وسائل الإعلام الناطقة بالروسية في المنفى"],
+  ja: ["ロシアのデジタルプロパガンダ", "ロシアの独立系メディア", "国外に拠点を移したロシア語メディア"],
+  zh: ["俄羅斯的數位宣傳", "俄羅斯的獨立媒體", "流亡海外的俄語媒體"],
+  ko: ["러시아의 디지털 선전", "러시아의 독립 언론", "망명 러시아어 언론"],
+};
+
+function topicLink(href, lang) {
+  const index = ["/russian-digital-propaganda/", "/independent-media/", "/exile-media/"].indexOf(href);
+  const label = topicLabels[lang]?.[index];
+  if (!label) throw new Error("Missing topic link: " + lang + href);
+  return [label + " (EN)", href];
+}
+
+function practiceLink([, href], lang, copy) {
+  if (href.startsWith("https://")) return [new URL(href).hostname.replace(/^www\./, ""), href];
+  const [path, anchor] = href.split("#");
+  const key = path.split("/")[1];
+  if (key === "bio") return [copy.bio, sectionUrl(key, lang) + (PRIMARY_LANGUAGES.includes(lang) ? "" : "#profile")];
+  if (!copy[key]) throw new Error("Missing local link label: " + lang + href);
+  const url = sectionUrl(key, lang);
+  if (!anchor) return [copy[key], url];
+  const section = copy[key + "Page"]?.sections[anchor];
+  if (!section) throw new Error("Missing local section: " + lang + href);
+  return [anchor === "workshops" ? serviceName(lang, anchor) : section.heading, url + "#" + anchor];
+}
+
 function practiceData(key, lang, copy, items) {
   const content = copy[key + "Page"];
   return {
     intro: content.intro,
     sections: localizedSections(key, lang).map(({ id, service, organisations, links }) => {
       const { heading, text } = content.sections[id];
-      // Preserve source attribution, but never send a local section link to a missing fragment.
-      const sources = key === "research"
+      const research = key === "research";
+      const sources = research
         ? (bySection[id] || []).map(article => authoredEdition(items, article, lang, copy))
-        : links.filter(([, href]) => href.startsWith("https://")).map(([, href]) => {
-          const host = new URL(href).hostname.replace(/^www\./, "");
-          return [host, href];
-        });
-      return { id, heading, text, organisations, service: service && heading, links: sources };
+        : links.map(link => practiceLink(link, lang, copy));
+      const topics = research ? links.filter(([, href]) => href.startsWith("/"))
+        .map(([, href]) => topicLink(href, lang)) : [];
+      return { id, heading, text, organisations, service: service && serviceName(lang, id), links: sources, topics };
     }),
   };
 }
@@ -165,8 +205,9 @@ export function renderLocalPage(lang, key, items, esc) {
     let details;
     if (practice) {
       const research = key === "research";
-      details = practice.sections.map(({ id, heading, text, links: sources }) => {
-        const refs = research || !sources.length ? "" : links(sources.map(([name, href]) => a(href, name)).join(" "));
+      details = practice.sections.map(({ id, heading, text, links: sources, topics }) => {
+        const related = research ? topics : sources;
+        const refs = related.length ? links(related.map(([name, href]) => a(href, name)).join(" ")) : "";
         return region(id, heading, `<p>${esc(text)}</p>` + refs);
       }).join("\n      ");
       if (research) {
@@ -180,7 +221,8 @@ export function renderLocalPage(lang, key, items, esc) {
         links(a("/statement/", c.statement.context + " (EN)") + " " + a("/cases/", "Public context notes (EN)"));
     } else if (key === "bio") {
       details = region("profile", c.role, `<p>${esc(c.now)}</p><p>${esc(c.portfolio)}</p><p>${esc(c.alias)}</p>` +
-        links(a("https://kf.agency/", "KF Agency") + " " + a("https://linktr.ee/volnamedia", "Volna")) + portrait) +
+        links(a("https://kf.agency/", "KF Agency") + " " + a("https://linktr.ee/volnamedia", "Volna") + " " +
+          a(url("consulting") + "#project-review", c.consultingPage.sections["project-review"].heading)) + portrait) +
         region("book-club", c.club.heading, `<p>${esc(c.club.text)}</p>`) +
         region("publications", c.writing, `<p>${esc(c.focus)}</p>` + links(a(reading, c.reading) + " " + archive + " " + a("/bio/", c.bio + " (EN)"))) + contact;
     } else {

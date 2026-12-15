@@ -102,7 +102,7 @@ node reputation-case/site/tools/qa-public-content.mjs
 node reputation-case/site/tools/qa-card-language.mjs
 node reputation-case/site/tools/qa-generated-assets.mjs
 node --check reputation-case/site/tools/build-indexable-assets.mjs
-node --test reputation-case/site/tools/aeo.test.mjs
+node --test reputation-case/site/tools/*.test.mjs
 ```
 
 Also parse the public JSON files, check modified JS syntax, and review generated
@@ -130,7 +130,23 @@ attribution. Check custom 404 status on the real host after deployment.
 5. Approve the separate site-wide CSS consolidation and skip-link rollout before
    proceeding; neither was completed in this local package.
 
+## Discovery notifications
+
+The Pages build writes a public [IndexNow proof](https://www.indexnow.org/documentation)
+only into the production artifact. The optional INDEXNOW_KEY overrides the same
+public value in both jobs. Never use a private credential as a proof.
+The notification job compares sitemap entries to the last successful main
+deployment after the live gate. It checks the deployed proof before sending
+changed, newly eligible or removed URLs. HTTP 202 is pending verification.
+To inspect without sending, run `node reputation-case/site/tools/indexnow.mjs BASE_SHA`
+with the full SHA of the preceding successful deployment. No submission is
+made without the explicit --submit switch. After a failed run, check the
+Pages deployment and notification jobs separately before a manual retry.
+
 ## Post-release observation journal
+
+See [external identity review and measurement instructions](AEO-BASELINE-2026-12-15.md).
+The journal and private search reports must stay outside the published site.
 
 No automatic monitoring task or external profile edit is created by this file.
 Once access is available, record sitemap acceptance, canonical selection and

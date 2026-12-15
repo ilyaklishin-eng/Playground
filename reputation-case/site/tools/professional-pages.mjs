@@ -1,5 +1,14 @@
 const theFix = "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/";
 const mentoring = "https://lr.semnasem.org/mediamarker/";
+const cossa = "https://www.cossa.ru/211/171260/";
+const designer = "https://designer.kz/2024/10/jung-launched-the-first-brand-media-for-designers-in-kazakhstan/";
+export const SCHOOL_ACCOUNT = "https://www.linkedin.com/feed/update/urn:li:activity:7518583736146493440/";
+
+// Only these individual reports document projects. Publisher homepages,
+// directories and general background links are not evidence of a role.
+export const PROJECT_SOURCES = new Map([
+  [cossa, "Cossa"], [designer, "Designer.kz"], [theFix, "The Fix"], [mentoring, "7×7"],
+]);
 const carnegie = "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-AI-political-influence";
 const kennan = "https://www.kennaninstitute.org/articles/vanishing-archives";
 const cepa = "https://cepa.org/article/the-firewall-of-the-russian-popular-mind/";
@@ -17,7 +26,7 @@ export const PROFESSIONAL_PAGES = new Map([
         organisations: ["RTVI"],
         text: "I led the digital newsroom at RTVI, an international television network. By August 2017, 60–65% of our online audience watched on mobile devices. We wanted people to be able to watch just the story they’d come to read.",
         detail: "When we relaunched the website, we built that step into the newsroom’s daily routine. For each story, a presenter recorded a 30- to 40-second video in portrait format. It went up alongside the text.",
-        links: [["RTVI’s digital team in conversation with Cossa (in Russian)", "https://www.cossa.ru/211/171260/"], ["Instagram’s 2020 Reels announcement", "https://about.fb.com/news/2020/08/introducing-instagram-reels/"], ["How I approach an audit", "/consulting/#project-review"]],
+        links: [["RTVI’s digital team in conversation with Cossa (in Russian)", cossa], ["Instagram’s 2020 Reels announcement", "https://about.fb.com/news/2020/08/introducing-instagram-reels/"], ["How I approach an audit", "/consulting/#project-review"]],
       },
       {
         id: "jung",
@@ -25,7 +34,7 @@ export const PROFESSIONAL_PAGES = new Map([
         organisations: ["KF Agency", "JUNG Central Asia"],
         text: "JUNG makes sockets, light switches and smart home systems. In Kazakhstan, the company wanted architects and interior designers to know its products well enough to recommend them to clients and specify them in their plans.",
         detail: "At KF Agency, we proposed a magazine for the people making those decisions. We helped JUNG Central Asia launch JUNG Media, where designers in Kazakhstan could walk their peers through a project and explain their choices, right down to where they put a light switch.",
-        links: [["Our interview with Designer.kz (in Russian)", "https://designer.kz/2024/10/jung-launched-the-first-brand-media-for-designers-in-kazakhstan/"], ["Putting strategy into practice", "/consulting/#launches"]],
+        links: [["Our interview with Designer.kz (in Russian)", designer], ["Putting strategy into practice", "/consulting/#launches"]],
       },
       {
         id: "volna",
@@ -39,7 +48,7 @@ export const PROFESSIONAL_PAGES = new Map([
         id: "mentoring",
         heading: "Training editors and young reporters",
         text: "I led workshops on starting a small publication for 7×7 and mentored editors in its Marker programme. In Vilnius, two colleagues and I started a free journalism school for teenagers. More than 50 signed up and 20 to 30 attended regularly. Several students went on to launch their own publication on Telegram.",
-        links: [["The Marker programme (in Russian)", mentoring], ["The journalism school in Vilnius", "https://www.linkedin.com/feed/update/urn:li:activity:7518583736146493440/"], ["Workshops", "/speaking/#workshops"]],
+        links: [["The Marker programme (in Russian)", mentoring], ["The journalism school in Vilnius", SCHOOL_ACCOUNT], ["Workshops", "/speaking/#workshops"]],
       },
       {
         id: "media-literacy",
@@ -145,7 +154,7 @@ export const PROFESSIONAL_PAGES = new Map([
         service: "Guest lectures and workshops",
         text: "We can talk about running a newsroom, reaching new readers, political propaganda, AI and public trust, or another topic that matters to your audience.",
         detail: "I’ve mentored editors and co-founded a free journalism school in Vilnius, where a group of teenagers went on to launch their own publication.",
-        links: [["My workshops and mentoring with 7×7 (in Russian)", mentoring], ["My account of the Vilnius school", "https://www.linkedin.com/feed/update/urn:li:activity:7518583736146493440/"], ["Examples of launches", "/projects/"]],
+        links: [["My workshops and mentoring with 7×7 (in Russian)", mentoring], ["My account of the Vilnius school", SCHOOL_ACCOUNT], ["Examples of launches", "/projects/"]],
       },
     ],
     invitation: "Tell me what you have in mind.",

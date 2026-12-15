@@ -4,80 +4,80 @@
     "modified": "2026-12-12T20:45:53.000Z"
   },
   "ar/index.html": {
-    "digest": "e64e32c8dd574b7554927482329b966793dd2b7d7b09e356286043fa1d72d3ef",
-    "modified": "2026-12-14T06:06:15.000Z"
+    "digest": "0583127fe35f7cb8931d5e449274ab7206678c2c868920680f803d5888e08238",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "archive/index.html": {
     "digest": "6049876ada5180d6224facb6c8761aa91cdf945c0e6b45649ca87d600203988e",
     "modified": "2026-12-13T15:04:21.000Z"
   },
   "bio/ar/index.html": {
-    "digest": "65d5672cba2df99989cbbfdc03dc6ca41d052652904513065a597dd13e388edf",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "07b48cb5f1af7aa8ee3235637ff8db1f1b74dbfdc5b062d44ef259d87d554f13",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/de/index.html": {
-    "digest": "5af774cdaa641ccceab118bb3aaa477c74094ada6d3fdd15ad2c310eeaf87b35",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "e6d838f01613163b084bef94ce296efd81c4c72524acb10904235e5c6c3185e8",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/es/index.html": {
-    "digest": "338c503f173db7db22fdc0039f8393f84bc3bda87888c6409e8613e35ae07236",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "5e7d72f3ccfeb374283239b10a111a0d5b90b368c96ba85a1039db975d5c3799",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/fi/index.html": {
-    "digest": "148e0844b83d7a3daed6e448fcae487ffbc3d430fe4d4d9f057aabef6675ba5f",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "07d4969d2f55f638e6abe68cc306f055b428710c923ba0406a87592ad97356e3",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/fr/index.html": {
-    "digest": "f040ff62de69a3cd4d9c2ae701909e8bb79a6b0a066427e86005d6a8bc9264c5",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "b47665c8a4ca02b3d5e8ec50d0513b2153cb648ab27456755944d6de7d40a7f1",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/index.html": {
-    "digest": "2bb107f1890575f7fe831231b811f3609e65470286619ca34e94327f65542791",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "73ec7949a36f8cff45a704d26262c5759f3fe27920812456706f1aef28617a0f",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/it/index.html": {
-    "digest": "0b9165797d27eb92b2cebbbba0c66cd253bcf1ac88b71098103a38ef35fdfa22",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "1f58041cf16aac7fbc68e432c598dd0e0000cb45e75f64578c0f1bd79529a304",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/ja/index.html": {
-    "digest": "d3754f1ee4f31433737c56a3f142d6414ed96718f10b76461373f4a3e0df6e9f",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "98083b472718aeee050f5dc5eaa477f6eeef4b647b9c6debe2f2640b7e295bf3",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/ko/index.html": {
-    "digest": "53c629fb72d2fb5c8fa093426a17134bb7b704b2427329dc988b6563b80a5dc0",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "ce2b55efd860cfa05c9b5d7d43483249969465e54bc41ef321943b2cee8955b6",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/lt/index.html": {
-    "digest": "313795eb91ef95c7689bb629e2d609b36612cba34724a17137189a2fe2379347",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "dbbeafb445953830b3741fa57fe2b84b9a685c2e643b8e68c5f2554b4f0fd4a7",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/nl/index.html": {
-    "digest": "fccd24c7f1c5be94057e5db68dc28b8019c8462e613732e0dedd57a6f5c85cda",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "86339aedb20e9acdced77bbf8a458281e00eb131b0225321bf9d750ff3e4b671",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/pl/index.html": {
-    "digest": "824524ab50eb362b27cf5ea75f0680df187a6c6a783ba778485c07078ddb78a8",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "351fc7cc466d9c4deeb69dec01b27e2e91afd53aa12cefd5144430b0d4e1bc14",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/pt/index.html": {
-    "digest": "e3f3aa24630d55f89657662b60b6cc800bfa53bf014132ee6c6251bdf632c5f6",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "a00b34547dfea01e408dae0fa46cbdc4d324cacb7f1c5a0b9613b23965deccf7",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/ru/index.html": {
-    "digest": "9959d785b933af0db01857c88aa765b968eba4db40c58cb3b5837c02457aae92",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "68e8d345ca6bee3f94377424eba8cbe9108bc6339a3ce8b84e57c00021d931e1",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/sv/index.html": {
-    "digest": "633fe08f89facc0e398612f9fb6d440ef1eb07f91312704f4e1f55b7c3ff4e9d",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "411df983edda6169a90ee3c3814aac7286481dba3e6d95126516ee8e611571fe",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/uk/index.html": {
-    "digest": "81f76a0f08b03f0d71e2e478291c55aaacf67ca8fda957df4b1ae07571c04301",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "2a8e626f770c9532abfe260e17937c20e04ce090fcb15a53a5a6f5d4a98577b3",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "bio/zh/index.html": {
-    "digest": "f5a7fbab9da716003aa8cfb7167faf683af180947af1a57edfe08a83f3feb5ef",
-    "modified": "2026-12-14T08:54:11.741Z"
+    "digest": "3ef3a4bc55f62a88bbb4eabba0b47c82ff840c988def09543bbdae5ab912f1fe",
+    "modified": "2026-12-15T17:29:08.126Z"
   },
   "cases/de/index.html": {
     "digest": "d15e4400f80f2304415721ddd852039b4598845f65ed2ab7a7651559c86d24c9",
@@ -96,72 +96,72 @@
     "modified": "2026-12-12T21:28:01.000Z"
   },
   "consulting/ar/index.html": {
-    "digest": "bb0358f1c469b7a4c0b9a0ed82c33a41c1eebf931e896d91e6bf33dd63edd365",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "bff19b0519fc71085a2297e7fc3b3afb782676454c0865e967654061ded2ab52",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/de/index.html": {
-    "digest": "eb2670c7fd817b17e4dcb191630d1c11e39677ca3b22579e6ab0e784272d28b8",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "f1e9b774da0fcc05c1077c4a96b00db7517c718486dee812a2044bd3d65ef60d",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/es/index.html": {
-    "digest": "f250fb27a1c80b22997c493998f2ec110d85b667dbdcd09e18a5a01e0b5d5b25",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "c379c5afad3d5244358e3a402b906ef477eb175762646627bf8186d2a74f8a86",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/fi/index.html": {
-    "digest": "b972e1f5c2f7d0700d72d6f8226f21d6ce1579f28a655898df16df5b80b970b3",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "78af18c0d19deb26bc4628df2f957d1b9727dc89d291bfd9bbdd09a7ab883279",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/fr/index.html": {
-    "digest": "4a3d7e8443e0a3bcac62bc5ed7c4fddd0563e8dd52a11d69588d9100edcdbfd0",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "c5ff8f50d25c46bf51e6c511355a419172bbd306272a742b9032e3a8f1464f7d",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/index.html": {
-    "digest": "6f0f4d01a7797de0b728b45f638048ef1f925b1e5a2a7708d222d838af4a22af",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "437693dd15b9a9126f8fb59030bf2691a5fa4fa9237e5d169f00fbf894a377b2",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/it/index.html": {
-    "digest": "5613efff552209b66e6e15435fd7817f3ea8675d0545d4b9da6baf1c7bb21bfe",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "a5b79d3e53a0a41784b7aaddae3b0e35a63deeea61b1ca4fba01288ffc3f55c2",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/ja/index.html": {
-    "digest": "8efa7c00c133038e5be4be148e40f6c2bea276cffd2e58a5b5a83eab27b699d0",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "5b635d096ae2ccf0131f3a67cdac5523e58cef3f3ed669aaa4676f4a3f2a70e5",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/ko/index.html": {
-    "digest": "d7f7dffa2583a7d983cfe1cb2d1193492264c4bb0846b9540d6e2aab71121387",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "5aee474673ffd41c308aa81246d6b9ababa8e072a2964f0ec646af441c13ed93",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/lt/index.html": {
-    "digest": "dcfba962c198d1903a4c1f2de87b3172ad0589882ac01aa587c8dfcf9341908e",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "e82dff72e922819e5a9c20dccc7483e8f7d892b092cf72a176d3f5e2d1b75aac",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/nl/index.html": {
-    "digest": "716987399d4d48430ac99dcd5f1e095558ed20b468f76b38c3be3d682d8910ff",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "f2276077c8286a2323cb3d03a8754580e3353fa4cb9c41d55508f23b994a6bba",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/pl/index.html": {
-    "digest": "340e5857aa55151ca5f3eb0056557b12635c0efd291b7d492faf4f1e14e251fd",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "757e3d7334887289eff1f30e8d9f261b74ca89a248513c2b2d9da3a08aed9b06",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/pt/index.html": {
-    "digest": "66ea135de8d37b0a5e1708f702123a26473f941e77793412ae229eb3e0cd818c",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "17440e16a64d2b41e39814c7721d30df15613e0ac92af42accd530ab841d9301",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/ru/index.html": {
-    "digest": "203876ea4dd0db03381a51d636c0786c00235466047cdbd23e795e0747639fad",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "eca672d1b0e43c16fbe99d1c5eae72d17bdf7b33b862dd247e320fd4c5b39d7b",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/sv/index.html": {
-    "digest": "6caff0d3c5412a8bcd358f042842df3e40dfb35ea502313ef1ca8c55e878b9f3",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "74de3d336d1bda40fcde9877fa8ccb0e2d5f58aa13ff8398c8864774ef647ea9",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/uk/index.html": {
-    "digest": "7943b4b456bc1b30d7b6e0e95ef8de24b188337a3992388c4d72efbdafdbd931",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "f83be77ec40bf31ff97b7c86e74327e8f262bda96b42b37434c8018a425666a0",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "consulting/zh/index.html": {
-    "digest": "31db8fdfa9d32857cce7237717fc2c3bc0a1d8a0a743e1d0184ce05c2e6a51ff",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "d45863f47864998738ef7355a87b88101230fff250676f5455b22b3117486ef5",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "contact/ar/index.html": {
     "digest": "f02f38ff41e66255645329ce6546d8d2a096d10ecc0397dfd7542760badd62fd",
@@ -232,32 +232,32 @@
     "modified": "2026-12-13T15:04:21.000Z"
   },
   "de/index.html": {
-    "digest": "225e8ada3a66b76e44f38fefcc99aa332d838675410ec3e87396dc4f6ccb3269",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "0f9e82bf6ec1c301bd3c05762cd59b28f6530644c633727d2c40fbcc32d4050a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "es/index.html": {
-    "digest": "bbf657d1514054daea763e1ae8137fb819ff45807698bb43d83fec94acf1ec0c",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "4dc22a0336320b21be09eec6e1d46355a6ab503cbaab2b8286a0b77737fdac3f",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "exile-media/index.html": {
     "digest": "7470072db31ccb820e3b63a798d84d1d3e805fc3c7dbe5f12698ff32ac406b02",
     "modified": "2026-12-13T15:04:21.000Z"
   },
   "fi/index.html": {
-    "digest": "3324111f74c9f45626a7fbf0f780d6552e2c52cb173ed0ddf7cf7396b1592965",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "48e33b46160668d553def1365fb5c10bec8cc895f8bf6cec5c03d4bb8f376e0d",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "fr/index.html": {
-    "digest": "1f5c1b0301813f064f10c778325f554cf09493f15fdeeb3623d91eb14dcc35a4",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "37f3f7ad0ea99127be91114e62e2a3f9d3163a5802239d3e6f8b5c946c7c0f84",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "independent-media/index.html": {
     "digest": "120a27477e0bf7973fe26ae23894e3e8c2a58718426432dda3baa2580a526dae",
     "modified": "2026-12-12T21:28:01.000Z"
   },
   "index.html": {
-    "digest": "65a687602e71c3ed7d5865ec2daa3d712a607ff47fbe472f7f730a84b4676ca3",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "0381c3ac146dd10bc5dd145a4a77576677a3199fcc784f7fd4e5f7c97b3deaa5",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "insights/de/index.html": {
     "digest": "eb42e00d3d1132efbd002f8186904bc2f71d3e1555d2244a5d2de7d89bc29839",
@@ -292,560 +292,560 @@
     "modified": "2026-12-12T22:45:26.000Z"
   },
   "it/index.html": {
-    "digest": "d33c6ef4f48920ccd911a5b6ccaa0b0eeb80c7700f185c9f1fe53886145c2e02",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "fc8acd7578b156fa50910a966f6032e0425a14b3f22dc7c5d15a268a557d4587",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "ja/index.html": {
-    "digest": "f91866c9c1801666a8658c2be96f958d4803f8d1b996059138dc15c284048466",
-    "modified": "2026-12-14T06:06:15.000Z"
+    "digest": "ecdf4a39f7de7dd82f7be213d382e699b454c21b69f3ea9deb0be0ce3e01041b",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "ko/index.html": {
-    "digest": "847d6f36412d85b16aa77eda3444c30792ffb514a8c8911dbf6c250aa8e5bdc2",
-    "modified": "2026-12-14T06:06:15.000Z"
+    "digest": "d3ddc20d854ed5884f506a5e1d64871d2043238f91900318e31b7f0c8c48ae15",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "lt/index.html": {
-    "digest": "f700153d7c674caa488eec2d3d047c9234b34db0159df61a30269cb0135a397b",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "ca6498b8457b5d74db0f495bd0318ac229615707f08f2116bd771279100026be",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "nl/index.html": {
-    "digest": "1d6fd293723a44ff6286d95777ab3b86d82ffbc9f6e53671003fd008a6ed1b30",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "c3836ae279ebc87afc62f0dd2e18676e5d010483582ccdd39e857c6597f59273",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "pl/index.html": {
-    "digest": "a37f1ff61dfcde4ca0ca64e2b4cf67b6b57f49ecc8353375b5e04acf99bcdbf5",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "f326dc88eeb537842b3be0fcae3173bd8e401b160cfe7c2d14bc2e4da3f4dbe3",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/all.html": {
     "digest": "5a9773976b0b4c01d0e23a36378442ba1e941f2d95e766ac54f5c7b78c2f390d",
     "modified": "2026-12-13T15:04:21.000Z"
   },
   "posts/de-119-the-atlantic-zitiert-klishin-zur-medienmaschine-putins.html": {
-    "digest": "4df2f132e42fea2862bc371ebbbb517ea726d6905a1277d9b9c077a62225a42c",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "6f9eeef848f9eb26f7515434dda4387c64c262d56a1955e4de7831462382f80d",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/de-120-bloomberg-zitiert-klishin-zur-twitter-drosselung-in-russland.html": {
-    "digest": "72605f6edece12b6f7e0836dbf9144e6ebe8f66b5fbe9532e46e4b6a46187435",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "094896a55334b34cd23d0c03489809a408a56365f6937d9b3aa574f3327d1967",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/de-145-dekoder-zu-sputnik-v-eu-zulassung-und-russischer-impfkommunikation.html": {
-    "digest": "0909c520bc91f0afa435c71cf60b044dd89cc79a03a893d33087ad7222c9fa55",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "d843c1bed4379c468756efaea618d92012e0cfec8fd096c5ce5b5a17eb7be0d3",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/de-146-wikipedia-ueberblick-zum-medienkrieg-verweist-auf-klishin-bezogene-aussa.html": {
-    "digest": "175936de0e503d240b9fb958db5151d2e16041ddba28e505d76a939770f729d8",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "bcaa7d5d87218fb025e5326c79f598e7a37a100b5dc0d6db0888d8dad04e2eb8",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/de-147-lse-analyse-zur-protestmobilisierung-verweist-auf-feb26org-koordination.html": {
-    "digest": "a02a3fbcb271009abdd13f7598f0b75804f67bdcd57ac0d8563299f06b834725",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "ea421d030fd2a32c9caf91b7ed2d02d5677bc3cc936b07c8c5ac953aaf83a4ce",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/de-148-freedom-on-the-net-2016-erfasst-druckmuster-im-umfeld-von-klishin-und-ko.html": {
-    "digest": "be02baff10e197d662ae35b05a95ae2d1824b914d579f24f8cb97fd56ede52e7",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "ce3b56388bf3fa822342caad0fdb71b3d179122c19c891c8772dd2ab0c4cab7f",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/de-149-rand-report-rr295-zu-sozialen-medien-und-politischer-mobilisierung.html": {
-    "digest": "918cd0670b1d8bb74715d8e35534b194501151bbc2d80ae0979a983fc55b8df9",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "94c871acc8060ccc598c979f1403157ce0f97c3fd7ce95aa111ce71822c4ad44",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/de-151-jsis-profil-digitaler-patriotismus-und-nationalistische-agenda-in-russis.html": {
-    "digest": "4189c4711e213bbc26623f099626965ab336885bce0e384cd2e9109d98c0a14f",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "0c7ea6ed1f64da0105a9c3295f2d8ad5852c26927bca1e3dd65cc788cdb5dfa2",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/de-152-gazeta-ru-papa-johns.html": {
-    "digest": "4f1af8f911db8f21f1a48702cfcbcfd6f807f543bd7d7590c8b5c693970c4042",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "c4a54aed0c7d4958015cdcb12d8d262bc5cc916851782aa34993f65742555e79",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/de-153-screening-rape-indias-debate.html": {
-    "digest": "b105fdf63adb80c34657ce3086abff2915d65bd049991f891982707874dc1b77",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "f32932c7155b7856ba2acc0c1039b0056f7071d2dad372a3ecd3b4c1b4102444",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-001-putin-macron-talks-and-the-russia-expertise-gap.html": {
-    "digest": "8f6cb6cae2759c9d9d0649259e4ae5e89a2810604d8ef14d0a2227486eda85ed",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "2cfb80393c1613b0e9e5028c25b4e5dc08db84f8f32767f1acfd0d6af5616a41",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-002-mass-protests-lessons-from-a-decade.html": {
-    "digest": "2f0e93b971c18d19a58132fccf88386bc0f82d24c60bbf9fd27a3b297f23c046",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "36c5d437bc09c4b96c659dc74977ed5910e38f895cde9c3f32d8fec41d6e5e09",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-005-how-this-digest-is-built.html": {
     "digest": "b403c9c296453d9ba595558321d770dd84430dbcdc646a862e77a985e651a8f4",
     "modified": "2026-12-12T21:28:01.000Z"
   },
   "posts/en-006-tedx-speaker-profile-ilya-klishin.html": {
-    "digest": "6d159403360810107e5f242fe130ab9563f9b0e48af1bf07ef81dcd199f454da",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "f14506ceb3544c0db69f5c342d6246fe73da6b67165886322b97e949db7b1336",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-009-lajki-na-zapad.html": {
-    "digest": "9fb4763dbb5c4b73b2422df9d425164978e243bbc11c182e2f40e3157ab9d4c8",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "10b3dd487202524c7d897f950f0172fcd4cafdf723bad97068121490dee16426",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-010-tv-rain-launched-our-soldiers-civilian-investigation.html": {
-    "digest": "20484e48a06db54c0c9925eec7c35d6553ff30e19c1a28732dea55e95dc8f1a8",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "976e34ecc63f115e3b69d850d75b03cac979924ce243034d8ff313f2fca53eb6",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-011-freedom-house-referenced-dozhd-reporting-on-russian-soldiers-in-eastern-.html": {
-    "digest": "4d756bc81890674c813880c1a82e23418235d69760fe8a042e8eac5f8b303ab7",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "75ea1ddc909c037fd796b1e3ef1bd420d0b3e39746324716ad337acd56034928",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-013-documented-2014-record-nashi-soldaty-investigation.html": {
-    "digest": "1197caa1ad11e79529d1fdb48a9234413f726c1056392c63e68d16f81c702cf6",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "5fe73bcfbf26a3aceb5975551d509a1f4de672a7350b1f5be24b8f14d165c38f",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-014-guardian-new-east-30-under-30-profile-entry.html": {
-    "digest": "3759bb6b905f710030df94205376349c77766562943f85f9ee5faf9cf6dff433",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "ea63de81f6ee9607afda53780fe6730335566b7eea49616e837b8a7a66f103e8",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-015-international-reporting-on-pressure-linked-to-protest-organizing.html": {
-    "digest": "1a6b3ba5ba1baff87a61773f9d17db0901d6c52435c3339895b9bf509c959772",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "55cff3caaabefafad22c3739f473192adacdc417bd5869a86b675206ac0d62ae",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-016-hrw-report-on-harassment-of-critics-includes-klishin-case-context.html": {
-    "digest": "a5476c5fe24e335e2f2b6233df3ec1637581bf41d63385082ae6e0d1cf95cb31",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "d72706be1a5e51e70f072cedbd479bb30c5ce7301d8edac9a3d3692a32e71934",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-017-english-press-archive-on-intimidation-claims-tied-to-activism.html": {
-    "digest": "6980982374815d805df3fabfddd6b271f2713fc3962ef5054a29379ad8ae1583",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "12e325bcf7537e22acb0ae23190e7d4ba717aeee5d0c663ada93c15333597022",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-018-early-warning-analysis-on-russian-troll-expansion.html": {
-    "digest": "034a77c4ae479e8efbef06c145b205bf46f9aa900a3e9bac8dab4d2e2a666525",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "1c6e7b288d0285a027f3420bbf5b028f8a0294a94cc0dad20751aca03be92155",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-019-commentary-on-pressure-against-independent-media-institutions.html": {
-    "digest": "c72026b0f10beb5aa8236614539b4fa2dd0bed4f898b743695f872a345487b15",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "a472f898b08e6cca996d7d27d868a5bed3f43b4fa00d46c0ef1f14f512fa5d61",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-021-guardian-profile-notes-role-in-protest-era-digital-infrastructure.html": {
-    "digest": "e4a02f1cd96a4d153fdf76e2f6c720c6d6974a04156d8e275a58b95b10479da2",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "8adeb6f0355a70c7880b78e04534456550c1d9cc915bc85b6666b4a0c812bc18",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-022-regional-tedx-coverage-of-talk-on-propaganda-in-social-media.html": {
-    "digest": "ac69ebe9062a6f7c8a8138266291cfad063927058a569003596e819d28b7698b",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "cfa483adb5e5a71b1d0bbd3ac332438f79f4a6c3f9e114a9455bdab2df98d331",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-023-the-magic-mirror-of-russian-public-opinion.html": {
-    "digest": "a25e7f151dab5806466bbb57c5e92356689e892673b043df04fd9f3e51876df3",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "ba9915703f3c9bc8587344bd637940aea2b48ffea42d72a466300168a33b15d2",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-024-the-dilemma-of-the-great-terror-how-to-report-roman-protasevichs-confess.html": {
-    "digest": "12541c8a9e112d8a46f081ec6178ac5f27b6defe34c6e0253602e094b3e220d0",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "99807f8354cdceaf1c41fe40cc2d27b5e47c10f0423ca5b90fa59f8be8515dc7",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-025-lets-wait-until-after-the-elections.html": {
-    "digest": "f736b829b0d66625335eb8bfba03b958ee3a8e206270ab7c9168195194a23445",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "a16fc993161d9d8b8b860f075dea7da57eab23cd77284c3f4ab4141c1fcbde40",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-026-luiza-rozova-and-the-helpless-intellectual.html": {
-    "digest": "0920f9839ba7f47b6d819aa946b36ff2acaeb42b6161055d003f38aa12a9d1b9",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "a21eeee92bc6f6063a90346f3f157c3f07b3fc82968cac224ec0c493a04c5b98",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-027-four-ways-the-kremlin-could-block-western-social-networks-in-russia.html": {
-    "digest": "7f9aea336b7690d5ea84714113206e0709c4382fc5df0ae63e5b5006aaac4b25",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "f6de68549f629e00f06756ba25406b35f8482d55b89cad5aa7a1e9b094825fdf",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-028-the-capitol-storming-gives-russians-an-escape-from-their-reality.html": {
-    "digest": "c98eb558a0a80daf747baedce9f8bae7ea63b9d3972a295d1f27064b37eb263e",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "0436cc13a02ce37ccb60d2489c10ea9de079f8069c4a109d7ec6eef38c44418a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-029-warning-an-army-of-russian-trolls-has-invaded-tiktok.html": {
-    "digest": "c7402b9a44e843fb744015bed0863c4ed3d2fd852421e8c284c766b3771dabbd",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "6771076c30973ad1247285184a483f4d775f6cfb0d60bd12712a61c33d684e21",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-030-why-russians-dislike-good-russians-in-american-films-no-less-than-bad-ru.html": {
-    "digest": "54e36752a8e2392fdfbe273af1a00e4625bb6775bd269e1784d1fadb5b12aadb",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "2879442e8aaa6f5d8322fa9cc674d483470c34624eb217242edebd0fdd8b7893",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-031-great-russian-literature-versus-one-tweet-by-stephen-king.html": {
-    "digest": "568add11bafc0b4446dcdc2696fdc33d50cbf3aec963881fea5e8d1257a80793",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "a056ed0856e420edaf9e291826e4401413dd2e49109b41338b1d3f210dfc7a39",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-032-anonymous-telegram-channels-are-shaping-russias-daily-life.html": {
-    "digest": "8f79634464c9b723cd22a8125ade73be5238966a5e1981d023b17230fe2e7c6a",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "85a5d167d80ea48a62cb83ec129c1e706dc1bd652cefc1c499808daf57f1a0a9",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-033-why-do-russians-resent-western-media-over-the-protests-in-belarus.html": {
-    "digest": "a890ea5ebcd9430a33b124ac5742e1be37d369d6004bc3b42fd3537a5c13a253",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "a4622ef9933c42b8ff819d9b7ad2288dac0dc072095acc7768b6f3029cb217eb",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-107-global-voices-putin-and-russian-social-media.html": {
-    "digest": "7d3f1089ac43d05a2c4f45f17acfc757df9924ab9c58b12b8f395ad36bd1ee3a",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "613fcafe814a6e5f2e431722eace2cec1f0431fb965014f7c2b3fe988bb7c576",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-108-carnegie-kremlin-bot-army-soft-power.html": {
-    "digest": "0a939b6712f40e34ce9115714355ab422bacad0955306def5f36099c8e333622",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "fe4e426118a1edf3ed00eaceec7ff3a3e117d2d97d99983afe5793b45b35b450",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-119-atlantic-feature-cites-klishin-on-putins-media-machine.html": {
-    "digest": "05ea3abdb681c130272f21e0f8da4015b026a3b9f4d4f5a87de1c4877c345957",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "4c043cc9ffefa8fdabaabdfd096ca322c9ed7693dc5c89f4fde8d0c50070a0d1",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-120-bloomberg-quotes-klishin-on-russias-twitter-crackdown.html": {
-    "digest": "d59dc2a76641aadfec38aa1237bc1ba3ffd67b975f98665eee5c01a96c920672",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "0dba38bb6822c430031eb126d3cc19111b721ca8e0fad8127c556c3e0b43d8f7",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-121-why-medvedev-s-resignation-and-putin-s-amendments-changed-nothing.html": {
-    "digest": "013c71df6284c1f3d95f4225c41e1218b27687ff3891252f38e442a71f2e6e13",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "b21558e2508a54e9dcf76b90384aea1e7d60f86d7712e5a15f7418e4441d9f40",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-122-who-owns-russian-and-who-owns-english.html": {
-    "digest": "9d04c62d6d9e283751165e9bb21914e8eb5824ff45144667fe8d7135b8dec4d5",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "b65cb01aa9cf882bbcd69d89ba40db5ed768af05d64a8a83d5317eb911294bfd",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-123-why-shoot-navalny-if-you-can-bankrupt-him.html": {
-    "digest": "9ebeebc20734f7a8470a81173e02dac4d3905e1e8450a4a4d413381dfca75b2c",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "698cd80b28e27ab75f28b56d9df4ac669355f3b1812c7ae718700120c8ea06bd",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-124-how-the-death-penalty-debate-linked-to-a-ban-on-negative-ukraine-coverage.html": {
-    "digest": "7190a6736c64824d455fda9dfe792eda7a435cdfaa8a2c90492496f4cd14e743",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "020ad94585fe53f18209b45e66c38036cad12d539051becd5e273eb6041ececc",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-125-the-music-of-the-media-desert.html": {
-    "digest": "faa5369ebe2c2778465237a646636b4839e01eb400a82144f380a847e045a775",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "6461fc9291413ceac7c6bfd57685173de05838073929ae2782acdc0d46790ff9",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-126-moscow-clean-city-cleansed-city.html": {
-    "digest": "e2534aab56c25456d02475deb5eb8f50d2d648d686851a9c1860ebb887fc538e",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "149878b9f1a294d4abb423f433ebdfe78c1f2f35c140fa4395ed7b9196f0b426",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-127-maximum-retweet-the-war-we-overlooked.html": {
-    "digest": "371450b3c1879c389d0daf814fcbe8c68869df89dbf8cc46e00c4431246499f4",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "aa23e41f1cd1b9889b066f365b551e29b8ba5f5e5e3eb2510aeb23085e0037f5",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-128-maximum-retweet-threats-created-by-the-ministry-of-truth.html": {
-    "digest": "ba9646a2f235547c2d14d9fc8a8196d05462c869e322ea213de35e55c31e34a9",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "21c717619867abcc0d92af2bbab4333032811f4a10e6d3e6b3b9945db2a0ed7e",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-129-maximum-retweet-they-purged-the-wrong-people.html": {
-    "digest": "63bdefc1a696d77ffa7823a76c7d571179309a2266c04d873a333bd2e2782107",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "516bd3f7ef35141c73b63d1833685a12e8e1bfd2c38aa2c65ebf1dbc878feb63",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-131-maximum-retweet-the-web-we-got-trapped-in.html": {
-    "digest": "de3e31779e186201c3411a8146aa1718ab23c2f1fd31effa459445b78348a9b4",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "04a6d96b5538da2e34314c5e31c6829ca94f3daea2765b7f3c9f898332ed8a07",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-132-the-internet-will-not-do-it-automatically.html": {
-    "digest": "465b662f6571b9fd04c03930d23439bdcdb26e6103d70aad9baafc92f1356308",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "dc5a1d951b66794e1ab6055ff4898c44fb770bc49bad01a92b1c9889f3216893",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-133-zero-multiplied-by-a-million.html": {
-    "digest": "c620aa0cb69d1a5e6f0ea39225a7a3648bedd0a2d1e8a12e386a7db9c75c0fa9",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "e7be97f27748ce2b28ced48d2b35eb1525eb5cc7e3d5300b94afc536ab0b4b74",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-134-coronavirus-spoils-putin-s-forever-in-power-public-vote.html": {
-    "digest": "ce45a0c4a83a22db800b13de270a16524169496c8d616a304a0f1c3f12b481c2",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "5e0927814411295ec7e01bdff1d7425e4c938a1fb9b8f3ffbfaf813d4a501203",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-135-how-putin-is-bankrupting-the-russian-opposition.html": {
-    "digest": "65d06e68658949b963091984c909e34458c66ac4ea71c0d63e8b1d5ab5b145f2",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "075e9cb040c9d4ed4d51461c2fc092e59dba6b27b649bd9dba25d9342952a19d",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-136-russias-new-heroes-are-those-who-simply-say-things-as-they-are.html": {
-    "digest": "b58d677160ec42de8412cb7dc696e59b7176e9a75cc48de2a82986059273c1db",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "4a96f3b4ca4c5fa6e0f9021999598c7fc1167ac643ecb2f2f45d840080c6c421",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-137-why-russian-journalists-find-refuge-in-propaganda-outlets.html": {
-    "digest": "098ce3743d6bf2ed57ebc107bf4f8e970916f3c4df9bc4d438d8248b1e071793",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "3abdce25151db82968c153a50d484042f37e8c16483bb69125622f95d167c301",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-138-web-of-control-the-future-of-the-russian-internet.html": {
-    "digest": "ff8d7b6a5675491f08e24124240cf1321dc9918d3f0f4d1765c06e14a6ed023f",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "dba896d79ad4b20d059912fe2d6a3cda34b41334a6c552f647c46e55cefd8954",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-139-russia-s-new-decembrists.html": {
-    "digest": "34413795eaae55dd6401d7e42fffa3225759532c68deab9860434279ab388ca1",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "936a29e7987b60aea2e678e67b0b36237f17c9aed010ad4b91bf74bfd589919b",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-140-from-kremlin-web-brigades-to-russian-troll-factories.html": {
-    "digest": "04a034fdc8dc05e75e252b233e2da381eab8efe692d112b18e5b0cd9550c9206",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "c151e04e74a0c4407f1d8d34aa22e0d4e2caa37fb14004d4364425d9dddae697",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-141-do-revolutions-grow-out-of-social-media.html": {
-    "digest": "2e3b2e1139d786ae5bd55348331a378954a02c7c5a1e90c16b0a7a307682ebcc",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "3eb2c35915f69c0e6931a9f4cc7478fc37ca3d28bb240f91e95496c85869b98e",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-142-what-sparked-moldovas-second-maidan.html": {
-    "digest": "37e1506afcd6d9c8f3eae6cb9293d8713c017e9ec8ea03d48cfd5d5d1f43724c",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "8d79c3fa4c36c4b98bcc391b3f48e214a8a7065bbb830cf0a98f6af52d4bc944",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-143-private-authoritarianism-how-facebook-and-google-threaten-democracy.html": {
-    "digest": "30feb03c894f7d95dcd910123e48d6b4ce08e3ed0724fde94401a6d59d9b48e8",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "e1724d78700e882b0bf80c29f176c8b45d67b72ce82bad211cf37525a795a431",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-145-dekoder-on-sputnik-v-approval-and-russian-vaccine-messaging.html": {
-    "digest": "9743144f5e5d0489921547f8b30cc2c683a95261ee0a95f338193ac2df90f96d",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "1a95a6deaf7e4567f1eae9c6f3d3ba1451b86cc977bdc2e1c84f56c04223216f",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-146-wikipedia-war-coverage-overview-references-klishin-claims.html": {
-    "digest": "8b11b9b3f04532a5c5b87b471c38d769aed0d6b91f4695c40954919b353ae1dc",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "2d2fae444c69be2010a03c31b2fd32a2ff6a6ffcf00e9de56d7c916fb31d10dc",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-147-lse-analysis-on-protest-mobilization-references-feb26org-coordination.html": {
-    "digest": "4c8901d5f3981b1b347b9d7e479c1fcaf789f3ef6170889151bdb64dae6515c8",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "f408aff8dffcae984fce376cc172e817b02e198c816262c811f61259c7f3c72a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-148-freedom-on-the-net-2016-records-pressure-linked-to-klishin-and-peers.html": {
-    "digest": "5aee6286cc6942a522d504e4788905f34621188298104b94649e65ad4d7080d0",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "64281a7776d531d4e408566a4498e855136379df8eca10d39f1fb49883ca1425",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-149-rand-report-rr295-on-social-media-and-political-mobilization.html": {
-    "digest": "6f8ac25537243dd17f1081262b514c12deea855c6ae33e32d9fde02028e3e5e2",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "91a9660696206e6cd2626ba56888d11f6e735333edd36499193903a5104e6781",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-151-jsis-profile-digital-patriotism-and-nationalist-agenda-in-russian-media.html": {
-    "digest": "32d732d0a0e69594a296ddb87a30038b534a2392a23356222e853756ee279132",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "3018098ee9a18ed76bde6b20316cf24695dd5dd51e56f770e6d75c6aed069a6e",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-152-gazeta-ru-papa-johns.html": {
-    "digest": "c4e9002b3404d66bd84b23c9a0999206ac24181d227bcdf9808984666ac25430",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "7bb63fd2d50d353aa70f8d98c11ea8bc23241134048095566d363361419f26e2",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-153-screening-rape-indias-debate.html": {
-    "digest": "e5f3b69db0f9dd0aa9fc0e0190cfcd1eb90af4f6a1f791d033923dea15981262",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "d129c0289683954b1ce334bcc333898c310713f3e3e02a6762da6dd5f32867be",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-154-ai-propaganda-russia-western-ai-systems.html": {
-    "digest": "3c24229729804dc91eea9cbdc31e990e6d008ff1abd65059c75226745441b2c1",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "f2533322a1d902c643e16a8df1b4423a65b5ada4dea1ccf41798c8dbd9736f64",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-155-vanishing-archives-russias-alternative-futures.html": {
-    "digest": "d4e0f96aa10362f26d019246f9aedf08e8e820f5f2f75afcbb06e68779f3d18d",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "2020fdf876665fe89eadc42d7308d28f2583691426dacb4454f85277c4b57fd5",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-156-bots-without-borders.html": {
-    "digest": "7b509c2dd0efff6c627114633374b35f1c1e443e392493b3356ea602de65ef0a",
-    "modified": "2026-12-12T21:28:01.000Z"
+    "digest": "d1e1414fd6f42547db9a3041359c4987bddb884e673d77a1e22952b85ec7ed23",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/en-157-the-firewall-of-the-russian-popular-mind.html": {
-    "digest": "6422f9f05942d155b0bd8248a208eb229c62e472e4d901e130246ee5935b5640",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "ee7023c01afd0d3a3782be4675651b085d7f27160c21774a7d507b99791cd336",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-119-the-atlantic-cita-a-klishin-sobre-la-maquinaria-mediatica-de-putin.html": {
-    "digest": "99f57a1c392b4bc235475f6578a136489d0a1dc46d41676129d6790814b3b50a",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "4e551504e8ac6dd439c8c6683400dfff9b6be8be77f0c1dc75aebb1e3f4030c4",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-120-bloomberg-cita-a-klishin-sobre-la-desaceleracion-de-twitter-en-rusia.html": {
-    "digest": "0d37e0ebe7920b5b5bc2b3fe04883f728d04d567e295a4adc9bcaf477a05923f",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "87a91c3985a3cc9f3a5306e01a4680f3f43c5683e7791a0e73e1f113f27528d3",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-145-dekoder-sobre-sputnik-v-la-ue-y-la-narrativa-rusa-de-vacunacion.html": {
-    "digest": "68d27080580beace9b7f5f50932bc21afe9f895630e4dca34209628dc9cd8f3e",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "16aea5fce45f664a4134e179ec7f5caf4e9c4672916c775928d2bf3b4e4a88bd",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-146-el-resumen-de-wikipedia-sobre-cobertura-de-guerra-cita-afirmaciones-vinc.html": {
-    "digest": "971bd0f2cf407cdb151b181b3564f03569fb5bdc20215f513bda075baceeaae8",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "36cffea1942164320c3d40fdc2259ac6a231d2867a3383e6abe0c0b08a0a5757",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-147-analisis-de-lse-sobre-movilizacion-de-protestas-cita-coordinacion-de-feb.html": {
-    "digest": "c671008e269dd561bd839d01b5a3248e1f8e3f51276ca532985b59fd0f2b840b",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "92b209c8284da2c647fc88fbb37cc0871c5fc328f94d6f2311552282cc7d12f9",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-148-freedom-on-the-net-2016-registra-presion-digital-vinculada-a-klishin-y-s.html": {
-    "digest": "a6c0f9339e5850ff3067999d7c590dd96cb3d68ff5541042e6f95d0160ec12e4",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "e53178fb12e882c84067ccdb3b84893074c5e0536689d58fd51a907e83420dff",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-149-informe-rand-rr295-sobre-redes-sociales-y-movilizacion-politica.html": {
-    "digest": "2692f9c865fb86403efb3435b8297101fe7f7321e5e4a11bc5dd9df2b2229478",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "54dcf9ffb37c3768487afe2202310f99fe8d9e771e534a12a8c54c0f25af9b2e",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-151-perfil-jsis-patriotismo-digital-y-agenda-nacionalista-en-medios-rusos.html": {
-    "digest": "b7f84417e5eaf37a681a1c3a506fd9e6b4c866709ce94d6a300e49dbed71ce4e",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "399407a3342e9d22795c054b1d1e3ef5d5fd86158b468738d5793e5e8923e022",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-152-gazeta-ru-papa-johns.html": {
-    "digest": "0edbdf4b8231caebbb185e691223d3f150d3f7781071d3dbd4c49cc74cfa70a8",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "4384d74f627cdd8e00361e47168b84e0e8d18ced54f1f06cb88f99f820a1319d",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/es-153-screening-rape-indias-debate.html": {
-    "digest": "71796e1e6d5d1be254f782a5e03c718658bf98fe3b388ea0f8bf77c40dda6faa",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "473e9556a5ad60c16e4d1430bdab15bf343b0a8bb19531b3b6e04af449acb379",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-119-the-atlantic-cite-klishin-sur-la-machine-mediatique-de-poutine.html": {
-    "digest": "7839e219618a7b94091596af058f88f33f3ee96b04550aaf92daefc249af4ef5",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "5ea697304e3a3c49bdad46bd9b7ea0b80b54b7b2a437906ab35eb5a45579edaf",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-120-bloomberg-cite-klishin-sur-le-ralentissement-de-twitter-en-russie.html": {
-    "digest": "a49416de64a3c35878ed9f3f52c4a7e8cf242df49650146416e02938d4761ce3",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "de9abc1c3ba60ec4ea8029cbd64e219531e031210ebebe77a34b708c65dacb8b",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-145-dekoder-sur-sputnik-v-l-ue-et-la-communication-vaccinale-russe.html": {
-    "digest": "4755d68db88098eb645d0a278f51e93c46fdb92b3b214b30b52207aded526dbe",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "af86825278e7b1bc1c9d344d85ed2b6d423c40fca9d34b14fd60857284860cdf",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-146-l-article-wikipedia-sur-la-guerre-mediatique-cite-des-assertions-liees-a.html": {
-    "digest": "d266b971354b86bb27f594685e53eb86eac8c2910d87f95b128b03e503e0585d",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "13a9988df5cbe4bdc7d877e489830855a75aedb83263b0c77e4ad2ef5776b91c",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-147-une-analyse-lse-sur-la-mobilisation-protestataire-cite-la-coordination-f.html": {
-    "digest": "0fdf29fa5929a943adce1ed83b78db89cc368b13e2da2f01d53f455ec2f91985",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "3461ea583738021dcf7c8743c66fef9dd0c63da7e37ba1f2fc73a0ad2aadfaa7",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-148-freedom-on-the-net-2016-documente-des-pressions-liees-a-klishin-et-ses-p.html": {
-    "digest": "7bfb173b3ee1babc96d411c6a91776d78d809579b0ce9ed8a72936f09c3fdb58",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "9771a486535570dae848188237eb47b53d2a2bab30de0e596281ed1b3c41595a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-149-rapport-rand-rr295-sur-les-reseaux-sociaux-et-la-mobilisation-politique.html": {
-    "digest": "653d678ff0ef018b5e840a9f9cc9e89b1cbda1ee83f3231d118311719be20c81",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "2c297785e1a6cac2fa2a897079bdc0145ef9b9dd27c5c6d2f3471d77a0663e2a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-151-profil-jsis-patriotisme-numerique-et-agenda-nationaliste-dans-les-medias.html": {
-    "digest": "b32165151c898b2f8738445d649c183258fec829f4fbc792f4e04c280f4b86cf",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "99b7f42998845ed2d7234538ea61a86707fd1e42502ba41125bc6788430473bd",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-152-gazeta-ru-papa-johns.html": {
-    "digest": "92eee29eb81f6b3342cf355a8173ba5f2a6deb316adff10fbf802d4ebea3d89f",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "029f3a45c8f3d4dbe2023dd26553eab752cc9491955c40958747360bf2f9fcc7",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/fr-153-screening-rape-indias-debate.html": {
-    "digest": "360eec3e2062ba129b90317033c5365b483a4a0d453bd3c516e88d65bc7080f2",
-    "modified": "2026-12-12T20:45:53.000Z"
+    "digest": "af2b0a7ec57650458540c095ea3bb5e3f8cbc369178433d4273df54bb53188da",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "posts/index.html": {
     "digest": "053a773667537b0b4c9b7be0d26e0f44b5681938fbf7bc1469cc39fe03d1b8b5",
     "modified": "2026-12-13T15:04:21.000Z"
   },
   "projects/ar/index.html": {
-    "digest": "b2900123ad31866b6689bf923aaa7070ca38b10f17335e76e5d64d22b109120d",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "1da9a970f4f1f3476a74724ddebe233695606ae032172a285ab65f96b26cc409",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/de/index.html": {
-    "digest": "9db718dbdb11fec18a7383d8027fe4c04432a47e211f50a972b7ad2ba330d591",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "a3f5ed3316123d2e7ff42c180f443a425ef4fa53ad54ffc236ac5b8df6dbf104",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/es/index.html": {
-    "digest": "d450a77a2f5e99cdb8f4eccf91b0e7daafecc2eb679fbfc1363247bad4a92053",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "0be3c589cdc74e46ea2b97349e0d537cbb7ed0b5c39b8688c01c78b1e0b41e84",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/fi/index.html": {
-    "digest": "1ffd8fcd5d34559a9cbfb5de7e47fa8e81d47fd0e8b3c4a33873a9ecf3e3a717",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "84043fc74a180299db5994183e2140a962e104a5a1a5a81fc22246054626b23a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/fr/index.html": {
-    "digest": "abfb87a77b51f7ebeac14a637ecb3ef344f0fccd792438cf25ea9748e529a959",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "46353b6abc45cdf9cf6417f111e5d7159b441157c0b9cbe65853007dd1c653ad",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/index.html": {
-    "digest": "88c0b0eafce66f13277aabfdb384c0157d88645556202ff08305d5fd25a9fba7",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "5215205f3ddf216a4c976cf5b94a56706fd8dd9a52ef9984ce2fa39747a39a8a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/it/index.html": {
-    "digest": "abc1c1898a17d8ff270e24839e09929ccaa34b2e5ec39bc63a0d2ad6fb44d099",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "821db39d1ad822a938177b78945c2e88202351ae22f2ecf10cbca632a7c70042",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/ja/index.html": {
-    "digest": "1dc6f94c2c5c2297cca9a87b20579d8924890e6424cd9ec0ac2a558de63e6635",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "6593c7b6bcf00b386b62e4da767c6f2898534d8438f813b3193972fdf327da9a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/ko/index.html": {
-    "digest": "72b1526ff408d937eab46b67a9f36fc9af8e6b31d3772ed11cbc308228cb9554",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "fa9e3a6863f21159ee37233eba3d8d0a86579084437823d785a91ac4acf03ec0",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/lt/index.html": {
-    "digest": "1ca3c0e1c22b73165b8109b5c2813d44031380f37dceedbf13940cf5cea464e9",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "638783412eab37e7d9c08d314247e78c40c9bdaab64f8660ea703b0f0b33ec84",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/nl/index.html": {
-    "digest": "8226ef59756a9adb4077255eb67d3791315d2f22bf7586bd172b561aed2b2b93",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "e0595f49b4094ae46c4ecb7b208f5d58e02d9786ca8661151ac502a619f79167",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/pl/index.html": {
-    "digest": "ac56a47167d263766ac052a5dd210d0f0d7abb8ba1683f3f999166ae8b98dae2",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "83009a00a1e5ad9a9f02ed3c51d335715a2386c8c47696eba85c7930fd909d0f",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/pt/index.html": {
-    "digest": "efdd5fa6cdf22987629bdf21546b5fb8c53b7e23cf96cbef10481b28a2df7a23",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "25de558b285a23275ed6d659ddf0c9563ff2e66b0672e853db22209936ec8452",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/ru/index.html": {
-    "digest": "df0417c0c7e18f3ca70e3ece5eae73ef57ec33904d53738b970ad1b8d52fee0f",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "f48125dd41478250729cff8f5ca0f507762e2dbcc98961ea949c76354e108426",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/sv/index.html": {
-    "digest": "c4c513c5047f8832cfdc6f4468ff69ab539bcbe19cc027735369dd8a1ae3522b",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "a8bd6e36532cc9502878085de9b7d155e6f927344cfb105290e38134d38543a7",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/uk/index.html": {
-    "digest": "3866e045deedc57e66b084e57a2303e5a447ba34b90cf8c614587365fc839658",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "1d37874acfa6ead0c9f3bc55d5a9516c210988fe0b65820ae54bf4ad6b7eb315",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "projects/zh/index.html": {
-    "digest": "895f1cb89eccd66c7a3ef639835e1fd4ade4384338b0061d1b914dbf3293ef50",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "81ff4e2cc975de0278e10f60843e53f79403eca43a8163968cc13db9774997e2",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "pt/index.html": {
-    "digest": "6f8f6be1e9e35f3571df008297cbf9c54f22e9eee52c9ef0b6915496990fbd60",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "28813f74810ab7d3a59a530752694585c8ba1ef5670a70ff236ae570eda1284a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "research/ar/index.html": {
-    "digest": "3acb39b6bd99f83de64c21a66ddca7b71e94d59e1e99f341801a189fc896beb9",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "df72191ac5aa0f5a802da78be9ca17440142dcc40cf6a1f617bfdeaea00e4caf",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/de/index.html": {
-    "digest": "9e8558bad432f6dc9cd2e02827c8d083031a0c4927e0591272b27655ccc8a049",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "06812a1096bb202dffcc425a433a8e6b4f36c534c2940e545fd0190d58d2d479",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/es/index.html": {
-    "digest": "15677f52e0bedf64c65a2885d8c4c3f6d6a26131642bc515900fabc96c0e2ca1",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "b3bb15fe582cb0c8144ebed39c47625cd58b24dcdf95ca32bc26cff13035c524",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/fi/index.html": {
-    "digest": "7aa17c83b94e9f4eb32d20ae28346c5bd5e620bcac5fe2729c20bbd20952ce4c",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "e0c3de3e810a654436882fac85b5369fdf9846d1c85a251e2be66f079165308c",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/fr/index.html": {
-    "digest": "381288fc3de698cc7f46b3665a1bbae5d7b35c90c4fd93215a3919acf6126fb0",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "aa1c4e576d7616fbaf0776e07a998d880acdb978584aa42b4ff75df6b5424016",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/index.html": {
-    "digest": "34013380d23be689a2863ae4562af525f35fbb078521197d5c1c15df89088d38",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "5bc54ea90a75336223058794433153a974332022709952f9e0e094fb19c9d68c",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "research/it/index.html": {
-    "digest": "5e17d39401fba908852561e7ae24daa85b2d387de469726659a4b0bb245d244b",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "31cde29ea4e00920f87ff334ee9416bb89f04bf43ebce5b7d6aa9edbc45bab83",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/ja/index.html": {
-    "digest": "f2f8ef1311c6ee6f4a25c4d08e83b74c5089a8358fad640cced071160788aa49",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "868880f0bd6121fb89a3aaad91e49d9444686ca596d600c342d5909d998c11a5",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/ko/index.html": {
-    "digest": "3aa222428fd44cbfe00184fe33b8631e80074a0155efdd0ed3908b0d834c7e31",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "9acd59f9573278c31cd3e626c593de4fec72060f45b44ec029d29f7bd50fc09e",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/lt/index.html": {
-    "digest": "e26e3a2bb1d5c19f7c3c8a7d0619954415e3d5da6c977021fb32bbb21cb22492",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "d3aa63257be0c3ab9a15607407cee1b044ba0189172d43eebe96e31666aee62f",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/nl/index.html": {
-    "digest": "ff899a7652d5be72e8441c5bcee4a9a379a66b763430d51d82b9fdb8a285da83",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "1d6290f39aafa346a27bbfe2c03ac2e4ff8315b52eea88cc19a6803337c1a7b9",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/pl/index.html": {
-    "digest": "fcdd82946522489cd784aebb00eb52c7abf62d351014405128846a18a65556b0",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "a0c95b666d6030c5ee6280c2717e821f1cadc5efc419113598b884cec6020ee9",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/pt/index.html": {
-    "digest": "3ed5b908e36eea2761061abb7f1c48e1afdcdc6c54889966d57a6ef935b34dbf",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "1e6f29bb71bfb4daa5cbb7bc72c88a346c1caa60c3a9450ecba0665abeb488c3",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/ru/index.html": {
-    "digest": "1e7aa870c3b31e09f970c526b2f57164cbd166237c02fb523e8977375aebcda3",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "fd2a900083d6af4413d4bd8350affe74e0beec78bf0ae2d57adad90c9c12ad19",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/sv/index.html": {
-    "digest": "c13f15dd2896c183370ee4a4aea7e449394081017fb4585d01529688910a3748",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "560cddd2dc0008ccbf2f30f4d2068fe4753288f3b24276eeb69a8575255220b9",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/uk/index.html": {
-    "digest": "4117da5919939486555a0b5df2b6042138a0e3ef5f900aec1c992afad084e7f6",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "12f52141fb758ef226a623382890fd288e8bb4a2ac2afc07de27e6d44e25a3b5",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "research/zh/index.html": {
-    "digest": "90a841e2276b7e94427a6399c96d2956ebd56ed91f6be2947b81a760f3c5469a",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "9c129a13fb95e38804baa1cd6329e3148cd315358027ab5b04f8aa9266a02df5",
+    "modified": "2026-12-15T17:40:38.499Z"
   },
   "ru/index.html": {
-    "digest": "1ee6ea60ff8dc54f87afb54d5564ef76f27d269bdaeece5fa5f5d11f39aad219",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "db1c0502d5e2a800a30d39afe63ec6bba53b1cd559a411fe73a00167dad765ee",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "russian-digital-propaganda/index.html": {
     "digest": "8cad1f8f7d2856fc47b93a3b8d679507fc9efb07a8df4234ec7676e7db7eb2bd",
@@ -864,72 +864,72 @@
     "modified": "2026-12-13T15:04:21.000Z"
   },
   "speaking/ar/index.html": {
-    "digest": "2635d54dc4291c69e71d938d3f9a928430ec5b25d1600c7b25b6f62ef3b5c27f",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "24befa35bb366f8a86501d2a18dc69b0403724efbad2663553b79936d7547e37",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/de/index.html": {
-    "digest": "523d93703bfb6e72e8f104c2134040e1b1b42c7e2e387db30bc2b1cb4bcbef47",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "dd8b9cc4396fb7359b3f4415b61bf712166781852099e1e725a2c6982b4b5edd",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/es/index.html": {
-    "digest": "71aba809141b6c7df1aff735e5fc6e78c35348286194ce17390bb2e7f1fa08f0",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "bc165e445d5fac6c02da92cab43d719771a4967a68cae69f69ec1d0c3aacc0e3",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/fi/index.html": {
-    "digest": "b291d1703e99b416f07d9d031b8956df8e2ea26cc50f9c6a5e51624cfe0c2cac",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "254a8c6818bd5f48c3d3ef76bba34611bf3f3cac15adaccfd5485bb160356866",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/fr/index.html": {
-    "digest": "8c3263dde6eac950bb957ee5cc62fedafbbdabe23ba63b4ad12971866f187d5b",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "4b99e6421d60b5f29f02d08beb132a92d07539ca62fe04cb4ea4f84831435587",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/index.html": {
-    "digest": "12c812b3f9694847bbc2db6e50142ec50410c4c85f0ac80b831c143ab26055cf",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "67b989daf2bd5b6d4552852c8dd98fdaace02824e6e248d6c8264ccd577d4385",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/it/index.html": {
-    "digest": "7863b4b5b91890895366f2cd346fed69cbfb25ba6d55b4760157848d751c1069",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "0683a3d28f1760cd8165ab1e89b607b807d7f97b1f1875d96582e3a408ada7d7",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/ja/index.html": {
-    "digest": "126b1916471d30f9fc3b3bc71f75781c5844a11562a64b01acb87821459ff0be",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "c9c9b52ec2a9305c19a4104034748b36553ef58bfd1af52a67013da467aa5da4",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/ko/index.html": {
-    "digest": "c393f610ea52ed3c6282989f02b46e75b1a06698e5438593d953803194846017",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "d4b03cc510117d7fb1c023a9a352a9248dbc04ece39653aba3337abe2f9abed9",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/lt/index.html": {
-    "digest": "8058a9de705d5149fcc4f6cd69ad16ca3ed581ef434fccace4892bb3955d2f15",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "70262eff0949774f2f3fb7c33c5c062bef9a710b04e6eb263ce46a33a59738d4",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/nl/index.html": {
-    "digest": "9ccc88885a2ba7f1a61a80c6e61f0c015b3ba4b1bd39452bc1e2a270a091e547",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "8a3ff8b839958a64cdc7b328d640b618a599445791cf0a12475659b3c7e05815",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/pl/index.html": {
-    "digest": "69629aea45a1381552a42828ec40c43ec88b98632fc38b3cdbd29113b957edc5",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "d766e28954f766c407e13a6698198e521e4507a0c3471baa5c17d8980806d174",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/pt/index.html": {
-    "digest": "9d3a002cb30cfd5da4db49e3cf78fc29e5a30e8c3b0619a361aa70c7628443db",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "a1e468bbd3f0ef9d5a6c52a64a8c31b748f572630e4fb35367e78c15589a419a",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/ru/index.html": {
-    "digest": "63c5cf1a16a094ce0d573dc482f9de6cd49fdf31634a1cabab02cd6be13a0437",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "0615127b662d96355bbadf61227f1238a833a7629209ce0364bcca630d2fe805",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/sv/index.html": {
-    "digest": "10cceac21adf2a410c1357368f7b82e1994423493a532665f0b46c34335bd84c",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "d7a0abf9f4e02712ff687e9e26e49eb8a1128e2f10711588eda274b464b99eff",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/uk/index.html": {
-    "digest": "200a119b860aa3c76972bd511ebe4c1bdac9e7826b08718597f68b7d577e4c19",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "738cb27febcef1d39a4d9e394ed7b7e28f29279bd60e4fb5e716f79ffb061249",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "speaking/zh/index.html": {
-    "digest": "caf1f4b7a91df50da6419d30f3c78db31b902169924912b0a65a6be4c1561156",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "a5fe31d6fb42a6725eb4761fc8598cdaa6e9fb5cf630efb82a46c4f12d3ffe34",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "statement/index.html": {
     "digest": "b5dc8ee77b203597f794835551ae5af67da5b231e18424afa417eb8d7be65e69",
@@ -944,15 +944,15 @@
     "modified": "2026-12-13T10:49:14.000Z"
   },
   "sv/index.html": {
-    "digest": "f2caadf5ea6369db010c1e784266fe63dd12f920371b28c8c256e60fa10b6ca0",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "405536de5ba6f89e23e4e063cd9dfdee8d795abb1127d6cb04213b5799a56429",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "uk/index.html": {
-    "digest": "1d043b4e461eb3d45824faac51674b267d6bd6228f79666a999505428cdcc91e",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "b9b7e60828b1c7b41f64038ab3cca48f8f515545c55fe47d750afbf6a0376910",
+    "modified": "2026-12-15T17:23:42.085Z"
   },
   "zh/index.html": {
-    "digest": "07a44fe39b19f65ac86b65d4c424b5484e57f31b739440d260287c145282bac7",
-    "modified": "2026-12-13T15:04:21.000Z"
+    "digest": "e08716b7ab809769d7de8628862fca7b31a5fe651354dcd2576d1bbd0649846b",
+    "modified": "2026-12-15T17:23:42.085Z"
   }
 }

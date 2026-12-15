@@ -52,6 +52,9 @@ jobs:
           GPTBOT_DISALLOW_PATHS: ${{ vars.GPTBOT_DISALLOW_PATHS }}
         run: node reputation-case/site/tools/build-indexable-assets.mjs
 
+      - name: Test discovery and page revisions
+        run: node --test reputation-case/site/tools/*.test.mjs
+
       - name: QA generated SEO assets (canonical/hreflang/index policy)
         env:
           BUILD_ENV: production
@@ -78,6 +81,7 @@ jobs:
 
           git diff --exit-code -- \
             reputation-case/site/posts \
+            reputation-case/site/tools/page-revisions.json \
             reputation-case/site/sitemap.xml \
             reputation-case/site/sitemap-core.xml \
             reputation-case/site/sitemap-en.xml \
@@ -93,21 +97,13 @@ jobs:
             reputation-case/site/data/search-index-es.json
 
       - name: Build production Pages artifact
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: |
           node reputation-case/site/tools/build-production-dist.mjs \
             --out-dir reputation-case/dist \
             --domain '${{ env.PAGES_DOMAIN }}' \
             --manifest /tmp/production-publish-manifest.json
-
-      - name: Write IndexNow key file (optional)
-        env:
-          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
-        run: |
-          if [ -z "${INDEXNOW_KEY:-}" ]; then
-            echo "INDEXNOW_KEY is empty; skipping key file."
-            exit 0
-          fi
-          printf '%s\n' "$INDEXNOW_KEY" > "reputation-case/dist/${INDEXNOW_KEY}.txt"
 
       - name: Upload QA and publish diagnostics
         if: always()
@@ -157,77 +153,36 @@ jobs:
   notify-indexnow:
     needs: [deploy, verify-live-crawler-access]
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
         with:
-          fetch-depth: 2
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
 
-      - name: Submit changed URLs to IndexNow
+      - name: Find the previous successful release (also for manual retries)
+        id: baseline
         env:
-          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if [ -z "${INDEXNOW_KEY:-}" ]; then
-            echo "::notice::IndexNow skipped: INDEXNOW_KEY is not configured."
-            echo "IndexNow: skipped (no key configured)." >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          if printf '%s' '${{ env.PAGES_DOMAIN }}' | grep -E -q '<MY_DOMAIN>|\\.example$'; then
-            echo 'PAGES_DOMAIN is placeholder domain; skipping IndexNow submission.'
-            exit 0
-          fi
-          DOMAIN="https://${{ env.PAGES_DOMAIN }}"
+          base="$(gh run list --workflow deploy-pages.yml --branch main --status success --limit 1 --json headSha --jq '.[0].headSha // empty')"
+          [[ "$base" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$base" HEAD
+          echo "sha=$base" >> "$GITHUB_OUTPUT"
 
-          printf '%s\n' \
-            "$DOMAIN/" \
-            "$DOMAIN/sitemap.xml" \
-            "$DOMAIN/sitemap-core.xml" \
-            "$DOMAIN/sitemap-en.xml" \
-            "$DOMAIN/sitemap-fr.xml" \
-            "$DOMAIN/sitemap-de.xml" \
-            "$DOMAIN/sitemap-es.xml" > urls.txt
-
-          if [ "${{ github.event_name }}" = "push" ]; then
-            BEFORE='${{ github.event.before }}'
-            AFTER='${{ github.sha }}'
-            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
-              BEFORE="$(git rev-list --max-parents=0 "$AFTER")"
-            fi
-
-            if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
-              git fetch --no-tags --depth=1 origin "$BEFORE"
-            fi
-            git diff --name-only --no-renames "$BEFORE" "$AFTER" \
-              | awk '/^reputation-case\/site\/.*\.(html|xml)$/ {print}' \
-              | while read -r file; do
-                  rel="${file#reputation-case/site/}"
-                  case "$rel" in
-                    index.html|*/index.html) rel="${rel%index.html}" ;;
-                    404.html) continue ;;
-                  esac
-                  printf '%s/%s\n' "$DOMAIN" "$rel"
-                done >> urls.txt
-          fi
-
-          sort -u urls.txt -o urls.txt
-
-          if [ ! -s urls.txt ]; then
-            printf '%s\n' "$DOMAIN/" > urls.txt
-            printf '%s\n' "$DOMAIN/sitemap.xml" >> urls.txt
-          fi
-
-          jq -Rn --arg host '${{ env.PAGES_DOMAIN }}' --arg key "$INDEXNOW_KEY" \
-            '{
-              host: $host,
-              key: $key,
-              keyLocation: ("https://" + $host + "/" + $key + ".txt"),
-              urlList: [inputs]
-            }' urls.txt > indexnow.json
-
-          curl -fsS 'https://api.indexnow.org/indexnow' \
-            -H 'Content-Type: application/json; charset=utf-8' \
-            --data @indexnow.json
+      - name: Verify the deployed proof and notify IndexNow
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          BASE_SHA: ${{ steps.baseline.outputs.sha }}
+        run: |
+          set -euo pipefail
+          node reputation-case/site/tools/indexnow.mjs "$BASE_SHA" --submit | tee -a "$GITHUB_STEP_SUMMARY"
 
   ping-sitemaps:
     needs: [deploy, verify-live-crawler-access]

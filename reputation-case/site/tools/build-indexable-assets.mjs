@@ -1,8 +1,8 @@
 import fs from "node:fs/promises";
 import { EDITORIAL_TOPICS, TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
-import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { PROFESSIONAL_PAGES, PROJECT_SOURCES, SCHOOL_ACCOUNT } from "./professional-pages.mjs";
 import { SITE_CLUSTERS, LOCAL_PAGES, PRIMARY_LANGUAGES, LANGUAGE_NAMES, SITE_LANGUAGES, sectionUrl } from "./site-languages.mjs";
-import { renderLocalPage, localCopy } from "./localized-pages.mjs";
+import { renderLocalPage, localCopy, proofGroups } from "./localized-pages.mjs";
 import crypto from "node:crypto";
 import path from "node:path";
 import { PERSON_ALT_NAMES, PERSON_LOCALES } from "./person-locales.mjs";
@@ -199,12 +199,14 @@ const PERSON_SAME_AS = [
   "https://www.wikidata.org/wiki/Q21640264",
   "https://www.linkedin.com/in/ilia-klishin-20282a1b/",
   "https://x.com/Vorewig",
-  "https://www.instagram.com/vorewig",
+  "https://www.instagram.com/vorewig/",
   "https://www.facebook.com/ilya.klishin",
   "https://t.me/vorewig",
   "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B8%D1%88%D0%B8%D0%BD,_%D0%98%D0%BB%D1%8C%D1%8F_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87",
   "https://carnegieendowment.org/russia-eurasia/people/ilya-klishin",
   "https://cepa.org/author/ilia-klishin/",
+  "https://globalvoices.org/author/ilya-klishin/",
+  "https://muckrack.com/ilya-klishin",
   "https://www.themoscowtimes.com/authors/ilya-klishin",
   "https://www.vedomosti.ru/authors/ilya-klishin",
   "https://theins.press/en/opinions/ilya-klishin",
@@ -2261,6 +2263,7 @@ const buildCoreEntities = (lang = "en") => {
     "@id": PERSON_ID,
     name: PERSON_NAME,
     alternateName: PERSON_ALT_NAMES,
+    identifier: { "@type": "PropertyValue", propertyID: "Wikidata", value: "Q21640264" },
     url: canonicalUrl("index.html"),
     image: {
       "@type": "ImageObject",
@@ -4754,9 +4757,59 @@ const professionalCitations = (entries) => {
     };
     addEdition(original, item.sourceTitle || resolveDisplayTitle(item), item.sourcePublishedAt || item.date, item.sourceLanguage);
     const edition = item.translation;
-    if (edition) addEdition(publicSourceUrl(edition.url), edition.title, edition.date, edition.language);
+    if (edition) {
+      const url = publicSourceUrl(edition.url);
+      addEdition(url, edition.title, edition.date, edition.language);
+      if (!works.has(original) || !works.has(url) || original === url) throw new Error("Invalid edition: " + item.id);
+      const ref = ({ "@id": id, name, inLanguage, datePublished }) =>
+        ({ "@type": "Article", "@id": id, url: id, name, inLanguage, datePublished });
+      works.get(url).translationOfWork = ref(works.get(original));
+      works.get(original).workTranslation = ref(works.get(url));
+    }
   }
   return works;
+};
+
+const evidenceFor = (href, works) => {
+  if (works.has(href)) return works.get(href);
+  if (href === SCHOOL_ACCOUNT) {
+    return { "@type": "SocialMediaPosting", "@id": href, url: href, author: { "@id": PERSON_ID } };
+  }
+  const name = PROJECT_SOURCES.get(href);
+  if (name) return { "@type": "CreativeWork", "@id": href, url: href, publisher: { "@type": "Organization", name } };
+};
+
+const homepageCitations = (html, works) => [
+  ...proofGroups.writing.map(([, , , href]) => {
+    if (!works.has(href) || !html.includes('href="' + href + '"')) throw new Error("Missing byline: " + href);
+    return works.get(href);
+  }),
+  ...proofGroups.references.map(([, name, , href]) => {
+    if (!html.includes('href="' + href + '"')) throw new Error("Missing reference: " + href);
+    return {
+      "@type": "Article", "@id": href, url: href, mentions: { "@id": PERSON_ID },
+      publisher: { "@type": "Organization", "@id": buildSourceEntityId(name, href), name },
+    };
+  }),
+];
+
+// These are mentions in the public biography, not affiliations or endorsements.
+// The separate consulting example deliberately does not identify a client.
+const profileEvidence = (html, lang, works) => {
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || "";
+  const urls = new Set([...main.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1]));
+  const citation = [...urls].map(href => evidenceFor(href, works)).filter(Boolean);
+  const consulting = baseUrl + sectionUrl("consulting", lang);
+  const mentions = [
+    { "@id": "https://kf.agency/" },
+    { "@type": "Organization", name: "Greenpeace Russia" },
+    { "@type": "CollegeOrUniversity", name: "Stockholm School of Economics" },
+  ];
+  if (urls.has(sectionUrl("consulting", lang) + "#project-review")) {
+    mentions.push({ "@type": "Service", "@id": consulting + "#service-project-review",
+      url: consulting + "#project-review", provider: { "@id": PERSON_ID } });
+  }
+  return { mentions, ...(citation.length ? { citation } : {}) };
 };
 
 const professionalParts = (page, canonical, works, affiliations) =>
@@ -4764,8 +4817,12 @@ const professionalParts = (page, canonical, works, affiliations) =>
     const url = canonical + "#" + id;
     const part = { "@type": "WebPageElement", "@id": url, url, name: heading };
     if (service) {
+      const projects = links.filter(([, href]) => href.startsWith("/projects/") && href.includes("#"))
+        .map(([, href]) => ({ "@type": "WebPageElement", "@id": baseUrl + href, url: baseUrl + href }));
       part.mainEntity = {
-        "@type": "Service", serviceType: service, name: heading, url, provider: { "@id": PERSON_ID },
+        "@type": "Service", "@id": canonical + "#service-" + id, serviceType: service,
+        name: service, url, provider: { "@id": PERSON_ID },
+        ...(projects.length ? { subjectOf: projects } : {}),
       };
     }
     if (organisations.length) {
@@ -4774,7 +4831,7 @@ const professionalParts = (page, canonical, works, affiliations) =>
         return org ? { "@id": org["@id"] } : { "@type": "Organization", name };
       });
     }
-    const citations = links.map(([, href]) => works.get(href)).filter(Boolean);
+    const citations = links.map(([, href]) => evidenceFor(href, works)).filter(Boolean);
     if (citations.length) part.citation = citations;
     return part;
   });
@@ -4830,7 +4887,8 @@ const applyStaticEntityLayer = async (entries, localPages) => {
     };
 
     const professional = local?.practice || PROFESSIONAL_PAGES.get(relativePath);
-    if (professional || pageType === "ProfilePage") {
+    const home = canonical === homeUrl;
+    if (home || professional || pageType === "ProfilePage") {
       // Link current and former organisations without turning past roles into jobs.
       person.affiliation = person.affiliation.map((entry) => {
         const org = entry.affiliation || entry;
@@ -4840,14 +4898,17 @@ const applyStaticEntityLayer = async (entries, localPages) => {
       });
       person.worksFor["@id"] = person.worksFor.url;
       person.mainEntityOfPage = {
-        "@id": professional ? buildPageNodeId(baseUrl + sectionUrl("bio", htmlLang), "ProfilePage") : pageId,
+        "@id": professional || home ? buildPageNodeId(baseUrl + sectionUrl("bio", htmlLang), "ProfilePage") : pageId,
       };
     }
-    if (professional) {
+    if (home) {
+      pageNode.citation = homepageCitations(html, works);
+    } else if (professional) {
       const affiliations = person.affiliation.map((entry) => entry.affiliation || entry);
       pageNode.hasPart = professionalParts(professional, canonical, works, affiliations);
     } else if (pageType === "ProfilePage") {
       pageNode.mainEntity = { "@id": PERSON_ID };
+      if (sectionKey === "bio") Object.assign(pageNode, profileEvidence(html, htmlLang, works));
     } else if (pageType === "CollectionPage" && firstItemListId) {
       pageNode.mainEntity = { "@id": firstItemListId };
     }
@@ -4955,10 +5016,13 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
     sourceLink
       ? {
           "@type": "CreativeWork",
+          "@id": originalSourceLink,
           url: originalSourceLink,
           name: item.sourceTitle || displayTitle,
           workTranslation: edition ? {
             "@type": "CreativeWork",
+            "@id": edition.url,
+            translationOfWork: { "@id": originalSourceLink },
             name: edition.title,
             url: edition.url,
             inLanguage: edition.language,
@@ -5012,9 +5076,9 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
         url: canonical,
         citation: item.republicationPublisher ? {
           "@type": "CreativeWork",
-          url: sourceLink,
+          "@id": sourceLink, url: sourceLink,
           publisher: { "@type": "Organization", name: item.republicationPublisher },
-          isBasedOn: { "@type": "CreativeWork", url: originalSourceLink },
+          isBasedOn: { "@type": "CreativeWork", "@id": originalSourceLink, url: originalSourceLink },
         } : sourceLink || undefined,
         isBasedOn: basedOn,
         genre: ["Archive annotation", normalizedRole],

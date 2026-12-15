@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { host, proofKey } from "./indexnow.mjs";
 
 const ROOT = path.resolve(process.cwd());
 const DEFAULT_SITE_DIR = path.join(ROOT, "reputation-case", "site");
@@ -273,6 +274,10 @@ const main = async () => {
     await copyRelativeFile(siteDir, outDir, "CNAME", copied).catch(() => false);
   }
 
+  if (opts.domain === host) {
+    const key = proofKey();
+    await fs.writeFile(path.join(outDir, key + ".txt"), key + "\n", { flag: "wx" });
+  }
   const rels = await validateDist(outDir);
   const manifest = {
     generated_at: new Date().toISOString(),
