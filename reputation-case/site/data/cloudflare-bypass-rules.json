@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:58:11.756Z",
+  "generated_at": "2026-12-15T23:38:57.086Z",
   "notes": [
     "Place bypass rules above any Managed Challenge or JS Challenge rules.",
     "Use Super Bot Fight Mode if you need rule-level exemptions; Bot Fight Mode cannot be skipped by custom rules.",
@@ -33,7 +33,7 @@
     },
     "anthropic_ai_ips": {
       "name": "anthropic_ai_ips",
-      "count": 10,
+      "count": 12,
       "source": "https://docs.anthropic.com/en/api/ip-addresses"
     }
   },

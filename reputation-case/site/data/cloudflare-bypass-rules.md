@@ -18,7 +18,7 @@ Lists:
 - `openai_gptbot_ips` (18 CIDRs)
 - `perplexitybot_ips` (21 CIDRs)
 - `perplexity_user_ips` (10 CIDRs)
-- `anthropic_ai_ips` (10 CIDRs)
+- `anthropic_ai_ips` (12 CIDRs)
 
 ## Rule 2: Verified search engines
 
