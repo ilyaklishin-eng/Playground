@@ -22,13 +22,18 @@ export default {
   "references": "Citazioni e profili",
   "background": "Dal 2013 al 2016 ho diretto il sito di TV Rain, il principale canale indipendente di informazione in Russia. Dal 2016 al 2019 ho guidato la redazione digitale di RTVI.",
   "now": "Sono cofondatore di KF Agency e cofondatore e direttore di Volna. A Vilnius affianco redazioni e gruppi di ricerca.",
+  "epicHero": "Nel 2010 ho fondato con Roman Fedoseev un blog di politica e società. OpenSpace lo ha acquistato l’anno successivo ed Epic Hero è diventato una rubrica fissa di W-O-S.",
   "portfolio": "Con KF Agency abbiamo valutato la comunicazione di Greenpeace Russia. Ho partecipato come docente e consulente a progetti della Stockholm School of Economics.",
   "projectsPage": {
     "intro": "Nel 2017, tre anni prima dei Reels di Instagram, la mia redazione a RTVI produceva circa mille video verticali al mese.",
     "sections": {
       "newsrooms": {
         "heading": "Redazione di RTVI",
-        "text": "Al rilancio del sito, per ogni notizia un conduttore registrava un video di 30–40 secondi da pubblicare accanto al testo."
+        "text": "Al rilancio del sito abbiamo affiancato ai testi video di 30–40 secondi registrati da un conduttore. Nell’ottobre 2018 ho riferito che in cinque mesi gli utenti unici mensili erano passati da 500.000 a due milioni."
+      },
+      "tv-rain": {
+        "heading": "TV Rain: perché aspettare il telegiornale della sera?",
+        "text": "Quando dirigevo il sito di TV Rain abbiamo iniziato a pubblicare le notizie appena erano pronte. In tre anni il pubblico è triplicato. Nell’estate del 2016 il sito contava in media tra quattro e cinque milioni di utenti unici al mese."
       },
       "jung": {
         "heading": "JUNG Media",
@@ -36,11 +41,11 @@ export default {
       },
       "volna": {
         "heading": "Volna",
-        "text": "Come iscrivere un figlio a scuola? La risposta cambia nelle edizioni di Volna in sette paesi tra Europa e Asia centrale."
+        "text": "Come iscrivere un figlio a scuola? La risposta cambia nelle edizioni di Volna in sette paesi tra Europa e Asia centrale. La prima edizione è nata in Lituania nel 2022."
       },
       "mentoring": {
         "heading": "Formazione",
-        "text": "Ho seguito redattori di 7×7. Alla nostra scuola gratuita di giornalismo a Vilnius si sono iscritti più di 50 adolescenti, di cui 20–30 frequentavano regolarmente. Alcuni hanno fondato una testata."
+        "text": "Ho seguito redattori di 7×7. Alla nostra scuola gratuita di giornalismo a Vilnius si sono iscritti più di 50 adolescenti, di cui 20–30 frequentavano regolarmente. Alcuni hanno fondato una testata. Ho anche aiutato Mediazona ad avviare il programma di tutoraggio Univer:Media."
       },
       "media-literacy": {
         "heading": "Strategia ed educazione ai media",
@@ -54,6 +59,10 @@ export default {
       "how-i-work": {
         "heading": "Come lavoro",
         "text": "Da dove è nata l’idea del podcast? Che problema volevate risolvere prima ancora di parlarne? Devo poter rivedere l’incarico insieme a voi. Se il podcast non serve allo scopo, lo dirò e non lo lancerò."
+      },
+      "diagnosis": {
+        "heading": "Da dove partirei",
+        "text": "Arrivano meno lettori nuovi o tornano meno spesso quelli abituali? Se per pubblicare un articolo ci vuole una settimana, quanti giorni si perdono in attesa di un’approvazione? Per una raccolta fondi confronterei i canali da cui arriva chi dona per la prima volta con quelli da cui arriva chi dona ancora."
       },
       "the-brief": {
         "heading": "Perché triplicare le visite?",
@@ -80,6 +89,10 @@ export default {
         "heading": "Campagne russe di influenza online",
         "text": "Per Carnegie Politika ho descritto come le reti di influenza russe sfruttano le lacune della copertura giornalistica e come operano le fabbriche di bot in diversi paesi."
       },
+      "origins": {
+        "heading": "Chi ha fatto salire l’hashtag nelle tendenze?",
+        "text": "Nel 2012 ho esaminato quasi 7.000 tweet e retweet contro una manifestazione a Mosca. Molti erano stati pubblicati a mano da attivisti di un movimento giovanile filogovernativo. Nel 2014 ho scritto dei piani per coordinare i commenti sui siti dei giornali americani ed europei."
+      },
       "archives": {
         "heading": "Archivi televisivi",
         "text": "L’archivio di NTV permette di confrontare le versioni della redazione e dei nuovi proprietari sul passaggio di controllo del 2001."
@@ -87,6 +100,14 @@ export default {
       "audiences": {
         "heading": "Il firewall semantico",
         "text": "Immagina una sessantenne di Saratov, in Russia. È contro la guerra ma non è liberale. I figli le hanno installato una VPN. Può leggere la stampa indipendente. Lo farà? Per CEPA ho scritto di come la propaganda del Cremlino le abbia insegnato a diffidarne e di come il linguaggio stesso dei giornalisti possa convincerla che non scrivono per lei."
+      },
+      "fieldwork": {
+        "heading": "Supporto alla ricerca",
+        "text": "Nel 2016, con i colleghi di TV Rain, ho fornito assistenza tecnica per due esperimenti sul campo sull’accesso alla televisione indipendente. Nel 2026 gli autori ci hanno ringraziato su The Economic Journal."
+      },
+      "citations": {
+        "heading": "Chi cita i miei articoli",
+        "text": "RAND cita la mia inchiesta sulle campagne di influenza all’estero e il manuale Russian Politics Today il mio articolo sui canali Telegram anonimi. Alla Brown University, John Savage ha incluso il mio saggio sul controllo di internet tra le fonti per una ricerca degli studenti."
       }
     }
   },
@@ -95,7 +116,15 @@ export default {
     "sections": {
       "workshops": {
         "heading": "Temi",
-        "text": "Gestione di una redazione, nuovi lettori, propaganda, IA e fiducia o altri temi che interessano il pubblico. Ho affiancato redattori e cofondato una scuola gratuita di giornalismo a Vilnius."
+        "text": "Gestione di una redazione, nuovi lettori, propaganda, IA e fiducia o altri temi che interessano il pubblico."
+      },
+      "seminars": {
+        "heading": "Praga e Vilnius",
+        "text": "Nel 2018 ho insegnato alla prima scuola estiva Boris Nemtsov a Praga. Nel 2024, al seminario Parallel Societies a Vilnius, ho raccontato come Volna sia passata da canale di notizie locali a rete internazionale."
+      },
+      "teen-media-lab": {
+        "heading": "Teen Media Lab",
+        "text": "Ho affiancato redattori e cofondato una scuola gratuita di giornalismo a Vilnius. Un gruppo di allievi della nostra scuola di giornalismo a Vilnius ha fondato SINIČKA per gli adolescenti che si sono appena trasferiti in Lituania."
       }
     }
   },

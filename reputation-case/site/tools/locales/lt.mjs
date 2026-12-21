@@ -22,13 +22,18 @@ export default {
   "references": "Citatos ir paminėjimai",
   "background": "2013–2016 m. buvau pagrindinio nepriklausomo Rusijos naujienų kanalo „Dožd“ svetainės vyriausiasis redaktorius, 2016–2019 m. vadovavau RTVI skaitmeninei redakcijai.",
   "now": "Esu „KF Agency“ vienas iš įkūrėjų, taip pat tinklo „Volna“ bendrasteigėjis ir vyriausiasis redaktorius. Vilniuje konsultuoju redakcijas ir bendradarbiauju su mokslininkais.",
+  "epicHero": "2010 m. su Romanu Fedosejevu pradėjome rašyti tinklaraštį apie politiką ir visuomenę. Po metų jį įsigijo „OpenSpace“, o „Epic Hero“ tapo nuolatine W-O-S rubrika.",
   "portfolio": "Su KF Agency atlikome „Greenpeace“ Rusijos padalinio komunikacijos auditą. Stokholmo ekonomikos mokyklos projektuose dalyvavau kaip kviestinis lektorius ir konsultantas.",
   "projectsPage": {
     "intro": "2017 m., likus trejiems metams iki „Instagram Reels“, mano komanda RTVI kas mėnesį parengdavo apie tūkstantį vertikalių vaizdo įrašų.",
     "sections": {
       "newsrooms": {
         "heading": "RTVI redakcija",
-        "text": "Atnaujinę svetainę prie kiekvienos naujienos skelbdavome vedėjo įrašytą 30–40 sekundžių vaizdo pasakojimą."
+        "text": "Atnaujinę svetainę greta tekstų pradėjome skelbti vedėjo įrašytus 30–40 sekundžių vaizdo pasakojimus. 2018 m. spalį pranešiau, kad per penkis mėnesius unikalių lankytojų per mėnesį padaugėjo nuo 500 tūkst. iki dviejų milijonų."
+      },
+      "tv-rain": {
+        "heading": "TV Rain: kam laukti vakaro žinių?",
+        "text": "Kai vadovavau „TV Rain“ svetainės redakcijai, naujienas pradėjome skelbti vos jas parengę. Per trejus metus svetainės auditorija patrigubėjo. 2016 m. vasarą ją kas mėnesį aplankydavo vidutiniškai keturi–penki milijonai unikalių lankytojų."
       },
       "jung": {
         "heading": "JUNG Media",
@@ -36,11 +41,11 @@ export default {
       },
       "volna": {
         "heading": "Volna",
-        "text": "Kaip užrašyti vaiką į mokyklą? Atsakymas skiriasi visose septyniose Europos ir Vidurinės Azijos šalyse, kuriose veikia „Volna“."
+        "text": "Kaip užrašyti vaiką į mokyklą? Atsakymas skiriasi visose septyniose Europos ir Vidurinės Azijos šalyse, kuriose veikia „Volna“. Pirmąjį leidinį pradėjome leisti Lietuvoje 2022 m."
       },
       "mentoring": {
         "heading": "Mentorystė",
-        "text": "Buvau 7×7 redaktorių mentorius. Į mūsų nemokamą žurnalistikos mokyklą Vilniuje užsirašė daugiau nei 50 paauglių, nuolat lankė 20–30. Keletas įkūrė savo leidinį."
+        "text": "Buvau 7×7 redaktorių mentorius. Į mūsų nemokamą žurnalistikos mokyklą Vilniuje užsirašė daugiau nei 50 paauglių, nuolat lankė 20–30. Keletas įkūrė savo leidinį. Taip pat padėjau „Mediazona“ komandai pradėti mentorystės programą „Univer:Media“."
       },
       "media-literacy": {
         "heading": "Strateginės sesijos ir medijų raštingumas",
@@ -54,6 +59,10 @@ export default {
       "how-i-work": {
         "heading": "Kaip dirbu",
         "text": "Iš kur apskritai kilo mintis kurti tinklalaidę? Kokią problemą norėjote išspręsti, kol dar niekas nepaminėjo tinklalaidės? Užduotį turime galėti tikslinti kartu. Jei tinklalaidė nepadės, taip ir pasakysiu ir jos nekursiu."
+      },
+      "diagnosis": {
+        "heading": "Nuo ko pradėčiau",
+        "text": "Ar sumažėjo naujų skaitytojų, ar rečiau grįžta senieji? Jei straipsnį rengiame savaitę, kiek dienų laukiame patvirtinimo? Renkant paramą palyginčiau, kokiais kanalais ateina aukojantys pirmą kartą ir kokiais tie, kurie aukoja pakartotinai."
       },
       "the-brief": {
         "heading": "Kam trigubai daugiau lankytojų?",
@@ -80,6 +89,10 @@ export default {
         "heading": "Rusijos įtakos kampanijos internete",
         "text": "Leidinyje „Carnegie Politika“ rašiau, kaip Rusijos įtakos tinklai išnaudoja žiniasklaidos dėmesio spragas ir kaip skirtingose šalyse veikia botų fermos."
       },
+      "origins": {
+        "heading": "Kas išpopuliarino šią grotažymę?",
+        "text": "2012 m. išnagrinėjau beveik 7 tūkst. prieš mitingą Maskvoje nukreiptų „Twitter“ įrašų ir jų pasidalijimų. Daug jų rankiniu būdu skelbė valdžią remiančio jaunimo judėjimo nariai. 2014 m. rašiau apie planus koordinuoti komentarus JAV ir Europos laikraščių svetainėse."
+      },
       "archives": {
         "heading": "Archyvai",
         "text": "NTV archyve galima palyginti, kaip 2001 m. kanalo perėmimą aprašė redakcija ir naujieji savininkai."
@@ -87,6 +100,14 @@ export default {
       "audiences": {
         "heading": "Semantinis barjeras",
         "text": "Įsivaizduokite į septintą dešimtį įkopusią Saratovo gyventoją Rusijoje. Ji prieš karą, bet ne liberalė. Vaikai įdiegė VPN. Dabar ji gali skaityti nepriklausomą spaudą. Ar skaitys? Esė CEPA rašau, kaip Kremliaus propaganda išmokė ją nepasitikėti leidiniais, o pačių redakcijų kalba gali įtikinti, kad jos rašo ne jai."
+      },
+      "fieldwork": {
+        "heading": "Pagalba tyrėjams",
+        "text": "2016 m. su „TV Rain“ kolegomis teikiau techninę pagalbą atliekant du lauko eksperimentus apie galimybę žiūrėti nepriklausomą televiziją. 2026 m. autoriai mums padėkojo žurnale „The Economic Journal“."
+      },
+      "citations": {
+        "heading": "Kas cituoja mano tekstus",
+        "text": "RAND cituoja mano straipsnį apie įtakos kampanijas užsienyje, o vadovėlis „Russian Politics Today“ – apie anoniminius „Telegram“ kanalus. Browno universiteto dėstytojas Johnas Savage’as į studentų tyrimo šaltinių sąrašą įtraukė mano esė apie interneto kontrolę."
       }
     }
   },
@@ -95,7 +116,15 @@ export default {
     "sections": {
       "workshops": {
         "heading": "Temos",
-        "text": "Vadovavimas redakcijai, nauji skaitytojai, propaganda, DI ir pasitikėjimas ar kita jūsų auditorijai rūpima tema. Esu redaktorių mentorius ir vienas iš nemokamos žurnalistikos mokyklos Vilniuje steigėjų."
+        "text": "Vadovavimas redakcijai, nauji skaitytojai, propaganda, DI ir pasitikėjimas ar kita jūsų auditorijai rūpima tema."
+      },
+      "seminars": {
+        "heading": "Praha ir Vilnius",
+        "text": "2018 m. dėsčiau pirmojoje Boriso Nemcovo vasaros mokykloje Prahoje. 2024 m. Vilniuje vykusiame seminare „Parallel Societies“ pasakojau, kaip vietinis naujienų kanalas „Volna“ tapo tarptautiniu tinklu."
+      },
+      "teen-media-lab": {
+        "heading": "Teen Media Lab",
+        "text": "Esu redaktorių mentorius ir vienas iš nemokamos žurnalistikos mokyklos Vilniuje steigėjų. Mūsų žurnalistikos mokyklos Vilniuje absolventai įkūrė „SINIČKA“ į Lietuvą neseniai atvykusiems paaugliams."
       }
     }
   },

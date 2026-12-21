@@ -22,13 +22,18 @@ export default {
   "references": "Cytaty i wzmianki",
   "background": "W latach 2013–2016 byłem redaktorem naczelnym serwisu internetowego telewizji Dożd, czołowego niezależnego kanału informacyjnego w Rosji. W latach 2016–2019 kierowałem redakcją cyfrową RTVI.",
   "now": "Jestem współzałożycielem KF Agency oraz współzałożycielem i redaktorem naczelnym sieci Volna. W Wilnie doradzam redakcjom i współpracuję z badaczami.",
+  "epicHero": "W 2010 roku razem z Romanem Fiedosiejewem założyłem blog o polityce i społeczeństwie. Rok później kupił go OpenSpace i Epic Hero stał się stałą rubryką w W-O-S.",
   "portfolio": "W KF Agency przeprowadziliśmy audyt komunikacji rosyjskiego oddziału Greenpeace. Uczestniczyłem w projektach Stockholm School of Economics jako wykładowca gościnny i konsultant.",
   "projectsPage": {
     "intro": "W 2017 r., trzy lata przed premierą Instagram Reels, mój zespół w RTVI przygotowywał około tysiąca pionowych filmów informacyjnych miesięcznie.",
     "sections": {
       "newsrooms": {
         "heading": "Redakcja RTVI",
-        "text": "Po przebudowie strony do każdej wiadomości prezenter nagrywał film trwający 30–40 sekund. Ukazywał się obok tekstu."
+        "text": "Po przebudowie strony obok tekstu publikowaliśmy nagrania z prezenterem trwające 30–40 sekund. W październiku 2018 roku podałem, że w ciągu pięciu miesięcy liczba unikalnych użytkowników miesięcznie wzrosła z 500 tysięcy do dwóch milionów."
+      },
+      "tv-rain": {
+        "heading": "TV Rain: po co czekać na wieczorne wiadomości?",
+        "text": "Kiedy kierowałem serwisem TV Rain, zaczęliśmy publikować wiadomości, gdy tylko były gotowe. W ciągu trzech lat liczba odbiorców wzrosła trzykrotnie. Latem 2016 roku serwis odwiedzało średnio od czterech do pięciu milionów unikalnych użytkowników miesięcznie."
       },
       "jung": {
         "heading": "JUNG Media",
@@ -36,11 +41,11 @@ export default {
       },
       "volna": {
         "heading": "Volna",
-        "text": "Jak zapisać dziecko do szkoły? W każdym z siedmiu krajów Europy i Azji Środkowej, w których działa Volna, odpowiedź jest inna."
+        "text": "Jak zapisać dziecko do szkoły? W każdym z siedmiu krajów Europy i Azji Środkowej, w których działa Volna, odpowiedź jest inna. Pierwsze wydanie ukazało się na Litwie w 2022 roku."
       },
       "mentoring": {
         "heading": "Mentoring",
-        "text": "Byłem mentorem redaktorów 7×7. Do naszej bezpłatnej szkoły dziennikarstwa w Wilnie zapisało się ponad 50 nastolatków, a 20–30 przychodziło regularnie. Kilkoro założyło własne pismo."
+        "text": "Byłem mentorem redaktorów 7×7. Do naszej bezpłatnej szkoły dziennikarstwa w Wilnie zapisało się ponad 50 nastolatków, a 20–30 przychodziło regularnie. Kilkoro założyło własne pismo. Pomagałem też redakcji Mediazony uruchomić program mentorski Univer:Media."
       },
       "media-literacy": {
         "heading": "Strategia i edukacja medialna",
@@ -54,6 +59,10 @@ export default {
       "how-i-work": {
         "heading": "Jak pracuję",
         "text": "Skąd w ogóle wziął się pomysł na podcast? Jaki problem chcieliście rozwiązać, zanim padło to słowo? Musimy móc wspólnie zmieniać założenia. Jeśli podcast nie pomoże osiągnąć celu, powiem to i nie będę go uruchamiał."
+      },
+      "diagnosis": {
+        "heading": "Od czego bym zaczął",
+        "text": "Czy dociera do nas mniej nowych czytelników, czy dotychczasowi rzadziej wracają? Jeśli przygotowanie artykułu trwa tydzień, ile dni tekst czeka na akceptację? Przy zbiórce porównałbym kanały, z których pochodzą pierwsze wpłaty, z tymi, które przyciągają stałych darczyńców."
       },
       "the-brief": {
         "heading": "Po co trzykrotnie zwiększać ruch?",
@@ -80,6 +89,10 @@ export default {
         "heading": "Rosyjskie kampanie wpływu w internecie",
         "text": "Dla Carnegie Politika pisałem o tym, jak rosyjskie sieci wpływu wykorzystują luki w relacjach mediów i jak działają farmy botów w różnych krajach."
       },
+      "origins": {
+        "heading": "Kto wypromował ten hasztag?",
+        "text": "W 2012 roku przeanalizowałem niemal 7 tys. tweetów i retweetów wymierzonych w moskiewską demonstrację. Wiele wpisów publikowali ręcznie działacze prorządowej młodzieżówki. W 2014 roku opisałem plany skoordynowanej akcji w komentarzach na stronach amerykańskich i europejskich gazet."
+      },
       "archives": {
         "heading": "Archiwa",
         "text": "Archiwum NTV pozwala porównać relacje redakcji i nowych właścicieli z przejęcia stacji w 2001 roku."
@@ -87,6 +100,14 @@ export default {
       "audiences": {
         "heading": "Bariera semantyczna",
         "text": "Wyobraźmy sobie mieszkankę Saratowa w Rosji po sześćdziesiątce. Jest przeciwna wojnie, ale daleko jej do liberalizmu. Dzieci zainstalowały jej VPN. Może czytać niezależną prasę. Czy będzie? W eseju dla CEPA piszę, jak propaganda Kremla nauczyła ją nieufności wobec tych tytułów, a język samych redakcji może ją przekonać, że nie piszą dla niej."
+      },
+      "fieldwork": {
+        "heading": "Wsparcie badań",
+        "text": "W 2016 roku wraz z zespołem TV Rain zapewniłem pomoc techniczną przy dwóch eksperymentach terenowych dotyczących dostępu do niezależnej telewizji. W 2026 roku autorzy podziękowali nam w artykule w The Economic Journal."
+      },
+      "citations": {
+        "heading": "Gdzie cytowano moje teksty",
+        "text": "RAND przywołuje mój tekst o kampaniach wpływu za granicą, a podręcznik Russian Politics Today artykuł o anonimowych kanałach na Telegramie. John Savage z Uniwersytetu Browna umieścił mój esej o kontroli internetu na liście źródeł do projektu badawczego dla studentów."
       }
     }
   },
@@ -95,7 +116,15 @@ export default {
     "sections": {
       "workshops": {
         "heading": "Tematy",
-        "text": "Kierowanie redakcją, nowi czytelnicy, propaganda, AI i zaufanie lub inny temat ważny dla słuchaczy. Byłem mentorem redaktorów i współzałożycielem bezpłatnej szkoły dziennikarstwa w Wilnie."
+        "text": "Kierowanie redakcją, nowi czytelnicy, propaganda, AI i zaufanie lub inny temat ważny dla słuchaczy."
+      },
+      "seminars": {
+        "heading": "Praga i Wilno",
+        "text": "W 2018 roku prowadziłem zajęcia w pierwszej Letniej Szkole im. Borysa Niemcowa w Pradze. W 2024 roku na seminarium Parallel Societies w Wilnie opowiadałem o tym, jak lokalny kanał informacyjny Volna przekształcił się w międzynarodową sieć."
+      },
+      "teen-media-lab": {
+        "heading": "Teen Media Lab",
+        "text": "Byłem mentorem redaktorów i współzałożycielem bezpłatnej szkoły dziennikarstwa w Wilnie. Absolwenci naszej szkoły dziennikarskiej w Wilnie stworzyli SINIČKA dla nastolatków, którzy niedawno zamieszkali na Litwie."
       }
     }
   },

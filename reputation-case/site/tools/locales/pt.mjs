@@ -22,13 +22,18 @@ export default {
   "references": "Citações e perfis",
   "background": "De 2013 a 2016 fui editor-chefe do site da TV Rain, o principal canal independente de notícias da Rússia. De 2016 a 2019, dirigi a redação digital da RTVI.",
   "now": "Sou cofundador da KF Agency e cofundador e editor-chefe da Volna. Em Vilnius, presto consultoria a redações e trabalho com pesquisadores.",
+  "epicHero": "Em 2010, criei com Roman Fedoseev um blog sobre política e sociedade. A OpenSpace comprou o blog no ano seguinte e o Epic Hero virou uma seção fixa da W-O-S.",
   "portfolio": "Na KF Agency avaliamos a comunicação do Greenpeace na Rússia. Participei de projetos da Stockholm School of Economics como professor convidado e consultor.",
   "projectsPage": {
     "intro": "Em 2017, três anos antes do Instagram Reels, minha equipe na RTVI produzia cerca de mil vídeos verticais por mês.",
     "sections": {
       "newsrooms": {
         "heading": "Redação da RTVI",
-        "text": "Quando relançamos o site, um apresentador gravava um vídeo de 30 a 40 segundos para cada notícia. Publicávamos o vídeo junto com o texto."
+        "text": "Quando relançamos o site, passamos a publicar, junto com os textos, vídeos de 30 a 40 segundos gravados por um apresentador. Em outubro de 2018, contei que o número de usuários únicos por mês havia passado de 500 mil para dois milhões em cinco meses."
+      },
+      "tv-rain": {
+        "heading": "TV Rain: por que esperar pelo telejornal da noite?",
+        "text": "Quando eu dirigia o site da TV Rain, começamos a publicar as notícias assim que ficavam prontas. A audiência triplicou em três anos. Em meados de 2016, o site recebia em média de quatro a cinco milhões de usuários únicos por mês."
       },
       "jung": {
         "heading": "JUNG Media",
@@ -36,11 +41,11 @@ export default {
       },
       "volna": {
         "heading": "Volna",
-        "text": "Como matricular uma criança na escola? A resposta muda nas edições da Volna em sete países da Europa e da Ásia Central."
+        "text": "Como matricular uma criança na escola? A resposta muda nas edições da Volna em sete países da Europa e da Ásia Central. Lançamos a primeira edição na Lituânia em 2022."
       },
       "mentoring": {
         "heading": "Mentoria",
-        "text": "Orientei editores do 7×7. Mais de 50 adolescentes se inscreveram na nossa escola gratuita de jornalismo em Vilnius e de 20 a 30 frequentavam as aulas regularmente. Alguns lançaram uma publicação própria."
+        "text": "Orientei editores do 7×7. Mais de 50 adolescentes se inscreveram na nossa escola gratuita de jornalismo em Vilnius e de 20 a 30 frequentavam as aulas regularmente. Alguns lançaram uma publicação própria. Também ajudei a Mediazona a lançar o programa de mentoria Univer:Media."
       },
       "media-literacy": {
         "heading": "Estratégia e educação midiática",
@@ -54,6 +59,10 @@ export default {
       "how-i-work": {
         "heading": "Como trabalho",
         "text": "De onde veio a ideia de fazer um podcast? Que problema vocês queriam resolver antes de alguém falar em podcast? Preciso poder rever o pedido com a equipe. Se o formato não ajudar, vou dizer isso e não vou lançar o programa."
+      },
+      "diagnosis": {
+        "heading": "Por onde eu começaria",
+        "text": "Chegam menos leitores novos ou os antigos voltam com menos frequência? Se uma matéria leva uma semana para sair, quantos dias fica à espera de aprovação? Numa campanha de arrecadação, eu compararia os canais que atraem novos doadores com os que levam as pessoas a doar novamente."
       },
       "the-brief": {
         "heading": "Por que triplicar os acessos?",
@@ -80,6 +89,10 @@ export default {
         "heading": "Campanhas russas de influência na internet",
         "text": "Escrevi para a Carnegie Politika sobre como as redes de influência russas exploram lacunas na cobertura jornalística e como as fazendas de bots operam em vários países."
       },
+      "origins": {
+        "heading": "Quem pôs a hashtag nos assuntos do momento?",
+        "text": "Em 2012, analisei quase 7 mil tuítes e retuítes contra uma manifestação em Moscou. Muitos foram publicados manualmente por integrantes de um movimento juvenil ligado ao governo. Em 2014, escrevi sobre os planos para coordenar comentários em jornais americanos e europeus."
+      },
       "archives": {
         "heading": "Arquivos",
         "text": "O arquivo da NTV permite comparar os relatos da redação e dos novos donos sobre a mudança de controle em 2001."
@@ -87,6 +100,14 @@ export default {
       "audiences": {
         "heading": "A barreira semântica",
         "text": "Imagine uma mulher de sessenta e poucos anos em Saratov, na Rússia. Ela é contra a guerra, mas não é liberal. Os filhos instalaram uma VPN. Agora ela pode ler a imprensa independente. Vai ler? Escrevi para o CEPA sobre como a propaganda do Kremlin a ensinou a desconfiar desses veículos e como a linguagem das próprias redações pode fazê-la pensar que não escrevem para ela."
+      },
+      "fieldwork": {
+        "heading": "Apoio à pesquisa",
+        "text": "Em 2016, com a equipe da TV Rain, dei apoio técnico a dois experimentos de campo sobre o acesso à televisão independente. Em 2026, os autores nos agradeceram em um artigo no The Economic Journal."
+      },
+      "citations": {
+        "heading": "Quem cita meus textos",
+        "text": "A RAND citou minha reportagem sobre campanhas de influência no exterior e o livro Russian Politics Today, minha coluna sobre canais anônimos no Telegram. Na Universidade Brown, John Savage indicou meu ensaio sobre o controle da internet como fonte para uma pesquisa dos alunos."
       }
     }
   },
@@ -95,7 +116,15 @@ export default {
     "sections": {
       "workshops": {
         "heading": "Temas",
-        "text": "Gestão de redações, novos públicos, propaganda, IA e confiança ou outro assunto de interesse do público. Orientei editores e ajudei a fundar uma escola gratuita de jornalismo em Vilnius."
+        "text": "Gestão de redações, novos públicos, propaganda, IA e confiança ou outro assunto de interesse do público."
+      },
+      "seminars": {
+        "heading": "Praga e Vilnius",
+        "text": "Em 2018, dei aulas na primeira escola de verão Boris Nemtsov, em Praga. Em 2024, no seminário Parallel Societies em Vilnius, contei como a Volna passou de canal de notícias locais a rede internacional."
+      },
+      "teen-media-lab": {
+        "heading": "Teen Media Lab",
+        "text": "Orientei editores e ajudei a fundar uma escola gratuita de jornalismo em Vilnius. Alunos da nossa escola de jornalismo em Vilnius criaram o SINIČKA para adolescentes recém-chegados à Lituânia."
       }
     }
   },

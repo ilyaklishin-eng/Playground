@@ -3,11 +3,43 @@ const mentoring = "https://lr.semnasem.org/mediamarker/";
 const cossa = "https://www.cossa.ru/211/171260/";
 const designer = "https://designer.kz/2024/10/jung-launched-the-first-brand-media-for-designers-in-kazakhstan/";
 export const SCHOOL_ACCOUNT = "https://www.linkedin.com/feed/update/urn:li:activity:7518583736146493440/";
+export const SOURCES = {
+  early: "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
+  west: "https://www.themoscowtimes.com/2014/05/21/the-kremlins-trolls-go-west-a35651",
+  rand: "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1700/RR1772/RAND_RR1772.pdf#page=96",
+  cup: "https://www.cambridge.org/core/books/abs/russian-politics-today/politics-and-society/2BD33603FEA7F106D0D9DA1011CADA53",
+  brown: "https://cs.brown.edu/courses/cs180/NewTopics_FullTable.html",
+  ej: "https://doi.org/10.1093/ej/ueag009",
+  rain: "https://www.niemanlab.org/2016/07/paywalls-and-politics-independent-russian-television-station-tv-rain-turns-to-subscriptions-as-its-future/",
+  sostav: "https://www.sostav.ru/publication/rtvi-otmetila-18-letie-33910.html",
+  epic: "https://w-o-s.me/article/2861",
+  sale: "https://lenta.ru/news/2011/11/30/epic/",
+  accelerator: "https://n-e-n.ru/amp/nen-media/",
+  prague: "https://nemtsovfund.org/en/2018/08/the-first-boris-nemtsov-summer-school/",
+  helsinki: "https://www.helsinki.fi/en/researchgroups/centre-for-nordic-studies/news-events/seminar-parallel-societies",
+  firstVolna: "https://thefix.media/2022/08/22/russian-media-of-the-new-diaspora-a-look-at-three-projects/",
+  school: "https://radior.lt/kak-v-vilniuse-pojavilsia-teen-media-lab/",
+  students: "https://t.me/volna_lt/9273",
+};
 
 // Only these individual reports document projects. Publisher homepages,
 // directories and general background links are not evidence of a role.
 export const PROJECT_SOURCES = new Map([
   [cossa, "Cossa"], [designer, "Designer.kz"], [theFix, "The Fix"], [mentoring, "7×7"],
+  [SOURCES.rain, "Nieman Journalism Lab"],
+  [SOURCES.sostav, "Sostav"],
+  [SOURCES.epic, "W-O-S"],
+  [SOURCES.sale, "Lenta.ru"],
+  [SOURCES.accelerator, "НЭН"],
+  [SOURCES.prague, "Boris Nemtsov Foundation for Freedom"],
+  [SOURCES.helsinki, "University of Helsinki"],
+  [SOURCES.firstVolna, "The Fix"],
+  [SOURCES.school, "RADIO•R"],
+  [SOURCES.students, "Volna"],
+  [SOURCES.rand, "RAND"],
+  [SOURCES.cup, "Cambridge University Press"],
+  [SOURCES.brown, "Brown University"],
+  [SOURCES.ej, "Oxford University Press"],
 ]);
 const carnegie = "https://carnegieendowment.org/russia-eurasia/politika/2026/10/russia-AI-political-influence";
 const kennan = "https://www.kennaninstitute.org/articles/vanishing-archives";
@@ -22,11 +54,19 @@ export const PROFESSIONAL_PAGES = new Map([
     sections: [
       {
         id: "newsrooms",
-        heading: "RTVI: a vertical video for every story",
+        heading: "RTVI: news in portrait format",
         organisations: ["RTVI"],
         text: "I led the digital newsroom at RTVI, an international television network. By August 2017, 60–65% of our online audience watched on mobile devices. We wanted people to be able to watch just the story they’d come to read.",
-        detail: "When we relaunched the website, we built that step into the newsroom’s daily routine. For each story, a presenter recorded a 30- to 40-second video in portrait format. It went up alongside the text.",
-        links: [["RTVI’s digital team in conversation with Cossa (in Russian)", cossa], ["Instagram’s 2020 Reels announcement", "https://about.fb.com/news/2020/08/introducing-instagram-reels/"], ["How I approach an audit", "/consulting/#project-review"]],
+        detail: "A presenter recorded a 30- to 40-second video to run alongside the text. By the time we relaunched the site, this was part of the daily news routine. In October 2018 I reported that our monthly audience had grown from 500,000 to two million unique visitors in five months.",
+        links: [["RTVI’s digital team in conversation with Cossa (in Russian)", cossa], ["Audience figures in Sostav (2018, in Russian)", SOURCES.sostav], ["Instagram’s 2020 Reels announcement", "https://about.fb.com/news/2020/08/introducing-instagram-reels/"], ["How I approach an audit", "/consulting/#project-review"]],
+      },
+      {
+        id: "tv-rain",
+        heading: "TV Rain: why wait for the evening news?",
+        organisations: ["TV Rain / Dozhd"],
+        text: "When I took charge of TV Rain’s website in 2013, a story could be ready in the afternoon and still have to wait for the evening broadcast. We started publishing online as soon as the reporting was done.",
+        detail: "Over the next three years, even as the channel moved to paid subscriptions, the website’s audience tripled. By the summer of 2016, it averaged four to five million unique visitors a month.",
+        links: [["Nieman Lab on TV Rain’s move to subscriptions", SOURCES.rain]],
       },
       {
         id: "jung",
@@ -42,13 +82,14 @@ export const PROFESSIONAL_PAGES = new Map([
         organisations: ["Volna"],
         text: "How do you enrol a child in a local school? The question travels well. The answer changes as soon as you cross a border.",
         detail: "We started Volna in Lithuania in 2022 as a daily briefing for Russian-speaking newcomers. As co-founder and editor-in-chief, I work with editors in seven countries across Europe and Central Asia. I’m responsible for the shared format and editorial voice. Local editors decide what makes the news each day.",
-        links: [["The Fix on Volna, four years on", theFix], ["Find a local edition", "https://linktr.ee/volnamedia"]],
+        links: [["The Fix on our first weeks (2022)", SOURCES.firstVolna], ["The Fix on Volna, four years on", theFix], ["Find a local edition", "https://linktr.ee/volnamedia"]],
       },
       {
         id: "mentoring",
         heading: "Training editors and young reporters",
         text: "I led workshops on starting a small publication for 7×7 and mentored editors in its Marker programme. In Vilnius, two colleagues and I started a free journalism school for teenagers. More than 50 signed up and 20 to 30 attended regularly. Several students went on to launch their own publication on Telegram.",
-        links: [["The Marker programme (in Russian)", mentoring], ["The journalism school in Vilnius", SCHOOL_ACCOUNT], ["Workshops", "/speaking/#workshops"]],
+        detail: "I also helped Mediazona launch Univer:Media, a programme for people starting their own publications.",
+        links: [["The Marker programme (in Russian)", mentoring], ["The launch of Univer:Media", SOURCES.accelerator], ["The journalism school in Vilnius", SCHOOL_ACCOUNT], ["Workshops", "/speaking/#workshops"]],
       },
       {
         id: "media-literacy",
@@ -81,6 +122,13 @@ export const PROFESSIONAL_PAGES = new Map([
         text: "An environmental organisation once asked us to triple traffic to its website. As we worked together, we found that the real goal was to raise more money from individual donors and increase the share of the organisation’s funding that came from them.",
         detail: "The brief assumed that reaching more donors meant bringing more people to the website. But people could hear about a campaign and donate without ever visiting the site. We could have met the brief to the letter without raising an extra penny.",
         links: [["Agency portfolio", "https://kf.agency/"]],
+      },
+      {
+        id: "diagnosis",
+        heading: "What I’d check first",
+        text: "If readership has stalled, are fewer people finding the publication, or are fewer coming back? If a story takes a week to publish, how much of that week does it spend waiting for approval?",
+        detail: "For a fundraising campaign, I’d compare the channels that brought in first-time donors with those whose donors gave again. The best place to spend the next hundred euros might be different in each case.",
+        links: [["How I work with the team", "/consulting/#project-review"]],
       },
       {
         id: "newsrooms",
@@ -117,13 +165,19 @@ export const PROFESSIONAL_PAGES = new Map([
     label: "Research",
     title: "Research on AI, journalism and public trust",
     description: "Ilia Klishin on AI search, news archives and public trust. Essays for Carnegie Politika, the Kennan Institute and CEPA.",
-    intro: "I write about how people decide which sources to trust.",
+    intro: "In 2012 I read nearly 7,000 tweets and retweets about a protest. I came across one message hundreds of times. Today I write about what happens when an AI search engine encounters the same claim on dozens of websites.",
     sections: [
       {
         id: "ai",
         heading: "Russian influence campaigns online",
         text: "For Carnegie Politika, I wrote about how Russian influence networks exploit gaps in news coverage and how bot farms operate across borders.",
         links: [["In the Kremlin’s AI Propaganda Blitz, the Noise Is the Signal", carnegie], ["Bots Without Borders: Russia’s Propaganda Machine Is an International Web", "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-bot-farms-structure"], ["More on digital propaganda", "/russian-digital-propaganda/"]],
+      },
+      {
+        id: "origins",
+        heading: "Who was behind the hashtag?",
+        text: "I went through the profiles behind a hashtag attacking a Moscow protest. Many belonged to activists in a pro-government youth movement. People were doing by hand what looked like the work of bots. Two years later, I reported on plans to run coordinated campaigns in the comment sections of US and European newspapers.",
+        links: [["Vedomosti (2012, in Russian)", SOURCES.early], ["The Kremlin’s Trolls Go West (2014)", SOURCES.west]],
       },
       {
         id: "archives",
@@ -136,6 +190,18 @@ export const PROFESSIONAL_PAGES = new Map([
         heading: "The semantic firewall",
         text: "Imagine a woman in her sixties in Saratov, Russia. She opposes the war but hardly thinks of herself as a liberal. Her children have installed a VPN for her. Now she can read independent Russian media. Will she? In an essay for CEPA, I call this the semantic firewall. Years of Kremlin propaganda have taught her to distrust an outlet before she even clicks. If she does open the story, a single word in the byline, like avtorka, the feminine form of “author”, may tell her that the editors are writing for someone else.",
         links: [["The Firewall of the Russian Popular Mind", cepa], ["Reporting from exile", "/exile-media/"]],
+      },
+      {
+        id: "fieldwork",
+        heading: "Supporting field research",
+        text: "What changes when people get access to an independent TV channel? Before Russia’s 2016 parliamentary elections, researchers ran two field experiments with TV Rain. I was part of the team that provided technical assistance. The authors acknowledged our contribution in The Economic Journal in 2026.",
+        links: [["Polarise and Rule: Independent Media in Autocracy and the Role of Social Media", SOURCES.ej]],
+      },
+      {
+        id: "citations",
+        heading: "Where my work is cited",
+        text: "RAND cited my reporting on influence campaigns abroad. The textbook Russian Politics Today cites my column on anonymous Telegram channels. At Brown University, John Savage listed my essay on internet controls as a source for a student research topic.",
+        links: [["RAND: Modern Political Warfare, p. 64", SOURCES.rand], ["Russian Politics Today, Cambridge University Press", SOURCES.cup], ["Brown University: Cybersecurity and International Relations", SOURCES.brown]],
       },
     ],
     invitation: "Interested in working together?",
@@ -153,8 +219,20 @@ export const PROFESSIONAL_PAGES = new Map([
         heading: "Topics",
         service: "Guest lectures and workshops",
         text: "We can talk about running a newsroom, reaching new readers, political propaganda, AI and public trust, or another topic that matters to your audience.",
-        detail: "I’ve mentored editors and co-founded a free journalism school in Vilnius, where a group of teenagers went on to launch their own publication.",
+        detail: "At 7×7 I ran workshops on starting a small publication and mentored editors in the Marker programme.",
         links: [["My workshops and mentoring with 7×7 (in Russian)", mentoring], ["My account of the Vilnius school", SCHOOL_ACCOUNT], ["Examples of launches", "/projects/"]],
+      },
+      {
+        id: "seminars",
+        heading: "Prague and Vilnius",
+        text: "In 2018 I taught at the first Boris Nemtsov Summer School in Prague. In 2024 I spoke at the Parallel Societies seminar in Vilnius about how Volna grew from a single local news channel into an international network.",
+        links: [["Boris Nemtsov Summer School (2018)", SOURCES.prague], ["University of Helsinki: Parallel Societies (2024)", SOURCES.helsinki]],
+      },
+      {
+        id: "teen-media-lab",
+        heading: "Teen Media Lab",
+        text: "In Vilnius, two colleagues and I started a free journalism school for teenagers. After the course, a group of students launched SINIČKA, a publication for other teenagers finding their feet in Lithuania.",
+        links: [["How we started the school", SOURCES.school], ["The students behind SINIČKA", SOURCES.students]],
       },
     ],
     invitation: "Tell me what you have in mind.",

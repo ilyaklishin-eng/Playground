@@ -1,34 +1,34 @@
 {
   "generated_at": "2026-12-09T00:00:00.000Z",
   "counts": {
-    "total": 193,
+    "total": 206,
     "locales": {
-      "en": 115,
-      "fr": 26,
-      "de": 26,
-      "es": 26
+      "en": 119,
+      "fr": 29,
+      "de": 29,
+      "es": 29
     }
   },
   "locales": {
     "en": {
       "path": "/data/search-index-en.json",
-      "count": 115,
+      "count": 119,
       "generated_at": "2026-12-09T00:00:00.000Z"
     },
     "fr": {
       "path": "/data/search-index-fr.json",
-      "count": 26,
-      "generated_at": "2026-09-14T00:00:00.000Z"
+      "count": 29,
+      "generated_at": "2026-10-31T00:00:00.000Z"
     },
     "de": {
       "path": "/data/search-index-de.json",
-      "count": 26,
-      "generated_at": "2026-09-14T00:00:00.000Z"
+      "count": 29,
+      "generated_at": "2026-10-31T00:00:00.000Z"
     },
     "es": {
       "path": "/data/search-index-es.json",
-      "count": 26,
-      "generated_at": "2026-09-14T00:00:00.000Z"
+      "count": 29,
+      "generated_at": "2026-10-31T00:00:00.000Z"
     }
   }
 }

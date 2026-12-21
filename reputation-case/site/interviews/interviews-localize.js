@@ -1,4 +1,40 @@
 const CONTENT_BY_URL = {
+  "https://www.ara.cat/internacional/europa/russia-darrere-protestes-dels-joves-ciutats-europees_1_5894166.html": {
+    en: {
+      title: "Was Russia behind the youth protests in European cities?",
+      description: "In ARA, Klishin explains why evidence that a network amplified a call to protest does not tell us who organised the protest.",
+    },
+    fr: {
+      title: "La Russie était-elle derrière les manifestations de jeunes en Europe ?",
+      description: "Dans ARA, Klishin explique pourquoi savoir qui a relayé un appel à manifester ne suffit pas à identifier les organisateurs.",
+    },
+    de: {
+      title: "Steckte Russland hinter den Jugendprotesten in europäischen Städten?",
+      description: "Im Gespräch mit ARA erklärt Klishin, warum man aus der Verbreitung eines Protestaufrufs nicht auf die Organisatoren schließen kann.",
+    },
+    es: {
+      title: "¿Estaba Rusia detrás de las protestas juveniles en las ciudades europeas?",
+      description: "Klishin explica a ARA por qué saber quién amplificó una convocatoria no basta para identificar a los organizadores de la protesta.",
+    },
+  },
+  "https://www.groene.nl/artikel/trombose-in-het-vrije-web": {
+    en: {
+      title: "How the Russian internet lost its freedom",
+      description: "For De Groene Amsterdammer, Eva Hartog spoke with Klishin about his blog Epic Hero and the Facebook event he created for a Moscow protest in December 2011.",
+    },
+    fr: {
+      title: "Comment Internet a perdu sa liberté en Russie",
+      description: "Pour De Groene Amsterdammer, Eva Hartog a interrogé Klishin sur son blog Epic Hero et sur l’événement Facebook qu’il a créé pour une manifestation à Moscou en décembre 2011.",
+    },
+    de: {
+      title: "Wie das russische Internet seine Freiheit verlor",
+      description: "Für De Groene Amsterdammer sprach Eva Hartog mit Klishin über seinen Blog Epic Hero und die Facebook-Veranstaltung, mit der er im Dezember 2011 auf eine Demonstration in Moskau aufmerksam machte.",
+    },
+    es: {
+      title: "Cómo perdió su libertad el internet ruso",
+      description: "Para De Groene Amsterdammer, Eva Hartog habló con Klishin sobre su blog Epic Hero y el evento de Facebook que creó para una protesta en Moscú en diciembre de 2011.",
+    },
+  },
   "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/": {
     en: {
       title: "Volna, the news network built for the new Russian diaspora",
@@ -43,7 +79,7 @@ const CONTENT_BY_URL = {
         "Klishin habla de su llegada a Lituania y del contraste entre lo que se cuenta del país y lo que encontró allí.",
     },
   },
-  "https://podcasts.apple.com/ru/podcast/%D1%82%D0%B2%D0%BE%D1%8F-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0/id1659621302": {
+  "https://podcasts.apple.com/ru/podcast/id1659621302?i=1000725605845": {
     en: {
       title: "Nabokov's Mashenka: Emigration, Awkwardness, and Cultural Language",
       description:
@@ -422,10 +458,10 @@ const CONTENT_BY_URL = {
 };
 
 const LANGUAGE_LABELS = {
-  en: { ru: "Russian", en: "English" },
-  fr: { ru: "Russe", en: "Anglais" },
-  de: { ru: "Russisch", en: "Englisch" },
-  es: { ru: "Ruso", en: "Inglés" },
+  en: { ru: "Russian", en: "English", ca: "Catalan", nl: "Dutch" },
+  fr: { ru: "Russe", en: "Anglais", ca: "Catalan", nl: "Néerlandais" },
+  de: { ru: "Russisch", en: "Englisch", ca: "Katalanisch", nl: "Niederländisch" },
+  es: { ru: "Ruso", en: "Inglés", ca: "Catalán", nl: "Neerlandés" },
 };
 
 const FORMAT_LABELS = {
@@ -476,6 +512,8 @@ const FORMAT_LABELS = {
 export function normalizeLanguageCode(value = "") {
   const language = String(value || "").trim().toLowerCase();
   if (language.includes("english")) return "en";
+  if (language === "dutch") return "nl";
+  if (language === "catalan") return "ca";
   if (language.includes("french")) return "fr";
   if (language.includes("german") || language.includes("deutsch")) return "de";
   if (language.includes("spanish")) return "es";

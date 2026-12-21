@@ -126,6 +126,48 @@ test("localized services, section links and editions are backed by actual pages"
   }
 });
 
+test("research separates bylines, acknowledgements and third-party citations in every language", () => {
+  for (const lang of SITE_LANGUAGES) {
+    const { page } = inspectPage(read(sectionUrl("research", lang)));
+    const works = id => page.hasPart.find(p => p.url.endsWith("#" + id)).citation;
+    const [study] = works("fieldwork");
+    assert.equal(study["@type"], "ScholarlyArticle");
+    assert.equal(study.mentions["@id"], person);
+    assert.equal(study.author, undefined);
+    const sources = works("citations");
+    for (const name of ["RAND", "Cambridge University Press", "Brown University"]) {
+      const source = sources.find(work => work.publisher.name === name);
+      assert.equal(source.author, undefined);
+      assert.equal(source.citation.author["@id"], person);
+    }
+    const articles = works("origins");
+    assert.ok(articles.every(article => article.author["@id"] === person));
+    assert.ok(articles.some(article => article.translationOfWork?.inLanguage === "ru" && article.inLanguage === "en"));
+  }
+});
+
+test("published translations retain reciprocal links to their original editions and notes", () => {
+  const { items } = JSON.parse(readFileSync(new URL("../data/public-digests.json", import.meta.url), "utf8"));
+  for (const [sourceId, translatedId] of [["en-009", "en-018"], ["en-123", "en-135"]]) {
+    const original = items.find(row => row.id === sourceId);
+    const translated = items.find(row => row.id === translatedId);
+    assert.equal(original.translation.noteId, translated.id);
+    assert.equal(original.translation.url, translated.source_url);
+    assert.equal(translated.translationOfId, original.id);
+    assert.equal(translated.originalEdition.url, original.source_url);
+    assert.equal(translated.originalEdition.noteUrl, original.post_url);
+  }
+});
+
+test("localized press references distinguish the card language from the source language", () => {
+  const { items } = JSON.parse(readFileSync(new URL("../data/public-interviews.json", import.meta.url), "utf8"));
+  for (const [domain, language] of [["ara.cat", "ca"], ["groene.nl", "nl"]]) {
+    const cards = items.filter(row => new URL(row.url).hostname.replace(/^www\./, "") === domain);
+    assert.deepEqual(cards.map(card => card.locale).sort(), ["de", "en", "es", "fr"]);
+    assert.ok(cards.every(card => card.role === "quoted" && card.languageCode === language));
+  }
+});
+
 test("an empty journal is not a negative result; no prompt leakage or pooled discovery scores", () => {
   const journal = createJournal();
   assert.equal(journal.observations.length, SITE_LANGUAGES.length * 8);

@@ -18,7 +18,11 @@ export default {
     "sections": {
       "newsrooms": {
         "heading": "Redacción digital de RTVI",
-        "text": "Al relanzar la web incorporamos a cada noticia un vídeo de entre 30 y 40 segundos que grababa un presentador y se publicaba junto al texto."
+        "text": "Al relanzar la web empezamos a publicar, junto al texto, vídeos de entre 30 y 40 segundos grabados por un presentador. En octubre de 2018 expliqué que en cinco meses habíamos pasado de 500.000 a dos millones de usuarios únicos al mes."
+      },
+      "tv-rain": {
+        "heading": "TV Rain: ¿por qué esperar al informativo de la noche?",
+        "text": "Cuando dirigía la web de TV Rain, empezamos a publicar las noticias en cuanto estaban listas. En tres años se triplicó la audiencia. En el verano de 2016 recibíamos una media de cuatro a cinco millones de usuarios únicos al mes."
       },
       "jung": {
         "heading": "JUNG Media",
@@ -26,11 +30,11 @@ export default {
       },
       "volna": {
         "heading": "Volna",
-        "text": "¿Cómo matricular a un hijo en la escuela? La respuesta varía en las ediciones locales de Volna en siete países de Europa y Asia Central."
+        "text": "¿Cómo matricular a un hijo en la escuela? La respuesta varía en las ediciones locales de Volna en siete países de Europa y Asia Central. Lanzamos la primera edición en Lituania en 2022."
       },
       "mentoring": {
         "heading": "Formación de editores",
-        "text": "Fui mentor de editores en 7×7. Más de 50 adolescentes se inscribieron en nuestra escuela gratuita de periodismo en Vilna y entre 20 y 30 asistían con regularidad. Varios fundaron su propio medio."
+        "text": "Fui mentor de editores en 7×7. Más de 50 adolescentes se inscribieron en nuestra escuela gratuita de periodismo en Vilna y entre 20 y 30 asistían con regularidad. Varios fundaron su propio medio. También participé con Mediazona en el lanzamiento del programa de mentoría Univer:Media."
       },
       "media-literacy": {
         "heading": "Estrategia y alfabetización mediática",
@@ -44,6 +48,10 @@ export default {
       "how-i-work": {
         "heading": "Cómo trabajo",
         "text": "¿De dónde salió la idea de hacer un pódcast? ¿Qué queríais resolver antes de que alguien dijera «pódcast»? Necesito poder revisar el encargo con el equipo. Si no ayuda a lograr el objetivo, lo diré y no lo pondré en marcha."
+      },
+      "diagnosis": {
+        "heading": "Por dónde empezaría",
+        "text": "¿Llegan menos lectores nuevos o vuelven menos de los que ya nos conocen? Si se tarda una semana en publicar un artículo, ¿cuántos días se van en esperar el visto bueno? En una campaña de donaciones compararía los canales que atraen a nuevos donantes con los que llevan a donar de nuevo."
       },
       "the-brief": {
         "heading": "¿Para qué triplicar las visitas?",
@@ -70,6 +78,10 @@ export default {
         "heading": "Campañas rusas de influencia en internet",
         "text": "En Carnegie Politika escribí sobre cómo las redes de influencia rusas aprovechan los vacíos en la cobertura informativa y cómo operan las granjas de bots en distintos países."
       },
+      "origins": {
+        "heading": "¿Quién impulsó la etiqueta?",
+        "text": "En 2012 analicé casi 7.000 tuits y retuits contra una protesta en Moscú. Muchos los publicaban a mano miembros de una organización juvenil afín al Gobierno. En 2014 escribí sobre los planes para coordinar comentarios en periódicos estadounidenses y europeos."
+      },
       "archives": {
         "heading": "Archivos de televisión",
         "text": "El archivo de NTV permite comparar cómo contaron el cambio de control de 2001 la redacción y los nuevos propietarios."
@@ -77,6 +89,14 @@ export default {
       "audiences": {
         "heading": "El cortafuegos semántico",
         "text": "Imagina a una mujer de sesenta y tantos años en Sarátov, Rusia. Se opone a la guerra, pero no es liberal. Sus hijos le han instalado una VPN. Ya puede leer prensa independiente. ¿Lo hará? En un ensayo para CEPA explico cómo la propaganda del Kremlin le ha enseñado a desconfiar de esas cabeceras y cómo el propio lenguaje de la redacción puede hacerle sentir que no escriben para ella."
+      },
+      "fieldwork": {
+        "heading": "Apoyo a la investigación",
+        "text": "En 2016, como parte del equipo de TV Rain, presté asistencia técnica en dos experimentos de campo sobre el acceso a la televisión independiente. Los autores nos dieron las gracias en The Economic Journal en 2026."
+      },
+      "citations": {
+        "heading": "Dónde citan mis textos",
+        "text": "RAND citó mi investigación sobre las campañas de influencia en el extranjero y el manual Russian Politics Today, mi columna sobre los canales anónimos de Telegram. En la Universidad Brown, John Savage incluyó mi ensayo sobre el control de internet entre las fuentes para un trabajo de investigación."
       }
     }
   },
@@ -85,7 +105,15 @@ export default {
     "sections": {
       "workshops": {
         "heading": "Temas",
-        "text": "Dirección de redacciones, nuevas audiencias, propaganda, IA y confianza, u otro tema de interés para tu público. He sido mentor de editores y cofundé una escuela gratuita de periodismo en Vilna."
+        "text": "Dirección de redacciones, nuevas audiencias, propaganda, IA y confianza, u otro tema de interés para tu público."
+      },
+      "seminars": {
+        "heading": "Praga y Vilna",
+        "text": "En 2018 impartí clases en la primera escuela de verano Borís Nemtsov en Praga. En 2024 expliqué en el seminario Parallel Societies de Vilna cómo Volna pasó de ser un canal local de noticias a una red internacional."
+      },
+      "teen-media-lab": {
+        "heading": "Teen Media Lab",
+        "text": "He sido mentor de editores y cofundé una escuela gratuita de periodismo en Vilna. Un grupo de alumnos de nuestra escuela de periodismo en Vilna creó SINIČKA para adolescentes que acaban de llegar a Lituania."
       }
     }
   },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-21",
   "items": [
     {
       "id": "de-001",
@@ -1815,7 +1815,7 @@
     {
       "id": "de-047",
       "language": "DE",
-      "status": "draft",
+      "status": "ready",
       "date": "2012-09-21",
       "source": "Vedomosti",
       "url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
@@ -1823,36 +1823,27 @@
       "registry_id": 15,
       "registry_priority": "P1",
       "registry_note": "Opinion",
-      "topic": "signierter kommentar",
-      "title": "Signierte Kolumne in Vedomosti",
-      "digest": "signierter kommentar ueber Evidenz, Chronologie und nachvollziehbare Quellen eingeordnet wird. Die Zusammenfassung fuehrt ueber klare Zeitpunkte, identifizierbare Akteure und publikationsgebundenes Framing durch den Fall, sodass Fakten und Deutung nicht vermischt werden. Verkuerzende Etiketten werden vermieden; stattdessen wird gezeigt, wie Formulierungen Vertrauen in angespannten Informationslagen beeinflussen.",
-      "quote": "\"Der Schwerpunkt liegt auf signierter kommentar, mit benannten Akteuren und Ereignissen\" - Vedomosti",
-      "summary": "Dieser Beitrag in Vedomosti (2012-09-21) untersucht einen konkreten Fall mit Bezug zu Ilia Klishin und ordnet das Thema signierter kommentar ein. Signierter kommentar ueber Evidenz, Chronologie und nachvollziehbare Quellen eingeordnet wird.",
-      "key_ideas": [
-        "Vedomosti 2012 09 21 ordnet vedomosti mit benannten Akteuren und Entscheidungen ein",
-        "Der Text verknuepft 2012 mit Vertrauen und oeffentlicher Deutung",
-        "Der Zeitkontext erklaert Ursachen Folgen und Bedeutung rund um effects"
-      ],
-      "quotes": [
-        "\"Der Schwerpunkt liegt auf signierter kommentar, mit benannten Akteuren und Ereignissen\" - Vedomosti",
-        "\"signierter kommentar ueber Evidenz Chronologie und nachvollziehbare Quellen eingeordnet wird\" - Vedomosti",
-        "\"Die Zusammenfassung fuehrt ueber klare Zeitpunkte identifizierbare Akteure und publikationsgebundenes Framing durch\" - Vedomosti"
-      ],
-      "value_context": "Als datierte Quelle aus Vedomosti hilft diese Karte Chronologie Akteure und Kausalbezuge zu signierter kommentar nachzuvollziehen damit Aussagen zwischen Sprachen und Archiven sauber verglichen werden koennen.",
+      "topic": "digital propaganda",
+      "title": "Wie ein Hashtag gegen eine Moskauer Demonstration zum Trend wurde",
+      "digest": "Im September 2012 untersuchte Ilia Klishin fast 7.000 Tweets und Retweets gegen eine Demonstration in Moskau. Dabei stieß er Hunderte Male auf dieselbe Nachricht.",
+      "summary": "Im September 2012 untersuchte Ilia Klishin fast 7.000 Tweets und Retweets gegen eine Demonstration in Moskau. Dabei stieß er Hunderte Male auf dieselbe Nachricht.",
       "semantic_tags": [
         "Ilia Klishin",
         "Vedomosti",
-        "signierter kommentar",
-        "language-de",
-        "source-verification",
-        "reference-7",
-        "reference-0",
-        "year-2012",
+        "Twitter",
         "2012"
       ],
       "source_en_id": "en-047",
       "slug": "de-047-signierter-beitrag-in-vedomosti-molodogvardejcy-kardinala",
-      "role": "author"
+      "role": "author",
+      "content_class": "writing",
+      "sourceLanguage": "ru",
+      "sourceTitle": "Молодогвардейцы кардинала",
+      "sourcePublishedAt": "2012-09-21",
+      "annotationPublishedAt": "2026-12-21",
+      "annotationParagraphs": [
+        "Viele Konten gehörten Mitgliedern einer regierungsnahen Jugendorganisation. Klishin kam zu dem Schluss, dass sie den Hashtag durch von Hand verfasste Beiträge in die Trends gebracht hatten."
+      ]
     },
     {
       "id": "de-048",
@@ -6077,7 +6068,14 @@
         "The Guardian’s Wolfgang Blau told Klishin about an influx of pro-Kremlin messages in German-language discussions. The campaign documents Klishin reviewed also recorded a problem for the organizers: readers sometimes spotted the paid comments."
       ],
       "role": "author",
-      "sourceTitle": "Лайки на Запад"
+      "sourceTitle": "Лайки на Запад",
+      "translation": {
+        "language": "en",
+        "date": "2014-05-21",
+        "url": "https://www.themoscowtimes.com/2014/05/21/the-kremlins-trolls-go-west-a35651",
+        "title": "The Kremlin’s Trolls Go West",
+        "publisher": "The Moscow Times"
+      }
     },
     {
       "id": "en-010",
@@ -6376,7 +6374,7 @@
       "source": "The Moscow Times",
       "topic": "disinformation analysis",
       "title": "The Kremlin’s Trolls Go West",
-      "digest": "By 2014, Kremlin troll methods were moving from domestic manipulation to Western audiences. Coordinated online influence was already becoming an external campaign, not just an internal propaganda tool.",
+      "digest": "In May 2014, Ilya Klishin reported how Russian contractors studied the audiences and comment policies of US news sites. The Moscow Times published this English version of his column for Vedomosti.",
       "quote": "\"The Kremlin’s Trolls Go West\" - The Moscow Times",
       "url": "https://www.themoscowtimes.com/2014/05/21/the-kremlins-trolls-go-west-a35651",
       "copies": {
@@ -6384,7 +6382,7 @@
         "DE": "de-014",
         "ES": "es-029"
       },
-      "summary": "By 2014, Kremlin troll methods were moving from domestic manipulation to Western audiences. Coordinated online influence was already becoming an external campaign, not just an internal propaganda tool.",
+      "summary": "In May 2014, Ilya Klishin reported how Russian contractors studied the audiences and comment policies of US news sites. The Moscow Times published this English version of his column for Vedomosti.",
       "key_ideas": [],
       "quotes": [
         "\"The Kremlin’s Trolls Go West\" - The Moscow Times",
@@ -6406,7 +6404,8 @@
       ],
       "slug": "en-018-early-warning-analysis-on-russian-troll-expansion",
       "role": "author",
-      "sourceLanguage": "en"
+      "sourceLanguage": "en",
+      "translationOfId": "en-009"
     },
     {
       "id": "en-019",
@@ -7521,7 +7520,7 @@
     {
       "id": "en-047",
       "language": "EN",
-      "status": "draft",
+      "status": "ready",
       "date": "2012-09-21",
       "source": "Vedomosti",
       "url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
@@ -7529,31 +7528,14 @@
       "registry_id": 15,
       "registry_priority": "P1",
       "registry_note": "Opinion",
-      "topic": "authored commentary",
-      "title": "Signed column in Vedomosti",
-      "digest": "The narrative avoids reductive labels and shows how wording choices can widen or narrow trust gaps in high-pressure media cycles. This card summarizes \"Authored Commentary: Vedomosti (2012-09-21) - Opinion\" published by Vedomosti on 2012-09-21. The core topic is authored commentary, framed through identifiable actors, dated events, and wording used in the source publication.",
-      "quote": "\"It structures the topic with explicit dates identifiable actors and source\" - Vedomosti",
-      "summary": "The narrative avoids reductive labels and shows how wording choices can widen or narrow trust gaps in high-pressure media cycles.",
-      "key_ideas": [
-        "Vedomosti 2012 09 21 frames vedomosti through named actors and decisions",
-        "The text links 2012 to trust shifts and interpretation",
-        "Period context explains causes effects and stakes around effects"
-      ],
-      "quotes": [
-        "\"It structures the topic with explicit dates identifiable actors and source\" - Vedomosti",
-        "\"The narrative avoids reductive labels and shows how wording choices can widen\" - Vedomosti",
-        "\"This card summarizes Authored Commentary Vedomosti 2012\" - Vedomosti"
-      ],
-      "value_context": "As a dated source from Vedomosti this card helps verify chronology actors and causal framing around authored commentary useful for comparing claims across multilingual materials and public records.",
+      "topic": "digital propaganda",
+      "title": "Who put a Moscow protest hashtag on Twitter’s trending list?",
+      "digest": "In September 2012, Ilia Klishin examined nearly 7,000 tweets and retweets attacking a Moscow protest. He found one message repeated hundreds of times.",
+      "summary": "In September 2012, Ilia Klishin examined nearly 7,000 tweets and retweets attacking a Moscow protest. He found one message repeated hundreds of times.",
       "semantic_tags": [
         "Ilia Klishin",
         "Vedomosti",
-        "authored commentary",
-        "language-en",
-        "source-verification",
-        "reference-7",
-        "reference-0",
-        "year-2012",
+        "Twitter",
         "2012"
       ],
       "copies": {
@@ -7562,7 +7544,15 @@
         "ES": "es-047"
       },
       "slug": "en-047-molodogvardejcy-kardinala-vedomosti",
-      "role": "author"
+      "role": "author",
+      "content_class": "writing",
+      "sourceLanguage": "ru",
+      "sourceTitle": "Молодогвардейцы кардинала",
+      "sourcePublishedAt": "2012-09-21",
+      "annotationPublishedAt": "2026-12-21",
+      "annotationParagraphs": [
+        "Many of the accounts belonged to activists in a pro-government youth movement. Klishin argued that people posting by hand could push a hashtag up the rankings."
+      ]
     },
     {
       "id": "en-048",
@@ -10932,7 +10922,15 @@
         "ES": "es-123"
       },
       "role": "author",
-      "sourceLanguage": "ru"
+      "sourceLanguage": "ru",
+      "sourceTitle": "Экономический ГУЛАГ: зачем расстреливать оппозицию, если можно ее просто обанкротить",
+      "translation": {
+        "language": "en",
+        "date": "2019-10-30",
+        "url": "https://www.themoscowtimes.com/2019/10/30/how-putin-is-bankrupting-the-russian-opposition-a67971",
+        "title": "How Putin Is Bankrupting the Russian Opposition",
+        "publisher": "The Moscow Times"
+      }
     },
     {
       "id": "en-124",
@@ -11245,7 +11243,8 @@
         "ES": "es-135"
       },
       "role": "author",
-      "sourceLanguage": "en"
+      "sourceLanguage": "en",
+      "translationOfId": "en-123"
     },
     {
       "id": "en-136",
@@ -13510,7 +13509,7 @@
     {
       "id": "es-047",
       "language": "ES",
-      "status": "draft",
+      "status": "ready",
       "date": "2012-09-21",
       "source": "Vedomosti",
       "url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
@@ -13518,36 +13517,27 @@
       "registry_id": 15,
       "registry_priority": "P1",
       "registry_note": "Opinion",
-      "topic": "comentario firmado",
-      "title": "Columna firmada en Vedomosti",
-      "digest": "comentario firmado se enmarca con evidencia, cronologia y atribucion verificable. El resumen organiza el material con hitos fechados, actores nombrados y marco de publicacion, de modo que afirmaciones factuales y lectura interpretativa no se confundan. Se evitan etiquetas simplificadoras y se explica como el encuadre verbal puede ampliar o reducir brechas de confianza en ciclos de alta tension mediatica.",
-      "quote": "\"El foco principal es comentario firmado, con actores y hechos identificados\" - Vedomosti",
-      "summary": "Este texto de Vedomosti (2012-09-21) examina un caso concreto vinculado con Ilia Klishin y ubica el tema comentario firmado. Comentario firmado se enmarca con evidencia, cronologia y atribucion verificable.",
-      "key_ideas": [
-        "Vedomosti 2012 09 21 ubica vedomosti con actores nombrados y decisiones",
-        "El texto conecta 2012 con confianza publica e interpretacion",
-        "El contexto del periodo explica causas efectos y alcance de effects"
-      ],
-      "quotes": [
-        "\"El foco principal es comentario firmado, con actores y hechos identificados\" - Vedomosti",
-        "\"comentario firmado se enmarca con evidencia cronologia y atribucion verificable\" - Vedomosti",
-        "\"El resumen organiza el material con hitos fechados actores nombrados y marco\" - Vedomosti"
-      ],
-      "value_context": "Esta tarjeta aporta valor para revision de timeline Vedomosti 2012 09 21 documenta actores formulaciones y efectos en comentario firmado separando hechos verificables de interpretaciones en debates relacionados.",
+      "topic": "digital propaganda",
+      "title": "Cómo una etiqueta contra una protesta en Moscú se convirtió en tendencia",
+      "digest": "En septiembre de 2012, Ilia Klishin examinó casi 7.000 tuits y retuits contra una protesta en Moscú. Encontró el mismo mensaje cientos de veces.",
+      "summary": "En septiembre de 2012, Ilia Klishin examinó casi 7.000 tuits y retuits contra una protesta en Moscú. Encontró el mismo mensaje cientos de veces.",
       "semantic_tags": [
         "Ilia Klishin",
         "Vedomosti",
-        "comentario firmado",
-        "language-es",
-        "source-verification",
-        "reference-7",
-        "reference-0",
-        "year-2012",
+        "Twitter",
         "2012"
       ],
       "source_en_id": "en-047",
       "slug": "es-047-texto-firmado-en-vedomosti-molodogvardejcy-kardinala",
-      "role": "author"
+      "role": "author",
+      "content_class": "writing",
+      "sourceLanguage": "ru",
+      "sourceTitle": "Молодогвардейцы кардинала",
+      "sourcePublishedAt": "2012-09-21",
+      "annotationPublishedAt": "2026-12-21",
+      "annotationParagraphs": [
+        "Muchas cuentas pertenecían a activistas de un movimiento juvenil afín al Gobierno. Según Klishin, consiguieron que la etiqueta fuera tendencia publicando los mensajes a mano."
+      ]
     },
     {
       "id": "es-048",
@@ -19238,7 +19228,7 @@
     {
       "id": "fr-047",
       "language": "FR",
-      "status": "draft",
+      "status": "ready",
       "date": "2012-09-21",
       "source": "Vedomosti",
       "url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
@@ -19246,36 +19236,27 @@
       "registry_id": 15,
       "registry_priority": "P1",
       "registry_note": "Opinion",
-      "topic": "commentaire signe",
-      "title": "Chronique signee dans Vedomosti",
-      "digest": "commentaire signe est cadre par preuves, chronologie et attribution verificable. La structure met en avant reperes chronologiques, acteurs identifies et cadre de publication, pour maintenir une separation nette entre constat factuel et commentaire. La formulation evite les etiquettes reductrices et montre comment le choix des mots influence la confiance en periode de tension mediatique.",
-      "quote": "\"Le coeur du texte concerne commentaire signe, avec acteurs et faits identifies\" - Vedomosti",
-      "summary": "Ce texte de Vedomosti (2012-09-21) examine un cas concret lie a Ilia Klishin et situe les enjeux du theme commentaire signe. Commentaire signe est cadre par preuves, chronologie et attribution verificable. Chaine causale: cadrage de vedomosti, dynamique de commentaire signe, puis effets observables sur confiance et reactions.",
-      "key_ideas": [
-        "Vedomosti 2012 09 21 situe vedomosti avec acteurs nommes et decisions",
-        "Le texte relie 2012 a confiance publique et interpretation factuelle",
-        "Le contexte de periode explique causes effets et enjeux autour de effects"
-      ],
-      "quotes": [
-        "\"Le coeur du texte concerne commentaire signe, avec acteurs et faits identifies\" - Vedomosti",
-        "\"commentaire signe est cadre par preuves chronologie et attribution verificable\" - Vedomosti",
-        "\"La structure met en avant reperes chronologiques acteurs identifies et cadre de\" - Vedomosti"
-      ],
-      "value_context": "",
+      "topic": "digital propaganda",
+      "title": "Comment un mot-dièse hostile à une manifestation à Moscou est devenu viral",
+      "digest": "En septembre 2012, Ilia Klishin a examiné près de 7 000 tweets et retweets hostiles à une manifestation à Moscou. Il a retrouvé le même message des centaines de fois.",
+      "summary": "En septembre 2012, Ilia Klishin a examiné près de 7 000 tweets et retweets hostiles à une manifestation à Moscou. Il a retrouvé le même message des centaines de fois.",
       "semantic_tags": [
         "Ilia Klishin",
         "Vedomosti",
-        "commentaire signe",
-        "language-fr",
-        "source-verification",
-        "reference-7",
-        "reference-0",
-        "year-2012",
+        "Twitter",
         "2012"
       ],
       "source_en_id": "en-047",
       "slug": "fr-047-texte-signe-dans-vedomosti-molodogvardejcy-kardinala",
-      "role": "author"
+      "role": "author",
+      "content_class": "writing",
+      "sourceLanguage": "ru",
+      "sourceTitle": "Молодогвардейцы кардинала",
+      "sourcePublishedAt": "2012-09-21",
+      "annotationPublishedAt": "2026-12-21",
+      "annotationParagraphs": [
+        "De nombreux comptes appartenaient à des militants d’un mouvement de jeunesse proche du pouvoir. Selon Klishin, ils avaient hissé le mot-dièse parmi les tendances en publiant les messages à la main."
+      ]
     },
     {
       "id": "fr-048",

@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import { EDITORIAL_TOPICS, TOPIC_PAGES, VOLNA_INTERVIEW } from "./editorial-topics.mjs";
-import { PROFESSIONAL_PAGES, PROJECT_SOURCES, SCHOOL_ACCOUNT } from "./professional-pages.mjs";
+import { PROFESSIONAL_PAGES, PROJECT_SOURCES, SCHOOL_ACCOUNT, SOURCES } from "./professional-pages.mjs";
 import { SITE_CLUSTERS, LOCAL_PAGES, PRIMARY_LANGUAGES, LANGUAGE_NAMES, SITE_LANGUAGES, sectionUrl } from "./site-languages.mjs";
 import { renderLocalPage, localCopy, proofGroups } from "./localized-pages.mjs";
 import crypto from "node:crypto";
@@ -413,8 +413,8 @@ const INTERVIEWS_PAGE_CONFIG = {
       },
       features: {
         id: "interviews-features-title",
-        title: "English-language and feature materials",
-        intro: "English-language features and public references with direct participation.",
+        title: "In the press",
+        intro: "Profiles, reporting and expert commentary.",
       },
       archive: {
         id: "interviews-archive-title",
@@ -451,8 +451,8 @@ const INTERVIEWS_PAGE_CONFIG = {
       },
       features: {
         id: "interviews-features-title",
-        title: "Matériaux anglophones et formats longs",
-        intro: "Formats longs et références publiques avec participation directe.",
+        title: "Dans la presse",
+        intro: "Portraits, reportages et avis d’expert.",
       },
       archive: {
         id: "interviews-archive-title",
@@ -489,8 +489,8 @@ const INTERVIEWS_PAGE_CONFIG = {
       },
       features: {
         id: "interviews-features-title",
-        title: "Englischsprachige und Feature-Materialien",
-        intro: "Englischsprachige Formate und längere Stücke mit direkter Beteiligung.",
+        title: "In der Presse",
+        intro: "Porträts, Reportagen und Einschätzungen.",
       },
       archive: {
         id: "interviews-archive-title",
@@ -527,8 +527,8 @@ const INTERVIEWS_PAGE_CONFIG = {
       },
       features: {
         id: "interviews-features-title",
-        title: "Materiales en inglés y formatos largos",
-        intro: "Formatos largos y referencias públicas con participación directa.",
+        title: "En la prensa",
+        intro: "Perfiles, reportajes y comentarios de experto.",
       },
       archive: {
         id: "interviews-archive-title",
@@ -620,6 +620,9 @@ const parseInterviewTimestamp = (raw = "") => {
 const inferInterviewOutlet = (url = "") => {
   const value = String(url || "").trim().toLowerCase();
   if (!value) return "External source";
+  if (value.includes("groene.nl/")) return "De Groene Amsterdammer";
+  if (value.includes("ara.cat/")) return "ARA";
+  if (value.includes("bx8mv4fw2xi")) return "Delfi";
   if (value.includes("youtube.com")) return "YouTube";
   if (value.includes("podcasts.apple.com")) return "Apple Podcasts";
   if (value.includes("semnasem.org")) return "7x7";
@@ -2642,6 +2645,7 @@ const buildSelectedEditorialRoutesSchema = (entries, idToPostPath = new Map()) =
 
 const buildSelectedAllDefaultState = (entries, idToPostPath = new Map()) => {
   const items = entries
+    .filter(({ item }) => !item.translation?.noteId)
     .filter((entry) => normalizeLang(entry?.item?.language) === "EN")
     .filter((entry) => isPublicRenderableItem(entry?.item))
     .filter((entry) => normalizeCardRole(entry?.item?.role) === CONTENT_ROLE.AUTHORED)
@@ -2661,6 +2665,7 @@ const buildSelectedAllDefaultState = (entries, idToPostPath = new Map()) => {
         role: CONTENT_ROLE.AUTHORED,
         title: resolveDisplayTitle(item),
         summary: sanitizeSelectedIntro(previewSummary(item, { maxSentences: 2 }), item),
+        originalEdition: item.originalEdition,
         url,
         sourceUrl,
       };
@@ -2671,7 +2676,9 @@ const buildSelectedAllDefaultState = (entries, idToPostPath = new Map()) => {
     .map((item, index) => {
       const sourceLink =
         item.sourceUrl && item.sourceUrl !== item.url
-          ? ` · <a href="${htmlEscape(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">Original source</a>`
+          ? item.originalEdition
+            ? ` · <a href="${htmlEscape(item.sourceUrl)}" hreflang="en">English</a> · <a href="${htmlEscape(item.originalEdition.url)}" hreflang="ru">Original (RU)</a>`
+            : ` · <a href="${htmlEscape(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">Original source</a>`
           : "";
       const featuredClass = index === 0 ? " selected-all-card-featured" : "";
       const typeLabel = htmlEscape(materialKindLabel(item, "en"));
@@ -2732,6 +2739,7 @@ const dedupeSelectedArchiveItems = (items = []) => {
 
 const buildSelectedArchiveSchemaSummary = (entries = [], idToPostPath = new Map(), publicInterviews = { items: [] }) => {
   const digestItems = entries
+    .filter(({ item }) => !item.translation?.noteId)
     .filter((entry) => normalizeLang(entry?.item?.language) === "EN")
     .filter((entry) => isPublicRenderableItem(entry?.item))
     .map((entry) => {
@@ -2742,6 +2750,7 @@ const buildSelectedArchiveSchemaSummary = (entries = [], idToPostPath = new Map(
         role: normalizeCardRole(item?.role),
         summary: normalizeText(item?.summary || item?.digest || ""),
         url: canonicalUrl(`posts/${idToPostPath.get(id) || entry.postPath}`),
+        originalNote: item.originalEdition?.noteUrl,
         sourceUrl: publicSourceUrl(item?.url || ""),
         format: item.format || "text",
       };
@@ -2813,7 +2822,7 @@ ${SELECTED_ALL_GRID_END}
         </div>
         <details class="archive-complete">
           <summary>Complete archive (${archiveItems.length} materials)</summary>
-          <ul>${archiveItems.map((item) => `<li><a href="${htmlEscape(item.url)}">${htmlEscape(item.title)}</a> <span>${htmlEscape(buildRoleBadgeSpec(item.role).label)}</span></li>`).join("\n")}</ul>
+          <ul>${archiveItems.map((item) => `<li><a href="${htmlEscape(item.url)}">${htmlEscape(item.title)}</a>${item.originalNote ? ` · <a href="${htmlEscape(item.originalNote)}">Russian edition</a>` : ""} <span>${htmlEscape(buildRoleBadgeSpec(item.role).label)}</span></li>`).join("\n")}</ul>
         </details>
       </section>`;
 };
@@ -3800,9 +3809,9 @@ const buildHomeRenderedCardHtml = (entry, variant, locale = "en", brokenSourceUr
   const feedLang = normalizeLang(locale);
   const showLangTag = Boolean(lang && lang !== feedLang);
   const materialLabel = htmlEscape(materialKindLabel(item, locale));
-  const title = htmlEscape(cleanDisplayTitle(item?.title || ""));
   const edition = item.translation?.language === locale && !brokenSourceUrls.has(item.translation.url) ? item.translation : null;
-  const meta = htmlEscape(composeCardMeta(edition ? { ...item, date: edition.date } : item));
+  const title = htmlEscape(cleanDisplayTitle(edition?.title || item?.title || ""));
+  const meta = htmlEscape(composeCardMeta(edition ? { ...item, date: edition.date, source: edition.publisher || item.source } : item));
   const primaryUrl = edition?.url || getHomeEntryPrimaryUrl(entry, brokenSourceUrls);
   const sourceUrl = getHomeEntryPrimarySourceUrl(entry);
   const noteUrl = getHomeEntryNoteUrl(entry);
@@ -3823,6 +3832,9 @@ const buildHomeRenderedCardHtml = (entry, variant, locale = "en", brokenSourceUr
   const links = [];
   if (showNoteCta) {
     links.push(`<a class="card-link" href="${htmlEscape(noteUrl)}">${htmlEscape(copy.openNote)}</a>`);
+  }
+  if (edition && locale === "en") {
+    links.push(`<a class="card-link-secondary" href="${htmlEscape(edition.url)}" hreflang="en">Read in English</a>`);
   }
   if (showSourceCta) {
     links.push(
@@ -4743,13 +4755,10 @@ const professionalCitations = (entries) => {
         normalizeCardRole(item.role) !== CONTENT_ROLE.AUTHORED || !item.source) continue;
     const original = publicSourceUrl(item.originalSourceUrl || item.url);
     if (!original) continue;
-    const publisher = {
-      "@type": "Organization",
-      "@id": buildSourceEntityId(item.source, original),
-      name: item.source,
-    };
-    const addEdition = (url, name, date, language) => {
+    if (item.originalEdition) continue; // Registered with the original below.
+    const addEdition = (url, name, date, language, outlet = item.source) => {
       if (!url || !name || !date || !language) return;
+      const publisher = { "@type": "Organization", "@id": buildSourceEntityId(outlet, url), name: outlet };
       works.set(url, {
         "@type": "Article", "@id": url, url, name, datePublished: date, inLanguage: language,
         author: { "@id": PERSON_ID }, publisher,
@@ -4759,7 +4768,7 @@ const professionalCitations = (entries) => {
     const edition = item.translation;
     if (edition) {
       const url = publicSourceUrl(edition.url);
-      addEdition(url, edition.title, edition.date, edition.language);
+      addEdition(url, edition.title, edition.date, edition.language, edition.publisher);
       if (!works.has(original) || !works.has(url) || original === url) throw new Error("Invalid edition: " + item.id);
       const ref = ({ "@id": id, name, inLanguage, datePublished }) =>
         ({ "@type": "Article", "@id": id, url: id, name, inLanguage, datePublished });
@@ -4770,13 +4779,27 @@ const professionalCitations = (entries) => {
   return works;
 };
 
+const citedWorks = new Map([
+  [SOURCES.rand, SOURCES.west],
+  [SOURCES.brown, "https://carnegieendowment.org/posts/2016/01/web-of-control-the-future-of-the-russian-internet"],
+  [SOURCES.cup, "https://www.themoscowtimes.com/2020/09/28/anonymous-telegram-channels-are-shaping-russias-reality-a71588"],
+]);
+
 const evidenceFor = (href, works) => {
   if (works.has(href)) return works.get(href);
   if (href === SCHOOL_ACCOUNT) {
     return { "@type": "SocialMediaPosting", "@id": href, url: href, author: { "@id": PERSON_ID } };
   }
   const name = PROJECT_SOURCES.get(href);
-  if (name) return { "@type": "CreativeWork", "@id": href, url: href, publisher: { "@type": "Organization", name } };
+  if (!name) return;
+  const cited = citedWorks.get(href);
+  if (cited && !works.has(cited)) throw new Error("Missing cited work: " + cited);
+  return {
+    "@type": href === SOURCES.ej ? "ScholarlyArticle" : "CreativeWork",
+    "@id": href, url: href, publisher: { "@type": "Organization", name },
+    ...(cited ? { citation: works.get(cited) } : {}),
+    ...(href === SOURCES.ej ? { mentions: { "@id": PERSON_ID } } : {}),
+  };
 };
 
 const homepageCitations = (html, works) => [
@@ -5019,9 +5042,15 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
           "@id": originalSourceLink,
           url: originalSourceLink,
           name: item.sourceTitle || displayTitle,
+          translationOfWork: item.originalEdition ? {
+            "@type": "CreativeWork", "@id": item.originalEdition.url, url: item.originalEdition.url,
+            name: item.originalEdition.title, inLanguage: item.originalEdition.language,
+            publisher: { "@type": "Organization", name: item.originalEdition.publisher },
+          } : undefined,
           workTranslation: edition ? {
             "@type": "CreativeWork",
             "@id": edition.url,
+            publisher: edition.publisher ? { "@type": "Organization", name: edition.publisher } : undefined,
             translationOfWork: { "@id": originalSourceLink },
             name: edition.title,
             url: edition.url,
@@ -5038,6 +5067,9 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
   const articleAuthor = normalizedRole === CONTENT_ROLE.AUTHORED ? { "@id": PERSON_ID } : undefined;
   const sourceCtaHtml = sourceLink
     ? `\n        <p class="source"><a href="${htmlEscape(sourceLink)}" rel="noreferrer" target="_blank">${htmlEscape(sourceCtaLabel)}${edition ? " (" + htmlEscape(item.sourceLanguage.toUpperCase()) + ")" : ""}</a></p>`
+    : "";
+  const originalEditionLink = item.originalEdition
+    ? `\n        <p class="meta"><a href="${htmlEscape(item.originalEdition.url)}" hreflang="ru">Russian original · ${htmlEscape(item.originalEdition.publisher)}</a></p>`
     : "";
   const jsonLd = {
     "@context": "https://schema.org",
@@ -5119,7 +5151,7 @@ const buildPostHtml = (item, postPath, idToPostPath, idToCluster, entries, idToS
         <section>
           <p class="post-summary">${htmlEscape(summary)}</p>
           ${(item.annotationParagraphs || []).map((paragraph) => `<p>${htmlEscape(paragraph)}</p>`).join("\n")}
-        </section>${sourceCtaHtml}${edition ? `\n        <p class="meta"><a href="${htmlEscape(edition.url)}" hreflang="${htmlEscape(edition.language)}">${htmlEscape(new Intl.DisplayNames([htmlLang], {type: "language"}).of(edition.language))}</a> · ${htmlEscape(edition.date)}</p>` : ""}
+        </section>${sourceCtaHtml}${originalEditionLink}${edition ? `\n        <p class="meta"><a href="${htmlEscape(edition.url)}" hreflang="${htmlEscape(edition.language)}">${htmlEscape(new Intl.DisplayNames([htmlLang], {type: "language"}).of(edition.language))}${edition.publisher ? " · " + htmlEscape(edition.publisher) : ""}</a> · ${htmlEscape(edition.date)}</p>` : ""}
         <section class="post-related">
           <h2>${htmlEscape(postLabels.continueOnSite)}</h2>
           <ul class="post-routes">${topicRoute ? `\n            ${topicRoute}` : ""}
@@ -5579,6 +5611,23 @@ const main = async () => {
     ? entries.filter((entry) => !shouldCompileItem(entry?.item, { production: true }))
     : [];
   const idToPostPath = new Map(compiledEntries.map((entry) => [entry.item.id, entry.postPath]));
+  // Two notes may cover one column. Retain both URLs, but count the work once in Selected.
+  const byId = new Map(publicEntries.map(({ item }) => [item.id, item]));
+  for (const { item } of publicEntries) {
+    if (!item.translationOfId) continue;
+    const original = byId.get(item.translationOfId);
+    if (!original?.translation || original.translation.url !== item.url ||
+        original.translation.language !== item.sourceLanguage || original.translation.publisher !== item.source ||
+        original.translation.date !== item.date || original.role !== item.role ||
+        original.sourceLanguage !== "ru" || item.sourceLanguage !== "en") {
+      throw new Error("Mismatched edition: " + item.id);
+    }
+    original.translation.noteId = item.id;
+    item.originalEdition = {
+      title: original.sourceTitle, language: original.sourceLanguage, publisher: original.source,
+      url: original.url, noteUrl: canonicalUrl("posts/" + idToPostPath.get(original.id)),
+    };
+  }
   const publicInterviews = buildPublicInterviewsDataset(sourceUrlHealth);
   await updateInterviewPages(sourceUrlHealth);
   await updateSelectedWorkPage(publicEntries, idToPostPath, publicInterviews);

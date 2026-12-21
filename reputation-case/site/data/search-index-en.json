@@ -2,10 +2,10 @@
   "locale": "en",
   "generated_at": "2026-12-09T00:00:00.000Z",
   "counts": {
-    "total": 115,
-    "posts": 57,
-    "selected": 42,
-    "interviews": 16
+    "total": 119,
+    "posts": 58,
+    "selected": 43,
+    "interviews": 18
   },
   "items": [
     {
@@ -126,6 +126,30 @@
       "content_id": "content:en-156"
     },
     {
+      "id": "interview-en-1",
+      "content_id": "interview:53b8b95c762f0bc3",
+      "type": "interview",
+      "language": "EN",
+      "locale": "en",
+      "status": "published",
+      "surface": "public",
+      "role": "quoted",
+      "title": "Was Russia behind the youth protests in European cities?",
+      "summary": "In ARA, Klishin explains why evidence that a network amplified a call to protest does not tell us who organised the protest.",
+      "context": "",
+      "topic": "In the press",
+      "source": "ARA",
+      "date": "2026-10-31",
+      "display_date": "October 31, 2026",
+      "material_type": "Feature",
+      "url": "https://www.ara.cat/internacional/europa/russia-darrere-protestes-dels-joves-ciutats-europees_1_5894166.html",
+      "source_url": "https://www.ara.cat/internacional/europa/russia-darrere-protestes-dels-joves-ciutats-europees_1_5894166.html",
+      "semantic_tags": [
+        "text",
+        "features"
+      ]
+    },
+    {
       "id": "en-154",
       "content_id": "content:en-154",
       "type": "post",
@@ -243,7 +267,7 @@
       "content_id": "content:en-155"
     },
     {
-      "id": "interview-en-1",
+      "id": "interview-en-2",
       "content_id": "interview:8d1aa6ff459a6b12",
       "type": "interview",
       "language": "EN",
@@ -254,7 +278,7 @@
       "title": "Volna, the news network built for the new Russian diaspora",
       "summary": "Four years after Volna’s launch in Lithuania, Veronica Snoj of The Fix asks Ilia Klishin how local editors in seven countries decide what to cover.",
       "context": "",
-      "topic": "English-language and feature materials",
+      "topic": "In the press",
       "source": "The Fix",
       "date": "2026-09-14",
       "display_date": "September 14, 2026",
@@ -267,32 +291,8 @@
       ]
     },
     {
-      "id": "interview-en-2",
-      "content_id": "interview:7e3a357c3c838049",
-      "type": "interview",
-      "language": "EN",
-      "locale": "en",
-      "status": "published",
-      "surface": "public",
-      "role": "quoted",
-      "title": "Who to Trust? With Ilia Klishin: Debunking Myths About Lithuania and a Guide to Emigration",
-      "summary": "Klishin talks about moving to Lithuania and the gap between what new arrivals hear about the country and what they find there.",
-      "context": "",
-      "topic": "Interviews and conversations",
-      "source": "YouTube",
-      "date": "2025-09-23",
-      "display_date": "September 23, 2025",
-      "material_type": "Video / archive",
-      "url": "https://www.youtube.com/watch?v=Bx8Mv4fW2XI",
-      "source_url": "https://www.youtube.com/watch?v=Bx8Mv4fW2XI",
-      "semantic_tags": [
-        "video",
-        "interviews"
-      ]
-    },
-    {
       "id": "interview-en-3",
-      "content_id": "interview:30a09883795f05d9",
+      "content_id": "interview:357d7482ecf54f8c",
       "type": "interview",
       "language": "EN",
       "locale": "en",
@@ -307,8 +307,8 @@
       "date": "2025-09-08",
       "display_date": "September 8, 2025",
       "material_type": "Podcast",
-      "url": "https://podcasts.apple.com/ru/podcast/%D1%82%D0%B2%D0%BE%D1%8F-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0/id1659621302",
-      "source_url": "https://podcasts.apple.com/ru/podcast/%D1%82%D0%B2%D0%BE%D1%8F-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0/id1659621302",
+      "url": "https://podcasts.apple.com/ru/podcast/id1659621302?i=1000725605845",
+      "source_url": "https://podcasts.apple.com/ru/podcast/id1659621302?i=1000725605845",
       "semantic_tags": [
         "podcasts",
         "interviews"
@@ -316,6 +316,30 @@
     },
     {
       "id": "interview-en-4",
+      "content_id": "interview:7e3a357c3c838049",
+      "type": "interview",
+      "language": "EN",
+      "locale": "en",
+      "status": "published",
+      "surface": "public",
+      "role": "quoted",
+      "title": "Who to Trust? With Ilia Klishin: Debunking Myths About Lithuania and a Guide to Emigration",
+      "summary": "Klishin talks about moving to Lithuania and the gap between what new arrivals hear about the country and what they find there.",
+      "context": "",
+      "topic": "Interviews and conversations",
+      "source": "Delfi",
+      "date": "2025-07-01",
+      "display_date": "July 1, 2025",
+      "material_type": "Video / archive",
+      "url": "https://www.youtube.com/watch?v=Bx8Mv4fW2XI",
+      "source_url": "https://www.youtube.com/watch?v=Bx8Mv4fW2XI",
+      "semantic_tags": [
+        "video",
+        "interviews"
+      ]
+    },
+    {
+      "id": "interview-en-5",
       "content_id": "interview:62beaf81b94ef146",
       "type": "interview",
       "language": "EN",
@@ -339,7 +363,7 @@
       ]
     },
     {
-      "id": "interview-en-5",
+      "id": "interview-en-6",
       "content_id": "interview:74b1cddf102f666a",
       "type": "interview",
       "language": "EN",
@@ -364,7 +388,7 @@
       ]
     },
     {
-      "id": "interview-en-6",
+      "id": "interview-en-7",
       "content_id": "interview:27351bf05137ea98",
       "type": "interview",
       "language": "EN",
@@ -388,7 +412,7 @@
       ]
     },
     {
-      "id": "interview-en-7",
+      "id": "interview-en-8",
       "content_id": "interview:fc96a0e772c41728",
       "type": "interview",
       "language": "EN",
@@ -399,7 +423,7 @@
       "title": "Russian Media of the New Diaspora: A Look at Three Projects",
       "summary": "An English feature in The Fix on new Russian-language diaspora media, including Volna.",
       "context": "",
-      "topic": "English-language and feature materials",
+      "topic": "In the press",
       "source": "The Fix",
       "date": "2022-08-22",
       "display_date": "August 22, 2022",
@@ -1179,7 +1203,7 @@
       "content_id": "content:en-030"
     },
     {
-      "id": "interview-en-8",
+      "id": "interview-en-9",
       "content_id": "interview:f1b475884dc2194a",
       "type": "interview",
       "language": "EN",
@@ -1385,7 +1409,7 @@
       "content_id": "content:en-033"
     },
     {
-      "id": "interview-en-9",
+      "id": "interview-en-10",
       "content_id": "interview:74dc7f2812ed2739",
       "type": "interview",
       "language": "EN",
@@ -1396,7 +1420,7 @@
       "title": "Turning a Newspaper Into Toilet Paper: Business Daily Caught Up in Putin's War on Journalism",
       "summary": "Klishin comments on the pressure facing the newsroom of the Russian business daily Vedomosti.",
       "context": "",
-      "topic": "English-language and feature materials",
+      "topic": "In the press",
       "source": "RFE/RL",
       "date": "2020-05-02",
       "display_date": "May 2, 2020",
@@ -1466,7 +1490,7 @@
       "content_id": "content:en-134"
     },
     {
-      "id": "interview-en-10",
+      "id": "interview-en-11",
       "content_id": "interview:c3b8764aa87e8643",
       "type": "interview",
       "language": "EN",
@@ -1477,7 +1501,7 @@
       "title": "A Whole New Ecosystem: Independent Journalism Learns to Survive in Putin's Russia",
       "summary": "A long English feature on how independent journalism adapted under pressure in Russia.",
       "context": "",
-      "topic": "English-language and feature materials",
+      "topic": "In the press",
       "source": "RFE/RL",
       "date": "2020-03-15",
       "display_date": "March 15, 2020",
@@ -1547,7 +1571,7 @@
       "content_id": "content:en-121"
     },
     {
-      "id": "interview-en-11",
+      "id": "interview-en-12",
       "content_id": "interview:b36bf2aaadeb17ed",
       "type": "interview",
       "language": "EN",
@@ -1628,7 +1652,7 @@
       "content_id": "content:en-122"
     },
     {
-      "id": "interview-en-12",
+      "id": "interview-en-13",
       "content_id": "interview:c0e73d1418fe1e8c",
       "type": "interview",
       "language": "EN",
@@ -1878,6 +1902,30 @@
       "url": "https://www.klishin.work/posts/en-136-russias-new-heroes-are-those-who-simply-say-things-as-they-are.html",
       "source_url": "https://www.themoscowtimes.com/2019/09/26/russias-new-heroes-are-those-who-simply-say-things-as-they-are-a67400",
       "content_id": "content:en-136"
+    },
+    {
+      "id": "interview-en-14",
+      "content_id": "interview:26a818da4e11393e",
+      "type": "interview",
+      "language": "EN",
+      "locale": "en",
+      "status": "published",
+      "surface": "public",
+      "role": "quoted",
+      "title": "How the Russian internet lost its freedom",
+      "summary": "For De Groene Amsterdammer, Eva Hartog spoke with Klishin about his blog Epic Hero and the Facebook event he created for a Moscow protest in December 2011.",
+      "context": "",
+      "topic": "In the press",
+      "source": "De Groene Amsterdammer",
+      "date": "2019-04-24",
+      "display_date": "April 24, 2019",
+      "material_type": "Feature",
+      "url": "https://www.groene.nl/artikel/trombose-in-het-vrije-web",
+      "source_url": "https://www.groene.nl/artikel/trombose-in-het-vrije-web",
+      "semantic_tags": [
+        "text",
+        "features"
+      ]
     },
     {
       "id": "en-137",
@@ -2137,7 +2185,7 @@
       ]
     },
     {
-      "id": "interview-en-13",
+      "id": "interview-en-15",
       "content_id": "interview:74bfa0d9230acb92",
       "type": "interview",
       "language": "EN",
@@ -2870,7 +2918,7 @@
       ],
       "x_default": "https://www.klishin.work/posts/en-018-early-warning-analysis-on-russian-troll-expansion.html",
       "title": "The Kremlin’s Trolls Go West",
-      "summary": "By 2014, Kremlin troll methods were moving from domestic manipulation to Western audiences. Coordinated online influence was already becoming an external campaign, not just an internal propaganda tool.",
+      "summary": "In May 2014, Ilya Klishin reported how Russian contractors studied the audiences and comment policies of US news sites. The Moscow Times published this English version of his column for Vedomosti.",
       "context": "",
       "topic": "disinformation analysis",
       "source": "The Moscow Times",
@@ -2899,7 +2947,7 @@
       "surface": "public",
       "role": "authored",
       "title": "The Kremlin’s Trolls Go West",
-      "summary": "By 2014, Kremlin troll methods were moving from domestic manipulation to Western audiences. Coordinated online influence was already becoming an external campaign, not just an internal propaganda tool.",
+      "summary": "In May 2014, Ilya Klishin reported how Russian contractors studied the audiences and comment policies of US news sites. The Moscow Times published this English version of his column for Vedomosti.",
       "context": "",
       "topic": "Information War",
       "source": "Selected Work",
@@ -3270,6 +3318,78 @@
       "content_id": "content:en-132"
     },
     {
+      "id": "en-047",
+      "content_id": "content:en-047",
+      "type": "post",
+      "language": "EN",
+      "locale": "en",
+      "status": "published",
+      "surface": "public",
+      "role": "authored",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html"
+        },
+        {
+          "locale": "fr",
+          "href": "https://www.klishin.work/posts/fr-047-texte-signe-dans-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "de",
+          "href": "https://www.klishin.work/posts/de-047-signierter-beitrag-in-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "es",
+          "href": "https://www.klishin.work/posts/es-047-texto-firmado-en-vedomosti-molodogvardejcy-kardinala.html"
+        }
+      ],
+      "available_locales": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "x_default": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html",
+      "title": "Who put a Moscow protest hashtag on Twitter’s trending list?",
+      "summary": "In September 2012, Ilia Klishin examined nearly 7,000 tweets and retweets attacking a Moscow protest. He found one message repeated hundreds of times.",
+      "context": "",
+      "topic": "digital propaganda",
+      "source": "Vedomosti",
+      "date": "2012-09-21",
+      "display_date": "2012-09-21",
+      "material_type": "Digest card",
+      "url": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html",
+      "source_url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
+      "semantic_tags": [
+        "Ilia Klishin",
+        "Vedomosti",
+        "Twitter",
+        "2012"
+      ]
+    },
+    {
+      "id": "selected-information-war-42",
+      "type": "selected",
+      "language": "EN",
+      "locale": "en",
+      "status": "published",
+      "surface": "public",
+      "role": "authored",
+      "title": "Who put a Moscow protest hashtag on Twitter’s trending list?",
+      "summary": "In September 2012, Ilia Klishin examined nearly 7,000 tweets and retweets attacking a Moscow protest. He found one message repeated hundreds of times.",
+      "context": "",
+      "topic": "Information War",
+      "source": "Selected Work",
+      "date": "2012-09-21",
+      "material_type": "Curated card",
+      "section": "Information War",
+      "section_intro": "Who writes the comments, who hosts the sites, and what happens when an AI assistant cites them?",
+      "url": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html",
+      "source_url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
+      "content_id": "content:en-047"
+    },
+    {
       "id": "en-133",
       "content_id": "content:en-133",
       "type": "post",
@@ -3306,7 +3426,7 @@
       ]
     },
     {
-      "id": "selected-russian-politics-42",
+      "id": "selected-russian-politics-43",
       "type": "selected",
       "language": "EN",
       "locale": "en",
@@ -3327,7 +3447,7 @@
       "content_id": "content:en-133"
     },
     {
-      "id": "interview-en-14",
+      "id": "interview-en-16",
       "content_id": "interview:2571bc90c1109d8a",
       "type": "interview",
       "language": "EN",
@@ -3443,7 +3563,7 @@
       ]
     },
     {
-      "id": "interview-en-15",
+      "id": "interview-en-17",
       "content_id": "interview:7b7b4a1fa96a7896",
       "type": "interview",
       "language": "EN",
@@ -3454,7 +3574,7 @@
       "title": "Russian Police Accused of Scare Tactics Against Protesters' Parents",
       "summary": "The Guardian spoke to Klishin about police visits to the parents of Russian protest organizers.",
       "context": "",
-      "topic": "English-language and feature materials",
+      "topic": "In the press",
       "source": "The Guardian",
       "date": "2012-02-02",
       "display_date": "February 2, 2012",
@@ -3503,7 +3623,7 @@
       ]
     },
     {
-      "id": "interview-en-16",
+      "id": "interview-en-18",
       "content_id": "interview:2cef944f9a69cf16",
       "type": "interview",
       "language": "EN",

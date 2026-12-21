@@ -840,7 +840,7 @@ const checkProfessionalPages = async (issues) => {
           (section.service ? service?.provider?.["@id"] !== PERSON_ID || service?.serviceType !== section.service : service)) {
         pushError(issues, "professional.section", "Section or service mismatch: " + part.url);
       }
-      if (file !== "research/index.html") {
+      if (file !== "research/index.html" || section.links.some(([, href]) => PROJECT_SOURCES.has(href))) {
         if (!validProjectSources(section.links, part, html)) {
           pushError(issues, "professional.evidence", "Project evidence or attribution mismatch: " + part.url);
         }
@@ -1352,17 +1352,18 @@ const checkHtmlSeoSemantics = async (items, issues) => {
           const parts = page?.hasPart || [];
           if (!sections.length || parts.length !== sections.length || sections.some(({ id, service, links }, i) =>
             !main.includes(`id="${id}"`) || parts[i]?.url !== expected[lang] + "#" + id ||
-            (cluster.name !== "research" && !validProjectSources(links, parts[i], main)) ||
+            ((cluster.name !== "research" || links.some(([, href]) => PROJECT_SOURCES.has(href))) &&
+              !validProjectSources(links, parts[i], main)) ||
             (service && (parts[i]?.mainEntity?.provider?.["@id"] !== PERSON_ID ||
               parts[i]?.mainEntity?.serviceType !== serviceName(lang, id)))) ||
             !main.includes('href="mailto:') || !main.includes(`href="${sectionUrl("contact", lang)}"`)) {
             pushError(issues, "professional.locale", "Missing section, service or contact: " + section);
           }
           if (cluster.name === "research") {
-            const works = parts.flatMap(part => part.citation || []);
-            if (new Set(works.map(work => work.url)).size !== 6 ||
+            const works = parts.flatMap(part => part.citation || []).filter(work => !PROJECT_SOURCES.has(work.url));
+            if (new Set(works.map(work => work.url)).size !== 8 ||
                 works.some(work => work.author?.["@id"] !== PERSON_ID || !main.includes(`href="${work.url}"`))) {
-              pushError(issues, "professional.reading", "Expected six linked authored works: " + section);
+              pushError(issues, "professional.reading", "Expected eight linked authored works: " + section);
             }
           }
         }

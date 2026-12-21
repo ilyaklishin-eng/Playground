@@ -1,5 +1,27 @@
 export const interviews = [
   {
+    date: "2026-10-31",
+    displayDate: "31 октября 2026",
+    language: "Catalan",
+    format: "Feature",
+    section: "features",
+    role: "quoted",
+    title: "Was Russia behind the youth protests in European cities?",
+    description: "In ARA, Klishin explains why evidence that a network amplified a call to protest does not tell us who organised the protest.",
+    url: "https://www.ara.cat/internacional/europa/russia-darrere-protestes-dels-joves-ciutats-europees_1_5894166.html"
+  },
+  {
+    date: "2019-04-24",
+    displayDate: "24 апреля 2019",
+    language: "Dutch",
+    format: "Feature",
+    section: "features",
+    role: "quoted",
+    title: "How the Russian internet lost its freedom",
+    description: "For De Groene Amsterdammer, Eva Hartog spoke with Klishin about his blog Epic Hero and the Facebook event he created for a Moscow protest in December 2011.",
+    url: "https://www.groene.nl/artikel/trombose-in-het-vrije-web"
+  },
+  {
     date: "2026-09-14",
     displayDate: "14 сентября 2026",
     language: "English",
@@ -12,8 +34,8 @@ export const interviews = [
     url: "https://thefix.media/2026/09/14/volna-the-news-network-built-for-the-new-russian-diaspora/"
   },
   {
-    date: "2025-09-23",
-    displayDate: "23 сентября 2025",
+    date: "2025-07-01",
+    displayDate: "1 июля 2025",
     language: "Русский",
     format: "Видео / архив",
     section: "interviews",
@@ -33,7 +55,7 @@ export const interviews = [
     description:
       "Выпуск подкаста «Твоя Закладка» о Набокове, эмиграции и культурной оптике.",
     url:
-      "https://podcasts.apple.com/ru/podcast/%D1%82%D0%B2%D0%BE%D1%8F-%D0%B7%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0/id1659621302"
+      "https://podcasts.apple.com/ru/podcast/id1659621302?i=1000725605845"
   },
   {
     date: "2024-10-01",

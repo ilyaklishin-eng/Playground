@@ -1,4 +1,4 @@
-import { PROFESSIONAL_PAGES } from "./professional-pages.mjs";
+import { PROFESSIONAL_PAGES, PROJECT_SOURCES, SCHOOL_ACCOUNT, SOURCES } from "./professional-pages.mjs";
 import { serviceName } from "./service-names.mjs";
 import { PRACTICE_KEYS, PRIMARY_LANGUAGES, sectionUrl } from "./site-languages.mjs";
 import { renderReaderHeader, renderReaderFooter } from "./site-layout-config.mjs";
@@ -114,8 +114,32 @@ function topicLink(href, lang) {
   return [label + " (EN)", href];
 }
 
+const sourceNames = new Map([
+  ...PROJECT_SOURCES,
+  [SCHOOL_ACCOUNT, "Teen Media Lab · LinkedIn"],
+  [SOURCES.early, "Vedomosti (2012, RU)"],
+  [SOURCES.west, "The Moscow Times (2014, EN)"],
+  [SOURCES.firstVolna, "The Fix (2022)"],
+  [SOURCES.accelerator, "Univer:Media · НЭН"],
+  [SOURCES.prague, "Boris Nemtsov Summer School (2018)"],
+  [SOURCES.helsinki, "Parallel Societies (2024) · University of Helsinki"],
+  [SOURCES.school, "Teen Media Lab · RADIO•R"],
+  [SOURCES.students, "SINIČKA · Volna"],
+  [SOURCES.rand, "RAND · Modern Political Warfare"],
+  [SOURCES.cup, "Cambridge University Press · Russian Politics Today"],
+  [SOURCES.brown, "Brown University · Cybersecurity and International Relations"],
+  [SOURCES.ej, "The Economic Journal · Polarise and Rule (2026)"],
+  ["https://linktr.ee/volnamedia", "Volna"],
+  ["https://kf.agency/", "KF Agency"],
+  ["https://about.fb.com/news/2020/08/introducing-instagram-reels/", "Instagram Reels (2020)"],
+]);
+
 function practiceLink([, href], lang, copy) {
-  if (href.startsWith("https://")) return [new URL(href).hostname.replace(/^www\./, ""), href];
+  if (href.startsWith("https://")) {
+    const name = sourceNames.get(href);
+    if (!name) throw new Error("Missing source name: " + href);
+    return [name === "The Fix" ? "The Fix (2026)" : name, href];
+  }
   const [path, anchor] = href.split("#");
   const key = path.split("/")[1];
   if (key === "bio") return [copy.bio, sectionUrl(key, lang) + (PRIMARY_LANGUAGES.includes(lang) ? "" : "#profile")];
@@ -133,7 +157,7 @@ function practiceData(key, lang, copy, items) {
     intro: content.intro,
     sections: localizedSections(key, lang).map(({ id, service, organisations, links }) => {
       const { heading, text } = content.sections[id];
-      const research = key === "research";
+      const research = key === "research" && bySection[id];
       const sources = research
         ? (bySection[id] || []).map(article => authoredEdition(items, article, lang, copy))
         : links.map(link => practiceLink(link, lang, copy));
@@ -206,12 +230,12 @@ export function renderLocalPage(lang, key, items, esc) {
     if (practice) {
       const research = key === "research";
       details = practice.sections.map(({ id, heading, text, links: sources, topics }) => {
-        const related = research ? topics : sources;
+        const related = research && bySection[id] ? topics : sources;
         const refs = related.length ? links(related.map(([name, href]) => a(href, name)).join(" ")) : "";
         return region(id, heading, `<p>${esc(text)}</p>` + refs);
       }).join("\n      ");
       if (research) {
-        const articles = practice.sections.flatMap(section => section.links).map(([name, href, source]) =>
+        const articles = practice.sections.filter(section => bySection[section.id]).flatMap(section => section.links).map(([name, href, source]) =>
           `<li>${a(href, name)}<small dir="ltr">${esc(source)}</small></li>`);
         details += region("reading", c.reading, `<ol class="reading-list">${articles.join("\n")}</ol>` + links(archive));
       }
@@ -221,8 +245,10 @@ export function renderLocalPage(lang, key, items, esc) {
         links(a("/statement/", c.statement.context + " (EN)") + " " + a("/cases/", "Public context notes (EN)"));
     } else if (key === "bio") {
       details = region("profile", c.role, `<p>${esc(c.now)}</p><p>${esc(c.portfolio)}</p><p>${esc(c.alias)}</p>` +
-        links(a("https://kf.agency/", "KF Agency") + " " + a("https://linktr.ee/volnamedia", "Volna") + " " +
+        links(a(url("projects") + "#tv-rain", "TV Rain") + " " + a("https://kf.agency/", "KF Agency") + " " + a("https://linktr.ee/volnamedia", "Volna") + " " +
           a(url("consulting") + "#project-review", c.consultingPage.sections["project-review"].heading)) + portrait) +
+        region("epic-hero", "Epic Hero", `<p>${esc(c.epicHero)}</p>` +
+          links(a(SOURCES.sale, "Lenta.ru (2011)") + " " + a(SOURCES.epic, "W-O-S (2013)"))) +
         region("book-club", c.club.heading, `<p>${esc(c.club.text)}</p>`) +
         region("publications", c.writing, `<p>${esc(c.focus)}</p>` + links(a(reading, c.reading) + " " + archive + " " + a("/bio/", c.bio + " (EN)"))) + contact;
     } else {

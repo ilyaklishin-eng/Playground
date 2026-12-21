@@ -269,8 +269,15 @@ function createCard(item, options = {}) {
     sourceLink.href = item.sourceUrl;
     sourceLink.target = "_blank";
     sourceLink.rel = "noopener noreferrer";
-    sourceLink.textContent = "Original source";
+    sourceLink.textContent = item.originalEdition ? "English" : "Original source";
     cta.append(separator, sourceLink);
+    if (item.originalEdition) {
+      const originalLink = document.createElement("a");
+      originalLink.href = item.originalEdition.url;
+      originalLink.hreflang = item.originalEdition.language;
+      originalLink.textContent = "Original (RU)";
+      cta.append(" · ", originalLink);
+    }
   }
 
   node.append(meta, badgeWrap, title, summary, cta);
@@ -303,7 +310,8 @@ function render() {
   const all = state.items;
   const roleScoped = all.filter((item) => normalizeRole(item.role) === state.role);
   const visible = roleScoped.filter((item) => (state.format === "all" || item.format === state.format)
-    && `${item.title} ${item.summary} ${item.source}`.toLowerCase().includes(state.query.toLowerCase()));
+    && [item.title, item.summary, item.source, item.originalEdition?.title, item.originalEdition?.publisher]
+      .join(" ").toLowerCase().includes(state.query.toLowerCase()));
   const pages = Math.max(1, Math.ceil(visible.length / PAGE_SIZE));
   state.page = Math.min(state.page, pages);
   const paged = visible.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE);
@@ -430,6 +438,7 @@ async function loadDigestCards() {
     .filter((item) => String(item?.status || "").toLowerCase() === "published")
     .filter((item) => String(item?.surface || "").toLowerCase() === "public")
     .filter((item) => String(item?.language || "").toUpperCase() === pageLang)
+    .filter((item) => !item.translation?.noteId)
     .map((item) => {
       const sourceUrl = normalize(item.source_url || item.url);
       return {
@@ -440,6 +449,7 @@ async function loadDigestCards() {
         title: normalize(item.title),
         summary: summaryPreview(item.summary || item.digest, 2),
         url: normalize(item.post_url || sourceUrl),
+        originalEdition: item.originalEdition,
         sourceUrl,
         format: detectFormat(item),
       };

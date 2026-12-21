@@ -18,7 +18,11 @@ export default {
     "sections": {
       "newsrooms": {
         "heading": "Digitalredaktion von RTVI",
-        "text": "Beim Neustart der Website nahmen wir zu jeder Meldung ein moderiertes Hochkantvideo von 30 bis 40 Sekunden auf und veröffentlichten es zusammen mit dem Text."
+        "text": "Seit dem Neustart der Website veröffentlichten wir zu den Meldungen moderierte Hochkantvideos von 30 bis 40 Sekunden. Im Oktober 2018 berichtete ich, dass die Zahl der monatlichen Nutzer in fünf Monaten von 500.000 auf zwei Millionen gestiegen war."
+      },
+      "tv-rain": {
+        "heading": "TV Rain: Warum auf die Abendnachrichten warten?",
+        "text": "Als ich die Website von TV Rain leitete, begannen wir, Meldungen zu veröffentlichen, sobald sie fertig waren. In drei Jahren verdreifachte sich die Reichweite der Website. Im Sommer 2016 erreichten wir im Monat durchschnittlich vier bis fünf Millionen Nutzer."
       },
       "jung": {
         "heading": "JUNG Media",
@@ -26,11 +30,11 @@ export default {
       },
       "volna": {
         "heading": "Volna",
-        "text": "Wie meldet man sein Kind zur Schule an? Die Antwort hängt vom Land ab. Volna hat Lokalausgaben in sieben Ländern Europas und Zentralasiens."
+        "text": "Wie meldet man sein Kind zur Schule an? Die Antwort hängt vom Land ab. Volna hat Lokalausgaben in sieben Ländern Europas und Zentralasiens. Die erste Ausgabe erschien 2022 in Litauen."
       },
       "mentoring": {
         "heading": "Nachwuchsförderung",
-        "text": "Ich habe Redakteure bei 7×7 betreut. Für unsere kostenlose Journalistenschule in Vilnius meldeten sich über 50 Jugendliche an, 20 bis 30 kamen regelmäßig. Einige gründeten ein eigenes Medium."
+        "text": "Ich habe Redakteure bei 7×7 betreut. Für unsere kostenlose Journalistenschule in Vilnius meldeten sich über 50 Jugendliche an, 20 bis 30 kamen regelmäßig. Einige gründeten ein eigenes Medium. Gemeinsam mit Mediazona half ich, das Förderprogramm Univer:Media aufzubauen."
       },
       "media-literacy": {
         "heading": "Strategieworkshops und Medienkompetenz",
@@ -44,6 +48,10 @@ export default {
       "how-i-work": {
         "heading": "Wie ich arbeite",
         "text": "Wie entstand überhaupt die Idee, einen Podcast zu starten? Welches Problem wollten Sie vorher lösen? Wir müssen den Auftrag gemeinsam anpassen können. Wenn ein Podcast nicht zum Ziel führt, sage ich das und starte ihn nicht."
+      },
+      "diagnosis": {
+        "heading": "Was ich zuerst prüfen würde",
+        "text": "Finden weniger neue Leser zu uns oder kommen weniger zurück? Wie lange wartet ein Artikel auf Freigabe, wenn bis zur Veröffentlichung eine Woche vergeht? Bei einer Spendenkampagne würde ich vergleichen, über welche Kanäle Menschen zum ersten Mal spenden und über welche sie erneut spenden."
       },
       "the-brief": {
         "heading": "Wozu dreimal so viele Seitenbesuche?",
@@ -70,6 +78,10 @@ export default {
         "heading": "Russische Einflusskampagnen im Netz",
         "text": "Für Carnegie Politika habe ich beschrieben, wie russische Netzwerke Lücken in der Berichterstattung nutzen und wie Botfarmen über Ländergrenzen hinweg arbeiten."
       },
+      "origins": {
+        "heading": "Wer steckte hinter dem Hashtag?",
+        "text": "2012 untersuchte ich fast 7.000 Tweets und Retweets gegen eine Demonstration in Moskau. Viele Beiträge stammten von Mitgliedern einer regierungsnahen Jugendorganisation, die sie von Hand veröffentlichten. 2014 berichtete ich über Pläne für koordinierte Kommentare in US-amerikanischen und europäischen Zeitungen."
+      },
       "archives": {
         "heading": "Fernseharchive",
         "text": "Das Archiv von NTV zeigt, wie die Redaktion die Übernahme 2001 im Vergleich zu den neuen Eigentümern beschrieb."
@@ -77,6 +89,14 @@ export default {
       "audiences": {
         "heading": "Die semantische Firewall",
         "text": "Eine Frau aus Saratow in Russland, Anfang sechzig, ist gegen den Krieg, aber alles andere als liberal. Ihre Kinder haben ihr ein VPN eingerichtet. Sie könnte jetzt unabhängige Medien lesen. Wird sie es tun? In meinem Essay für CEPA geht es darum, wie die Kremlpropaganda ihr Misstrauen schürt und wie die Sprache der Redaktionen selbst ihr das Gefühl geben kann, nicht gemeint zu sein."
+      },
+      "fieldwork": {
+        "heading": "Unterstützung für die Forschung",
+        "text": "2016 unterstützte ich im Team von TV Rain zwei Feldexperimente zum Zugang zu unabhängigem Fernsehen technisch. Die Autoren dankten uns 2026 in The Economic Journal."
+      },
+      "citations": {
+        "heading": "Wo meine Beiträge zitiert werden",
+        "text": "RAND zitiert meine Recherchen zu Einflusskampagnen im Ausland, das Lehrbuch Russian Politics Today meine Kolumne über anonyme Telegram-Kanäle. An der Brown University empfahl John Savage meinen Beitrag über die Kontrolle des Internets als Quelle für eine Forschungsaufgabe."
       }
     }
   },
@@ -85,7 +105,15 @@ export default {
     "sections": {
       "workshops": {
         "heading": "Mögliche Themen",
-        "text": "Redaktionsleitung, neue Zielgruppen, Propaganda, KI und Vertrauen oder ein anderes Thema, das Ihr Publikum interessiert. Ich habe Redakteure betreut und eine kostenlose Journalistenschule in Vilnius mitgegründet."
+        "text": "Redaktionsleitung, neue Zielgruppen, Propaganda, KI und Vertrauen oder ein anderes Thema, das Ihr Publikum interessiert."
+      },
+      "seminars": {
+        "heading": "Prag und Vilnius",
+        "text": "2018 unterrichtete ich bei der ersten Boris-Nemzow-Sommerschule in Prag. Beim Seminar Parallel Societies in Vilnius stellte ich 2024 vor, wie aus dem lokalen Nachrichtenkanal Volna ein internationales Netzwerk wurde."
+      },
+      "teen-media-lab": {
+        "heading": "Teen Media Lab",
+        "text": "Ich habe Redakteure betreut und eine kostenlose Journalistenschule in Vilnius mitgegründet. Jugendliche aus unserer Journalistenschule in Vilnius gründeten SINIČKA für Gleichaltrige, die neu in Litauen sind."
       }
     }
   },

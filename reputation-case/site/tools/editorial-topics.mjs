@@ -6,10 +6,10 @@ export const EDITORIAL_TOPICS = [
     section: "information-war",
     title: "Russian digital propaganda",
     description: "Ilia Klishin traces Russian influence campaigns from newspaper comment sections to networks of imitation news sites that can turn up in AI answers.",
-    intro: "In 2014, Ilia Klishin examined documents describing how Russian contractors tested the comment sections of Western newspapers. The writers had to learn the house rules at each paper, keep their accounts alive and find out which arguments drew replies.",
+    intro: "In 2012, Ilia Klishin read nearly 7,000 tweets and retweets to see who was pushing a hashtag about a Moscow protest. Many accounts belonged to activists posting by hand. Two years later, he examined documents describing how Russian contractors tested the comment sections of Western newspapers.",
     heading: "How many sources are behind one story?",
     context: "A dozen web pages can now repeat a single planted story. On a subject with little other coverage, a search engine may return several of them together. An AI assistant can then cite what looks like independent corroboration. In two columns for Carnegie Politika, Klishin follows the story back to the people who commission the work and the companies that host the sites.",
-    items: ["en-156", "en-154", "en-029", "en-107", "en-009"],
+    items: ["en-156", "en-154", "en-029", "en-107", "en-009", "en-047"],
     further: [
       ["VSquare on the shift from domestic campaigns to foreign audiences", "https://vsquare.org/from-kremlin-web-brigades-to-russian-troll-factories/"],
     ],

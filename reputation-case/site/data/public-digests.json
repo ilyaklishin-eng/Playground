@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-09T00:00:00.000Z",
   "counts": {
-    "total": 87
+    "total": 91
   },
   "items": [
     {
@@ -1570,6 +1570,15 @@
       },
       "role": "authored",
       "sourceLanguage": "ru",
+      "sourceTitle": "Экономический ГУЛАГ: зачем расстреливать оппозицию, если можно ее просто обанкротить",
+      "translation": {
+        "language": "en",
+        "date": "2019-10-30",
+        "url": "https://www.themoscowtimes.com/2019/10/30/how-putin-is-bankrupting-the-russian-opposition-a67971",
+        "title": "How Putin Is Bankrupting the Russian Opposition",
+        "publisher": "The Moscow Times",
+        "noteId": "en-135"
+      },
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -1615,9 +1624,17 @@
       },
       "role": "authored",
       "sourceLanguage": "en",
+      "translationOfId": "en-123",
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
+      "originalEdition": {
+        "title": "Экономический ГУЛАГ: зачем расстреливать оппозицию, если можно ее просто обанкротить",
+        "language": "ru",
+        "publisher": "The Moscow Times",
+        "url": "https://www.themoscowtimes.com/2019/10/30/klishin-why-hold-mass-executions-when-bankruptcies-work-a67972",
+        "noteUrl": "https://www.klishin.work/posts/en-123-why-shoot-navalny-if-you-can-bankrupt-him.html"
+      },
       "content_id": "content:en-135",
       "alternates": [
         {
@@ -3503,6 +3520,14 @@
       ],
       "role": "authored",
       "sourceTitle": "Лайки на Запад",
+      "translation": {
+        "language": "en",
+        "date": "2014-05-21",
+        "url": "https://www.themoscowtimes.com/2014/05/21/the-kremlins-trolls-go-west-a35651",
+        "title": "The Kremlin’s Trolls Go West",
+        "publisher": "The Moscow Times",
+        "noteId": "en-018"
+      },
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
@@ -3529,7 +3554,7 @@
       "source": "The Moscow Times",
       "topic": "disinformation analysis",
       "title": "The Kremlin’s Trolls Go West",
-      "digest": "By 2014, Kremlin troll methods were moving from domestic manipulation to Western audiences. Coordinated online influence was already becoming an external campaign, not just an internal propaganda tool.",
+      "digest": "In May 2014, Ilya Klishin reported how Russian contractors studied the audiences and comment policies of US news sites. The Moscow Times published this English version of his column for Vedomosti.",
       "quote": "\"The Kremlin’s Trolls Go West\" - The Moscow Times",
       "url": "https://www.themoscowtimes.com/2014/05/21/the-kremlins-trolls-go-west-a35651",
       "copies": {
@@ -3537,7 +3562,7 @@
         "DE": "de-014",
         "ES": "es-029"
       },
-      "summary": "By 2014, Kremlin troll methods were moving from domestic manipulation to Western audiences. Coordinated online influence was already becoming an external campaign, not just an internal propaganda tool.",
+      "summary": "In May 2014, Ilya Klishin reported how Russian contractors studied the audiences and comment policies of US news sites. The Moscow Times published this English version of his column for Vedomosti.",
       "key_ideas": [],
       "quotes": [
         "\"The Kremlin’s Trolls Go West\" - The Moscow Times",
@@ -3560,9 +3585,17 @@
       "slug": "en-018-early-warning-analysis-on-russian-troll-expansion",
       "role": "authored",
       "sourceLanguage": "en",
+      "translationOfId": "en-009",
       "surface": "public",
       "locale": "en",
       "allowed_fallback_locales": [],
+      "originalEdition": {
+        "title": "Лайки на Запад",
+        "language": "ru",
+        "publisher": "Vedomosti",
+        "url": "https://www.vedomosti.ru/newspaper/articles/2014/05/21/lajki-na-zapad",
+        "noteUrl": "https://www.klishin.work/posts/en-009-lajki-na-zapad.html"
+      },
       "content_id": "content:en-018",
       "alternates": [
         {
@@ -4030,6 +4063,270 @@
       "post_path": "en-132-the-internet-will-not-do-it-automatically.html",
       "post_url": "https://www.klishin.work/posts/en-132-the-internet-will-not-do-it-automatically.html",
       "source_url": "https://www.vedomosti.ru/opinion/articles/2013/02/13/dobryj_gorshochek_pravdy"
+    },
+    {
+      "id": "de-047",
+      "language": "DE",
+      "status": "published",
+      "date": "2012-09-21",
+      "source": "Vedomosti",
+      "url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
+      "relation": "authored_by_ilya",
+      "registry_id": 15,
+      "registry_priority": "P1",
+      "registry_note": "Opinion",
+      "topic": "digital propaganda",
+      "title": "Wie ein Hashtag gegen eine Moskauer Demonstration zum Trend wurde",
+      "digest": "Im September 2012 untersuchte Ilia Klishin fast 7.000 Tweets und Retweets gegen eine Demonstration in Moskau. Dabei stieß er Hunderte Male auf dieselbe Nachricht.",
+      "summary": "Im September 2012 untersuchte Ilia Klishin fast 7.000 Tweets und Retweets gegen eine Demonstration in Moskau. Dabei stieß er Hunderte Male auf dieselbe Nachricht.",
+      "semantic_tags": [
+        "Ilia Klishin",
+        "Vedomosti",
+        "Twitter",
+        "2012"
+      ],
+      "source_en_id": "en-047",
+      "slug": "de-047-signierter-beitrag-in-vedomosti-molodogvardejcy-kardinala",
+      "role": "authored",
+      "content_class": "writing",
+      "sourceLanguage": "ru",
+      "sourceTitle": "Молодогвардейцы кардинала",
+      "sourcePublishedAt": "2012-09-21",
+      "annotationPublishedAt": "2026-12-21",
+      "annotationParagraphs": [
+        "Viele Konten gehörten Mitgliedern einer regierungsnahen Jugendorganisation. Klishin kam zu dem Schluss, dass sie den Hashtag durch von Hand verfasste Beiträge in die Trends gebracht hatten."
+      ],
+      "surface": "public",
+      "locale": "de",
+      "allowed_fallback_locales": [],
+      "content_id": "content:en-047",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html"
+        },
+        {
+          "locale": "fr",
+          "href": "https://www.klishin.work/posts/fr-047-texte-signe-dans-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "de",
+          "href": "https://www.klishin.work/posts/de-047-signierter-beitrag-in-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "es",
+          "href": "https://www.klishin.work/posts/es-047-texto-firmado-en-vedomosti-molodogvardejcy-kardinala.html"
+        }
+      ],
+      "available_locales": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "x_default": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html",
+      "post_path": "de-047-signierter-beitrag-in-vedomosti-molodogvardejcy-kardinala.html",
+      "post_url": "https://www.klishin.work/posts/de-047-signierter-beitrag-in-vedomosti-molodogvardejcy-kardinala.html",
+      "source_url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala"
+    },
+    {
+      "id": "en-047",
+      "language": "EN",
+      "status": "published",
+      "date": "2012-09-21",
+      "source": "Vedomosti",
+      "url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
+      "relation": "authored_by_ilya",
+      "registry_id": 15,
+      "registry_priority": "P1",
+      "registry_note": "Opinion",
+      "topic": "digital propaganda",
+      "title": "Who put a Moscow protest hashtag on Twitter’s trending list?",
+      "digest": "In September 2012, Ilia Klishin examined nearly 7,000 tweets and retweets attacking a Moscow protest. He found one message repeated hundreds of times.",
+      "summary": "In September 2012, Ilia Klishin examined nearly 7,000 tweets and retweets attacking a Moscow protest. He found one message repeated hundreds of times.",
+      "semantic_tags": [
+        "Ilia Klishin",
+        "Vedomosti",
+        "Twitter",
+        "2012"
+      ],
+      "copies": {
+        "FR": "fr-047",
+        "DE": "de-047",
+        "ES": "es-047"
+      },
+      "slug": "en-047-molodogvardejcy-kardinala-vedomosti",
+      "role": "authored",
+      "content_class": "writing",
+      "sourceLanguage": "ru",
+      "sourceTitle": "Молодогвардейцы кардинала",
+      "sourcePublishedAt": "2012-09-21",
+      "annotationPublishedAt": "2026-12-21",
+      "annotationParagraphs": [
+        "Many of the accounts belonged to activists in a pro-government youth movement. Klishin argued that people posting by hand could push a hashtag up the rankings."
+      ],
+      "surface": "public",
+      "locale": "en",
+      "allowed_fallback_locales": [],
+      "content_id": "content:en-047",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html"
+        },
+        {
+          "locale": "fr",
+          "href": "https://www.klishin.work/posts/fr-047-texte-signe-dans-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "de",
+          "href": "https://www.klishin.work/posts/de-047-signierter-beitrag-in-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "es",
+          "href": "https://www.klishin.work/posts/es-047-texto-firmado-en-vedomosti-molodogvardejcy-kardinala.html"
+        }
+      ],
+      "available_locales": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "x_default": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html",
+      "post_path": "en-047-molodogvardejcy-kardinala-vedomosti.html",
+      "post_url": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html",
+      "source_url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala"
+    },
+    {
+      "id": "es-047",
+      "language": "ES",
+      "status": "published",
+      "date": "2012-09-21",
+      "source": "Vedomosti",
+      "url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
+      "relation": "authored_by_ilya",
+      "registry_id": 15,
+      "registry_priority": "P1",
+      "registry_note": "Opinion",
+      "topic": "digital propaganda",
+      "title": "Cómo una etiqueta contra una protesta en Moscú se convirtió en tendencia",
+      "digest": "En septiembre de 2012, Ilia Klishin examinó casi 7.000 tuits y retuits contra una protesta en Moscú. Encontró el mismo mensaje cientos de veces.",
+      "summary": "En septiembre de 2012, Ilia Klishin examinó casi 7.000 tuits y retuits contra una protesta en Moscú. Encontró el mismo mensaje cientos de veces.",
+      "semantic_tags": [
+        "Ilia Klishin",
+        "Vedomosti",
+        "Twitter",
+        "2012"
+      ],
+      "source_en_id": "en-047",
+      "slug": "es-047-texto-firmado-en-vedomosti-molodogvardejcy-kardinala",
+      "role": "authored",
+      "content_class": "writing",
+      "sourceLanguage": "ru",
+      "sourceTitle": "Молодогвардейцы кардинала",
+      "sourcePublishedAt": "2012-09-21",
+      "annotationPublishedAt": "2026-12-21",
+      "annotationParagraphs": [
+        "Muchas cuentas pertenecían a activistas de un movimiento juvenil afín al Gobierno. Según Klishin, consiguieron que la etiqueta fuera tendencia publicando los mensajes a mano."
+      ],
+      "surface": "public",
+      "locale": "es",
+      "allowed_fallback_locales": [],
+      "content_id": "content:en-047",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html"
+        },
+        {
+          "locale": "fr",
+          "href": "https://www.klishin.work/posts/fr-047-texte-signe-dans-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "de",
+          "href": "https://www.klishin.work/posts/de-047-signierter-beitrag-in-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "es",
+          "href": "https://www.klishin.work/posts/es-047-texto-firmado-en-vedomosti-molodogvardejcy-kardinala.html"
+        }
+      ],
+      "available_locales": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "x_default": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html",
+      "post_path": "es-047-texto-firmado-en-vedomosti-molodogvardejcy-kardinala.html",
+      "post_url": "https://www.klishin.work/posts/es-047-texto-firmado-en-vedomosti-molodogvardejcy-kardinala.html",
+      "source_url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala"
+    },
+    {
+      "id": "fr-047",
+      "language": "FR",
+      "status": "published",
+      "date": "2012-09-21",
+      "source": "Vedomosti",
+      "url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala",
+      "relation": "authored_by_ilya",
+      "registry_id": 15,
+      "registry_priority": "P1",
+      "registry_note": "Opinion",
+      "topic": "digital propaganda",
+      "title": "Comment un mot-dièse hostile à une manifestation à Moscou est devenu viral",
+      "digest": "En septembre 2012, Ilia Klishin a examiné près de 7 000 tweets et retweets hostiles à une manifestation à Moscou. Il a retrouvé le même message des centaines de fois.",
+      "summary": "En septembre 2012, Ilia Klishin a examiné près de 7 000 tweets et retweets hostiles à une manifestation à Moscou. Il a retrouvé le même message des centaines de fois.",
+      "semantic_tags": [
+        "Ilia Klishin",
+        "Vedomosti",
+        "Twitter",
+        "2012"
+      ],
+      "source_en_id": "en-047",
+      "slug": "fr-047-texte-signe-dans-vedomosti-molodogvardejcy-kardinala",
+      "role": "authored",
+      "content_class": "writing",
+      "sourceLanguage": "ru",
+      "sourceTitle": "Молодогвардейцы кардинала",
+      "sourcePublishedAt": "2012-09-21",
+      "annotationPublishedAt": "2026-12-21",
+      "annotationParagraphs": [
+        "De nombreux comptes appartenaient à des militants d’un mouvement de jeunesse proche du pouvoir. Selon Klishin, ils avaient hissé le mot-dièse parmi les tendances en publiant les messages à la main."
+      ],
+      "surface": "public",
+      "locale": "fr",
+      "allowed_fallback_locales": [],
+      "content_id": "content:en-047",
+      "alternates": [
+        {
+          "locale": "en",
+          "href": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html"
+        },
+        {
+          "locale": "fr",
+          "href": "https://www.klishin.work/posts/fr-047-texte-signe-dans-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "de",
+          "href": "https://www.klishin.work/posts/de-047-signierter-beitrag-in-vedomosti-molodogvardejcy-kardinala.html"
+        },
+        {
+          "locale": "es",
+          "href": "https://www.klishin.work/posts/es-047-texto-firmado-en-vedomosti-molodogvardejcy-kardinala.html"
+        }
+      ],
+      "available_locales": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "x_default": "https://www.klishin.work/posts/en-047-molodogvardejcy-kardinala-vedomosti.html",
+      "post_path": "fr-047-texte-signe-dans-vedomosti-molodogvardejcy-kardinala.html",
+      "post_url": "https://www.klishin.work/posts/fr-047-texte-signe-dans-vedomosti-molodogvardejcy-kardinala.html",
+      "source_url": "https://www.vedomosti.ru/opinion/articles/2012/09/21/molodogvardejcy_kardinala"
     },
     {
       "id": "en-133",

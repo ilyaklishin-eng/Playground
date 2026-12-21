@@ -246,9 +246,15 @@ const main = async () => {
   }
 
   const sourceToIds = new Map();
+  const writingById = new Map(writingItems.map(item => [item.id, item]));
   for (const item of writingItems) {
     const sourceUrl = normalizedSourceUrl(item);
     if (!sourceUrl) continue;
+    // Only reciprocal, language-specific editions can share the original's URL.
+    const original = writingById.get(item.source_en_id);
+    if (original?.language === "EN" && original.copies?.[item.language] === item.id &&
+        original.language !== item.language && normalizedSourceUrl(original) === sourceUrl &&
+        original.date === item.date && original.role === item.role) continue;
     if (!sourceToIds.has(sourceUrl)) sourceToIds.set(sourceUrl, []);
     sourceToIds.get(sourceUrl).push(trim(item?.id) || "(missing-id)");
   }
